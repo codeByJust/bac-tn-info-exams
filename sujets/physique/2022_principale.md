@@ -129,3 +129,225 @@ En se référant au texte :
 **3-** Indiquer trois domaines qui sont liés à la sensation auditive.
 
 **4-** Citer un domaine d'application des ondes sonores ne faisant pas appel à la sensation auditive.
+
+---
+
+# CORRIGÉ OFFICIEL
+
+> Transcription verbatim du corrigé officiel (document source : PDF « Corrigé de l'épreuve »,
+> Épreuve : Sciences physiques, Section : Sciences de l'informatique, Session principale 2022,
+> durée 3 h, coefficient 2). Barème et rédaction d'origine conservés, y compris les coquilles
+> d'impression. Les figures et schémas sont décrits en `> [Figure-N : ...]`.
+
+## Chimie (5 points)
+
+**1-a-** Les deux entités initialement présentes sont : $Sn^{2+}$ et $Cl^-$
+
+**b-** Le solide obtenu est : $Sn$ \quad ; \quad Le gaz obtenu est : $Cl_2$
+
+**2-a-**
+
+> [Figure-1 : schéma du dispositif d'électrolyse. Un générateur (symbole de pile) est relié par le haut du circuit, avec des électrons $e^-$ qui circulent en sens inverse du courant : flèche des électrons de la cathode vers le générateur et du générateur vers l'anode. À gauche, l'électrode étiquetée « anode » ; à droite, l'électrode étiquetée « Cathode ». Dans la solution, deux flèches : $Sn^{2+} \rightarrow$ (vers la cathode) et $\leftarrow Cl^-$ (vers l'anode).]
+
+**b-**
+
+- **La transformation au niveau de la cathode est :** $Sn^{2+} + 2e^- \rightarrow Sn_{(sd)}$ \quad (1)
+- **La transformation au niveau de l'anode est :** $2Cl^- \rightarrow Cl_{2(g)} + 2e^-$ \quad (2)
+- **La transformation qui se produit :** $(1)+(2) \Rightarrow Sn^{2+} + 2Cl^- \rightarrow Sn_{(sd)} + Cl_{2(g)}$
+
+**3-a-** On a : $Q = I.t$ et $Q = n.N_A.e$, donc : $n.N_A.e = I.t$, d'où : $n = \dfrac{I.t}{N_A.e}$
+
+**b-**
+
+- **masse du solide formé :**
+
+D'après l'équation de la transformation (1) $Sn^{2+} + 2e^- \rightarrow Sn_{(sd)}$
+
+on a : $n(Sn) = \dfrac{n}{2} = \dfrac{I.t}{2.N_A.e}$
+
+or : $m(Sn) = n(Sn).M(Sn) \longrightarrow m(Sn) = \dfrac{I.t}{2.N_A.e}.M(Sn)$
+
+A.N : $m(Sn) = \dfrac{0{,}8\times 30\times 60}{2\times 6{,}02.10^{23}\times 1{,}6.10^{-19}}\times 118{,}7$ \quad $\underline{m(Sn) = 0{,}89\ g}$
+
+- **Volume du gaz dégagé :**
+
+D'après l'équation de la transformation (2) $2Cl^- \rightarrow Cl_{2(g)} + 2e^-$
+
+on a : $n(Cl_2) = \dfrac{n}{2}$
+
+$V(Cl_2) = n(Cl_2).V_m \longrightarrow \underline{V(Cl_2) = \dfrac{I.t}{2.N_A.e}.V_m}$
+
+A.N : $V(Cl_2) = \dfrac{0{,}8\times 30\times 60}{2\times 6{,}02.10^{23}\times 1{,}6.10^{-19}}\times 22{,}4$ \quad $\underline{V(Cl_2) = 0{,}17\ L.}$
+
+## Physique (15 points)
+
+**Exercice 1**
+
+**1-a-** $u_{R_0}(t) = R_0.i(t) \rightarrow u_{R_0}(t)$ et $i(t)$ sont proportionnelles donc les courbes représentatives de l'évolution au cours du temps de $u_{R_0}$ et de $i$ ont la même allure.
+
+**b-** Sur la portion $(AB)$, $u_{R_0}$ varie au cours du temps alors que sur la portion $(BC)$, $u_{R_0}$ est constante. On déduit alors que la portion $(AB)$ de la courbe $u_{R_0} = f(t)$ correspond au régime transitoire.
+
+**c-** Graphiquement : $\Delta t = 5ms$.
+
+**2-a-** D'après la loi des mailles :
+
+$u_B + u_{R_0} - E = 0 \rightarrow u_B + u_{R_0} = E$
+
+> [Figure-2 : circuit en série comportant un générateur de f.é.m. $E$ (flèche de tension orientée vers le haut), un interrupteur $K$, une bobine $(L,r)$ avec la flèche $u_B$ orientée vers la droite, et un conducteur ohmique $R_0$ avec la flèche $u_{R_0}$ orientée vers la droite ; le courant $i$ circule dans le sens horaire.]
+
+$\left.\begin{array}{l}u_B = L.\dfrac{di}{dt}+r.i\\u_{R_0} = R_0.i\end{array}\right| \longrightarrow L.\dfrac{di}{dt}+(R_0+r).i = E$ \quad (1)
+
+On a : $u_{R_0} = R_0.i \rightarrow i = \dfrac{u_{R_0}}{R_0}$ et $\dfrac{di}{dt} = \dfrac{1}{R_0}.\dfrac{du_{R_0}}{dt}$ ,
+
+on remplace dans (1) $\rightarrow \dfrac{L}{R_0}.\dfrac{du_{R_0}}{dt}+(R_0+r).\dfrac{u_{R_0}}{R_0} = E$
+
+$\rightarrow \dfrac{L}{(R_0+r)}.\dfrac{du_{R_0}}{dt}+u_{R_0} = \dfrac{R_0.E}{(R_0+r)}$ ou bien $\tau.\dfrac{du_{R_0}}{dt}+u_{R_0} = \dfrac{R_0.E}{(R_0+r)}$ avec $\tau = \dfrac{L}{(R_0+r)}$
+
+**b-**
+
+- **Constante de temps**
+
+Graphiquement et en utilisant la méthode de la tangente à l'origine : $\tau = 1ms$
+
+- **Relation entre $\Delta t$ et $\tau$**
+
+On a : $\Delta t = 5ms$ et $\tau = 1ms$ donc $\Delta t = 5\tau$
+
+**c- Calcul de la valeur de $R_0$**
+
+En régime permanent on a :
+
+$\tau = \dfrac{L}{R_0+r} \rightarrow R_0+r = \dfrac{L}{\tau}$ alors $\underline{R_0 = \dfrac{L}{\tau} - r}$.
+
+A.N : $\underline{R_0 = \dfrac{0{,}06}{10^{-3}} - 10}$ et $\underline{R_0 = 50\Omega}$.
+
+**d- Détermination de la valeur de E :**
+
+En régime permanent : $u_{R_0} = U_{R_0} = constante \rightarrow \dfrac{du_{R_0}}{dt} = 0$.
+
+On remplace dans l'équation différentielle $\tau.\dfrac{du_{R_0}}{dt}+u_{R_0} = \dfrac{R_0.E}{(R_0+r)} \rightarrow 0+U_{R_0} = \dfrac{R_0.E}{(R_0+r)}$
+
+$U_{R_0} = \dfrac{R_0.E}{(R_0+r)}$ et $\underline{E = \dfrac{(R_0+r)}{R_0}.U_{R_0}}$.
+
+Graphiquement : $U_{R_0} = 5V \rightarrow E = \dfrac{(50+10)}{50}.5$ alors $\underline{E = 6V}$.
+
+**e- Retrouvons r et calculons sa valeur :**
+
+$U_{R_0} = \dfrac{R_0.E}{(R_0+r)} \rightarrow (R_0+r) = \dfrac{R_0.E}{U_{R_0}} \rightarrow r = \dfrac{R_0.E}{U_{R_0}}-R_0$ donc $\underline{r = R_0.\left(\dfrac{E}{U_{R_0}}-1\right)}$
+
+A.N : $r = 50\left(\dfrac{6}{5}-1\right)$ et $\underline{r = 10\Omega}$
+
+**3-a-**
+
+À $t = 0$, $u_{R_0} = 0 \xrightarrow{\text{éq.diff}} \tau.\left(\dfrac{du_{R_0}}{dt}\right)_{t=0}+0 = \dfrac{R_0.E}{(R_0+r)} \rightarrow \dfrac{L}{(R_0+r)}.P = \dfrac{R_0.E}{(R_0+r)}$
+
+Où $P$ est la pente de la tangente à la courbe $u_{R_0}(t)$ à $t = 0$
+
+**donc** $\underline{L = \dfrac{R_0.E}{P}}$
+
+**b- Retrouvons la valeur de L :**
+
+Graphiquement : $P = \dfrac{5-0}{10^{-3}-0}$ et $\underline{P = 5.10^3\ V.s^{-1}}$.
+
+Donc : $L = \dfrac{50\times 6}{5.10^3}$ et $\underline{L = 60.10^{-3}\ H}$ ou $\underline{L = 0{,}06H}$.
+
+**4-a- Explication des étincelles de rupture :**
+
+À l'ouverture du circuit inductif, l'énergie magnétique $E_L = \dfrac{1}{2}Li^2$ qui était emmagasinée par la bobine va s'annuler brusquement car $i$ bascule vers zéro en ouvrant le circuit. Ceci se manifeste par l'apparition d'étincelles de rupture au niveau de l'interrupteur.
+
+**b-**
+
+Pour éviter ce phénomène on branche une diode, montée dans le sens bloquant, parallèlement au dipôle RL.
+
+> [Figure-3 : même circuit que la Figure-2 (générateur $E$, interrupteur $K$, conducteur ohmique $R_0$, bobine $(L,r)$) avec, en plus, une diode montée en parallèle de l'ensemble $R_0$ + bobine, cathode vers la gauche (sens bloquant), le triangle de la diode pointant vers la droite.]
+
+**Exercice 2**
+
+**1-a-** La loi des nœuds en A : $i_2 = i_1 + i^+ = i_1$ avec $i^+ = 0$
+
+La loi des mailles dans la maille (MASM)
+
+$u_S = (R_1+R_2)\,i_1 \longrightarrow i_1 = \dfrac{u_S}{R_1+R_2}$
+
+et on a : $u_1 = R_1.i_1$
+
+donc $\underline{u_1 = \dfrac{R_1}{R_1+R_2}.u_S}$
+
+**b-** La loi des mailles dans la maille (MABM) : $u_1 - \varepsilon = u_C \rightarrow \varepsilon = u_1 - u_C \rightarrow \varepsilon = \dfrac{R_1}{R_1+R_2}u_S - u_C$
+
+**c- Expressions de $U_{BH}$ et $U_{HB}$**
+
+- Si $\varepsilon > 0$ on a $u_S = U_{sat} \rightarrow \varepsilon = \dfrac{R_1}{R_1+R_2}U_{sat} - u_C > 0 \rightarrow u_C < \dfrac{R_1}{R_1+R_2}U_{sat} = U_{HB}$
+
+Donc : $\underline{U_{HB} = \dfrac{R_1}{R_1+R_2}U_{sat}}$
+
+- Si $\varepsilon < 0$, on a $u_S = -U_{sat} \rightarrow \varepsilon = -\dfrac{R_1}{R_1+R_2}U_{sat} - u_C < 0 \rightarrow u_C > -\dfrac{R_1}{R_1+R_2}U_{sat} = U_{BH}$
+
+Donc $\underline{U_{BH} = -\dfrac{R_1}{R_1+R_2}U_{sat}}$
+
+> [Figure-4 : schéma du multivibrateur astable à AOP. L'AOP a ses entrées $+$ (en bas) et $-$ (en haut) et sa sortie $S$ ; une résistance $R$ relie $S$ à l'entrée $-$ (nœud $B$), un condensateur $C$ est branché entre $B$ et la masse $M$ ; un pont diviseur $R_2$–$R_1$ relie $S$ à $M$, le point milieu $A$ attaquant l'entrée $+$ ; on note $u_C$, $u_1$, $u_2$, $i_2$, $u_S$, $i$ sur le schéma.]
+
+**2-a- Expressions de $T_1$ et $T_2$**
+
+- $T_1$ correspond à la durée de l'état haut.
+
+Pendant la charge :
+
+$U_i = U_{BH}$ ; $U_f = E_H = U_{sat}$ ; $U_0 = U_{HB}$. On remplace dans $\Delta t = RC.Log\left(\dfrac{U_f-U_i}{U_f-U_0}\right)$
+
+On obtient : $\underline{T_1 = RC.Log\left(1+\dfrac{2R_1}{R_2}\right)}$
+
+- $T_2$ correspond à la durée de l'état bas.
+
+Pendant la décharge :
+
+$U_i = U_{HB}$ ; $U_f = E_B = -U_{sat}$ et $U_0 = U_{BH}$ on remplace dans $\Delta t = RC.Log\left(\dfrac{U_f-U_i}{U_f-U_0}\right)$
+
+$\underline{T_2 = RC.Log\left(1+\dfrac{2R_1}{R_2}\right)}$
+
+**b- Période du multivibrateur T**
+
+$\underline{T = T_1+T_2 = 2T_1} \rightarrow \underline{T = 2RC.Log\left(1+\dfrac{2R_1}{R_2}\right)}$
+
+**3-a- montrons que la courbe (2) correspond à us :**
+
+La tension $u_C(t)$ comprend une partie de charge et une partie de décharge.
+
+Pour la courbe (1), $u_1(t)$ comprend une partie croissante et une partie décroissante.
+
+Pour la courbe (2), $u_2(t)$ comprend une partie constante positive et une partie constante négative. Donc la courbe (1) correspond à $u_C(t)$ et la courbe (2) à $u_S(t)$.
+
+**b-b₁- Détermination graphique de $E_H$ et $E_B$ :**
+
+$E_H = 15\ V$ et $E_B = -15\ V$
+
+**b₂- Détermination graphique de $U_{BH}$ et $U_{HB}$ :**
+
+$U_{BH} = -7{,}5\ V$ et $U_{HB} = +7{,}5\ V$
+
+**b₃- Détermination graphique de $T_1$ et $T_2$ :**
+
+$T_1 = T_2 = 4\ ms$
+
+**c- Le rapport cyclique :**
+
+$\delta = \dfrac{T_1}{T} = \dfrac{T_1}{2T_1}$ \quad A.N : $\delta = \dfrac{4.10^{-3}}{8.10^{-3}}$ \quad et \quad $\underline{\delta = 50\ \%}$
+
+**Exercice 3**
+
+**1- Définition de l'ultrason :**
+
+- Infrasons : perturbations trop « graves »
+- ultrasons : perturbations trop « aiguës »
+
+**2- Distinction entre les ondes sonores et les autres types d'onde :**
+
+Le son est un mouvement ondulatoire **mécanique**.
+
+**3- Domaines liés à la sensation auditive :**
+
+La parole, la musique, l'enregistrement et la reproduction des sons, la téléphonie, l'amplification, l'audiologie, l'acoustique architecturale, le contrôle acoustique
+
+**4- Domaine d'application des ondes sonores ne faisant pas appel à la sensation auditive :**
+
+La communication sous-marine
