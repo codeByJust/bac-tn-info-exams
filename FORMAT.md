@@ -1,44 +1,51 @@
-# Format des transcriptions
+# Transcription format
 
-Chaque fichier `sujets/<matiere>/<annee>_<session>.md` suit les mêmes conventions. Les connaître
-aide l'IA (et les humains) à exploiter le corpus.
+Every file `sujets/<subject>/<year>_<session>.md` follows the same conventions. Knowing them helps
+an AI (and humans) get the most out of the corpus.
 
-## Frontmatter (en-tête YAML)
+The papers are written in French, so the quoted patterns and the example below keep the French
+wording used in the files.
+
+## Front matter (YAML header)
 
 ```yaml
 ---
 subject: Bases de données
 section: Sciences de l'informatique
 year: 2024
-session: Contrôle        # ou Principale
-coefficient: 1.8         # quand il figure sur le sujet
+session: Contrôle        # or Principale
+coefficient: 1.8         # when it is printed on the paper
 duree: 3h
 pages: 14
 ---
 ```
 
-## Structure du corps
+## Body structure
 
-- `# Exercice N°k (x points)` — un heading par exercice, avec le barème entre parenthèses.
-- `## 1ère Partie : ...` / `### I. ...` — sous-sections (Parties, questions I/II/A/B).
-- Chaque question garde son numéro d'origine et sa formulation exacte (verbatim, y compris les
-  coquilles d'impression).
-- **QCM / Vrai-Faux** : options en liste à puces avec case `☐`.
-- **Tableaux** : tables GFM (markdown standard).
-- **Formules maths** : LaTeX entre `$...$` (ex. `$\int_0^1 f(x)\,dx$`).
-- **Annexes** : `# Annexe de l'exercice N — page NN` suivi de blocs
-  `> [Figure-1 : description détaillée de la figure]` (les figures/aperçus d'écran sont décrits,
-  pas reproduits).
-- **Code (HTML/CSS/JS/PHP/Python)** : blocs de code avec les numéros de ligne du sujet original
-  en préfixe.
-- Les conses d'examen importantes sont conservées en `> **Important :**` (citation).
+- `# Exercice N°k (x points)` — one heading per exercise, with its mark allocation in parentheses.
+- `## 1ère Partie : ...` / `### I. ...` — sub-sections (parts, questions I/II/A/B).
+- Every question keeps its original number and exact wording (verbatim, printing mistakes included).
+- **Multiple choice / True-False**: options as a bulleted list with a `☐` box.
+- **Tables**: GFM tables (standard Markdown).
+- **Maths formulas**: LaTeX between `$...$` (e.g. `$\int_0^1 f(x)\,dx$`).
+- **Annexes**: `# Annexe de l'exercice N — page NN` followed by
+  `> [Figure-1 : detailed description of the figure]` blocks (figures and screenshots are described,
+  not reproduced).
+- **Code (HTML/CSS/JS/PHP/Python)**: code blocks, prefixed with the line numbers of the original
+  paper.
+- Important exam instructions are kept as `> **Important :**` (a blockquote).
 
-## Ce qui a été retiré
+## Answer keys
 
-Pages administratives (en-tête République Tunisienne, cases candidat), pieds de page des sources,
-publicités des sites miroirs. 100 % du contenu d'examen est conservé.
+When the official answer key of a paper is available, it follows the statement in the same file
+under `# CORRIGÉ OFFICIEL`, keeping the exercise numbering of the paper.
 
-## Exemple minimal
+## What was removed
+
+Administrative pages (the "République Tunisienne" header, the candidate boxes), source-site
+footers, mirror-site ads. 100 % of the exam content is kept.
+
+## Minimal example
 
 ```markdown
 ---

@@ -1,67 +1,79 @@
-# Réviser avec ce corpus dans NotebookLM
+# Revising with this corpus in NotebookLM
 
-NotebookLM (https://notebooklm.google.com) est l'outil idéal pour ce dépôt : il indexe les
-fichiers, répond **uniquement à partir des sources** et cite les sujets concernés.
+NotebookLM (<https://notebooklm.google.com>) is the ideal tool for this repository: it indexes the
+files, answers **only from the sources**, and quotes the papers it used.
 
-## 1. Préparer les sources
+## 1. Prepare the sources
 
-1. Téléchargez le dépôt : bouton **Code → Download ZIP**.
-2. Décompressez le ZIP sur votre ordinateur.
-3. Ouvrez [notebooklm.google.com](https://notebooklm.google.com) → **Créer un carnet**.
-4. **Ajouter des sources → Importer des fichiers** (ou glisser-déposer) :
-   - pour réviser **une matière** : glissez tout le dossier `sujets/<matiere>/`
-     (ex. les 36 fichiers de `sujets/bd/`) ;
-   - pour réviser **plusieurs années** : ne glissez que les fichiers concernés
-     (ex. `bd/2020_principale.md` … `bd/2026_principale.md`).
+1. Download the repository with the **Code → Download ZIP** button.
+2. Unzip it on your computer.
+3. Open [notebooklm.google.com](https://notebooklm.google.com) and create a new notebook.
+4. **Add sources → Upload files** (or drag and drop):
+   - to revise **one subject**: drop the whole `sujets/<subject>/` folder (for example the 36 files
+     of `sujets/bd/`);
+   - to revise **several years**: drop only the files you need (for example `bd/2020_principale.md`
+     to `bd/2026_principale.md`).
 
-> 💡 NotebookLM accepte jusqu'à 50 sources par carnet (gratuit). Un sujet ≈ 5–20 Ko, donc
-> 36 sujets d'une matière passent sans problème. Un carnet par matière fonctionne le mieux.
+> 💡 The free plan accepts up to 50 sources per notebook. One paper ≈ 5–20 KB, so the 36 papers of
+> a subject fit without a problem. One notebook per subject works best.
 
-## 2. Ce que vous pouvez demander
+## 2. What you can ask for
 
-### Réviser par thème
+The papers are in French. You can ask in English, French or Arabic; asking in French gives the most
+exact quotations.
+
+### Revise by theme
+
 ```
-D'après les sujets de Bases de données, quels sont les 5 thèmes les plus fréquents ?
-Pour chaque thème, cite les années et sessions concernées.
-```
-
-### Générer des exercices
-```
-Voici le sujet de BD 2024 (session principale). Génère un sujet similaire — même structure,
-même barème (2 + 5 + 13 points) — mais sur la gestion d'une médiathèque.
+From the Databases papers, what are the 5 most frequent themes?
+For each theme, quote the years and sessions where it appears.
 ```
 
-### QCM d'entraînement
-```
-À partir des sujets d'algorithmique, crée un QCM de 10 questions sur la récursivité
-(4 choix, une bonne réponse), avec le corrigé et la justification à la fin.
-```
+### Generate exercises
 
-### S'entraîner à l'examen
 ```
-Prends le sujet de physique 2023 principale. Pose-moi les questions une par une,
-corrige mes réponses, puis donne-moi une note sur 20 à la fin.
+Here is the 2024 Databases paper (main session). Generate a similar paper: same structure,
+same mark allocation (2 + 5 + 13 points), but about running a media library.
 ```
 
-### Comparer les sessions
+### Practice quiz
+
 ```
-Quelles différences entre le sujet de mathématiques 2020 principale et 2020 contrôle ?
-Lesquels des thèmes du sujet de contrôle sont réapparus en principale ?
+From the Algorithmics papers, create a 10-question multiple-choice quiz on recursion
+(4 choices, one correct answer), with the answers and an explanation at the end.
 ```
 
-## 3. Astuces
+### Mock exam
 
-- **Une matière = un carnet** : les réponses restent ciblées et les citations claires.
-- NotebookLM cite ses sources (ex. `2024_principale.md`) — cliquez pour vérifier dans le sujet.
-- Utilisez **NotesMagées/Audio Overview** (« Vue d'ensemble audio ») pour transformer une matière
-  en podcast de révision.
-- Les sujets d'arabe/philosophie sont en arabe : NotebookLM gère, mais posez vos questions
-  dans la même langue pour de meilleurs résultats.
-- Pour un ** bac blanc ** : « Transforme le sujet de physique 2022 contrôle en examen chronométré
-  de 2h : donne-moi les questions sans les réponses, attends ma réponse avant de continuer. »
+```
+Take the 2023 Physics paper (main session). Ask me the questions one by one,
+mark my answers, then give me a grade out of 20 at the end.
+```
 
-## 4. Sans NotebookLM
+### Compare the sessions
 
-- **Gemini / AI Studio** : joignez directement 1 à 3 fichiers `.md` à la conversation —
-  chaque sujet tient dans une pièce jointe.
-- **Gemini CLI** : `git clone` puis lisez les fichiers — le dépôt fait moins de 2 Mo.
+```
+What are the differences between the 2020 Mathematics paper of the main session and the one of
+the resit session? Which themes of the resit paper came back in the main session?
+```
+
+### Work from an answer key
+
+```
+Here is a Mathematics paper and its official answer key. Write your own solution to Exercise 2,
+then compare it with the answer key and point out my mistakes.
+```
+
+## 3. Tips
+
+- **One subject = one notebook**: the answers stay focused and the citations clear.
+- NotebookLM cites its sources (for example `2024_principale.md`): click to check in the paper.
+- Use **Audio Overview** to turn a subject into a revision podcast.
+- For a **timed mock exam**: "Turn the 2022 Physics resit paper into a 2-hour timed exam: give me
+  the questions without the answers, and wait for my answer before continuing."
+
+## 4. Without NotebookLM
+
+- **Gemini / AI Studio**: attach 1 to 3 `.md` files directly to the conversation. Each paper fits
+  in one attachment.
+- **Gemini CLI**: `git clone` the repository, then read the files. It is under 2 MB.

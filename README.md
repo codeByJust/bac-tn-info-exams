@@ -1,74 +1,85 @@
 <p align="center">
-  <img src="docs/banner.svg" alt="Bac Tunisien — Sciences de l'informatique" width="100%" />
+  <img src="docs/banner.svg" alt="Tunisian Bac — Sciences de l'informatique" width="100%" />
 </p>
 
-<h1 align="center">Bac Tunisien — Sciences de l'informatique 🇹🇳</h1>
+<h1 align="center">Tunisian Bac — Sciences de l'informatique 🇹🇳</h1>
 
-<p align="center"><strong>146 sujets d'examen transcrits en Markdown, accompagnés de 34 corrigés officiels — prêts à servir de source à une IA.</strong></p>
+<p align="center"><strong>146 exam papers transcribed to Markdown, with 34 official answer keys — ready to use as a source for an AI.</strong></p>
 
 <p align="center">
-  <a href="#contenu"><img src="https://img.shields.io/badge/sujets-146-0891b2" alt="Sujets" /></a>
-  <a href="#corrigés-disponibles"><img src="https://img.shields.io/badge/corrig%C3%A9s-34-22d3ee" alt="Corrigés" /></a>
-  <img src="https://img.shields.io/badge/mati%C3%A8res-4-0891b2" alt="Matières" />
-  <img src="https://img.shields.io/badge/ann%C3%A9es-2008%E2%80%932026-0e7490" alt="Années" />
+  <a href="#contents"><img src="https://img.shields.io/badge/exam%20papers-146-0891b2" alt="Exam papers" /></a>
+  <a href="#available-answer-keys"><img src="https://img.shields.io/badge/answer%20keys-34-22d3ee" alt="Answer keys" /></a>
+  <img src="https://img.shields.io/badge/subjects-4-0891b2" alt="Subjects" />
+  <img src="https://img.shields.io/badge/years-2008%E2%80%932026-0e7490" alt="Years" />
   <img src="https://img.shields.io/badge/Markdown-000000?logo=markdown&amp;logoColor=white" alt="Markdown" />
 </p>
 
-<p align="center">🌐 <b>Langues / اللغات</b> : <a href="#contenu">Français</a> · <a href="#-النسخة-العربية--الشرح-والدليل">العربية (الشرح والدليل)</a></p>
+<p align="center">🌐 <b>Languages / اللغات</b> : <a href="#contents">English</a> · <a href="#-النسخة-العربية--الشرح-والدليل">العربية (الشرح والدليل)</a></p>
 
-Corpus de **146 sujets d'examen transcrits** du Baccalauréat tunisien (section Sciences de
-l'informatique), sessions principale et contrôle, **2008–2026**. Transcriptions Markdown fidèles
-aux sujets originaux, **34 corrigés officiels**, prêtes à être utilisées comme sources pour une IA
-(Gemini, NotebookLM, ChatGPT…) afin de générer des exercices, réviser ou poser des questions.
+A corpus of **146 transcribed exam papers** from the Tunisian Baccalaureate (*Sciences de
+l'informatique* section), main session and resit session (*contrôle*), **2008–2026**. Faithful
+Markdown transcriptions of the original papers, with **34 official answer keys**, ready to be used
+as sources for an AI (Gemini, NotebookLM, ChatGPT…) to generate exercises, revise or answer
+questions.
 
-## Contenu
+The papers themselves are in French, the language of the exam. Everything else in this repository is
+in English, with an [Arabic guide](#-النسخة-العربية--الشرح-والدليل) as well.
 
-| Matière | Sujets | Corrigés | Période | Points totaux | Index |
+## Contents
+
+| Subject | Exam papers | Answer keys | Years | Total points | Index |
 |---|---|---|---|---|---|
-| **Mathématiques** | 38 | 29 | 2008–2026 | Variable par épreuve | [mathematiques_index.md](index/mathematiques_index.md) |
-| **Algorithmique** | 36 | — | 2009–2026 | 20 pts | [algorithme_index.md](index/algorithme_index.md) |
-| **Physique** | 36 | 5 | 2009–2026 | 20 pts | [physique_index.md](index/physique_index.md) |
-| **Bases de données (BD / STI)** | 36 | — | 2009–2026 | 20 pts | [bd_index.md](index/bd_index.md) |
+| **Mathematics** | 38 | 29 | 2008–2026 | Varies by paper | [mathematiques_index.md](index/mathematiques_index.md) |
+| **Algorithmics** | 36 | — | 2009–2026 | 20 pts | [algorithme_index.md](index/algorithme_index.md) |
+| **Physics** | 36 | 5 | 2009–2026 | 20 pts | [physique_index.md](index/physique_index.md) |
+| **Databases (BD / STI)** | 36 | — | 2009–2026 | 20 pts | [bd_index.md](index/bd_index.md) |
 
-Chaque fichier = **un sujet complet** (énoncés intégraux, annexes décrites, sans les pages
-administratives). Quand un corrigé existe, il suit l'énoncé dans le même fichier, sous le titre
-`# CORRIGÉ OFFICIEL`.
+Each file is **one complete exam paper**: the full statements, annexes described, without the
+administrative pages. When an answer key exists, it follows the paper in the same file, under the
+heading `# CORRIGÉ OFFICIEL`.
 
-### Corrigés disponibles
+### Available answer keys
 
-- **Mathématiques (29)** — sessions principale et contrôle de 2008 à 2019, de 2021 et de 2022, et
-  contrôle 2025.
-- **Physique (5)** — principale 2019 ; principale et contrôle 2021 et 2022.
+- **Mathematics (29)** — main and resit sessions from 2008 to 2019, from 2021 and from 2022, and the
+  2025 resit session.
+- **Physics (5)** — 2019 main session; main and resit sessions of 2021 and 2022.
 
-La collection s'enrichit régulièrement.
+The collection keeps growing.
 
-## Structure du dépôt
+## Repository layout
 
 ```text
-sujets/<matiere>/<annee>_<session>.md     ← un sujet par fichier (avec son corrigé quand il existe)
-index/<matiere>_index.md                  ← tableau récapitulatif par matière
-FORMAT.md                                 ← conventions de transcription
-TUTORIALS/NOTEBOOKLM.md                   ← tutoriel : réviser avec ce corpus dans NotebookLM
+sujets/<subject>/<year>_<session>.md     one exam paper per file (with its answer key when one exists)
+index/<subject>_index.md                  summary table per subject
+FORMAT.md                                 transcription conventions
+TUTORIALS/NOTEBOOKLM.md                   tutorial: revise with this corpus in NotebookLM
 ```
 
-- Conventions de transcription : [FORMAT.md](FORMAT.md)
-- Guide détaillé NotebookLM : [TUTORIALS/NOTEBOOKLM.md](TUTORIALS/NOTEBOOKLM.md)
+The folder is called `sujets/` (French for "papers"), and a session is `principale` (main) or
+`controle` (resit).
 
-## Utiliser ce corpus avec une IA
+- Transcription conventions: [FORMAT.md](FORMAT.md)
+- Detailed NotebookLM guide: [TUTORIALS/NOTEBOOKLM.md](TUTORIALS/NOTEBOOKLM.md)
 
-1. **NotebookLM** *(recommandé pour réviser)* — importez les sujets d'une matière et interrogez votre propre base de révision. Voir [TUTORIALS/NOTEBOOKLM.md](TUTORIALS/NOTEBOOKLM.md).
-2. **Gemini / ChatGPT / AI Studio** — joignez directement 1 à 3 fichiers `.md` (un sujet ≈ 5–20 Ko).
-3. **Gemini CLI / API** — clonez le dépôt et lisez les fichiers localement :
+## Using this corpus with an AI
+
+1. **NotebookLM** *(recommended for revising)* — import the papers of one subject and question your
+   own revision base. See [TUTORIALS/NOTEBOOKLM.md](TUTORIALS/NOTEBOOKLM.md).
+2. **Gemini / ChatGPT / AI Studio** — attach 1 to 3 `.md` files directly (one paper ≈ 5–20 KB).
+3. **Gemini CLI / API** — clone the repository and read the files locally:
    ```bash
    git clone https://github.com/codeByJust/bac-tn-info-exams.git
    ```
 
-### Exemples de prompts
+### Example prompts
 
-- *« Voici le sujet de Bases de données 2024. Génère un sujet similaire (même structure, mêmes points) sur le thème de la gestion d'une bibliothèque. »*
-- *« À partir de ces sujets d'algorithmique, crée un QCM de 10 questions sur la récursivité avec corrigé. »*
-- *« Quels thèmes de physique reviennent le plus souvent au contrôle par rapport à la principale ? »*
-- *« Voici un sujet de mathématiques et son corrigé officiel. Rédige ta solution de l'exercice 2, puis compare-la au corrigé et signale mes erreurs. »*
+- *"Here is the 2024 Databases paper. Generate a similar paper (same structure, same points) about
+  managing a library."*
+- *"From these Algorithmics papers, create a 10-question multiple-choice quiz on recursion, with the
+  answers."*
+- *"Which physics topics come up most often in the resit session compared with the main session?"*
+- *"Here is a Mathematics paper and its official answer key. Write your own solution to Exercise 2,
+  then compare it with the answer key and point out my mistakes."*
 
 ---
 
@@ -80,7 +91,7 @@ TUTORIALS/NOTEBOOKLM.md                   ← tutoriel : réviser avec ce corpus
 
 تم تحويل جميع المواضيع بدقة إلى صيغة **Markdown (`.md`)** لتكون جاهزة للاستخدام المباشر مع أدوات الذكاء الاصطناعي (مثل **NotebookLM** و **Gemini** و **ChatGPT**) للمراجعة، توليد تمارين مشابهة، أو فهم الدروس.
 
-> **ملاحظة:** تحتوي الملفات على **نصّ المواضيع الكامل**، مع وصف الجداول والملاحق. عندما يتوفر إصلاح رسمي (الرياضيات والفيزياء)، يأتي بعد نصّ الموضوع في نفس الملف تحت العنوان `# CORRIGÉ OFFICIEL`.
+> **ملاحظة:** تحتوي الملفات على **نصّ المواضيع الكامل** باللغة الفرنسية، مع وصف الجداول والملاحق. عندما يتوفر إصلاح رسمي (الرياضيات والفيزياء)، يأتي بعد نصّ الموضوع في نفس الملف تحت العنوان `# CORRIGÉ OFFICIEL`.
 
 ### محتوى المكتبة
 
@@ -118,5 +129,6 @@ TUTORIALS/NOTEBOOKLM.md                   ← tutoriel : réviser avec ce corpus
 
 ## Sources
 
-Sujets et corrigés officiels du Ministère de l'Éducation (Tunisie), collectés via bacweb.tn (API
-publique) et reviserbac.tn. Documents officiels d'examen, retranscrits à des fins pédagogiques.
+Official exam papers and answer keys from the Tunisian Ministry of Education, collected via
+bacweb.tn (public API) and reviserbac.tn. Official exam documents, transcribed for educational
+purposes.
