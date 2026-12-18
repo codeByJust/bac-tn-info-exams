@@ -7,81 +7,206 @@ session: Contrôle
 
 # Exercice 1 (4 points)
 
-On considère le plan complexe muni d'un repère orthonormé $(O, \vec{u}, \vec{v})$.
+**1)** Le plan complexe est muni d'un repère orthonormé $(O, \vec{u}, \vec{v})$. On considère les points $A$ et $B$ d'affixes respectives $z_A = 1 + i$ et $z_B = -1 + i$.
 
-**1)** On désigne par $A$, $B$, $C$ et $D$ les points d'affixes respectives $i$, $-i$, $1 - i$ et $1 + i$.
+- a) Montrer que le triangle $OAB$ est isocèle et rectangle.
+- b) Déterminer l'affixe du point $C$ tel que $OACB$ est un carré.
 
-- a) Placer les points $A$, $B$, $C$ et $D$.
-- b) Montrer que le quadrilatère $ABCD$ est un rectangle.
+**2)** On considère, dans l'ensemble $\mathbb{C}$ des nombres complexes, l'équation $(E) : z^2 + ibz - 2 = 0$ où $b$ est un nombre réel.
 
-**2)** Pour tout point $M$ du plan d'affixe $z$ tel que $z = x + iy$ ($x$ et $y$ réels), on pose $f(z) = |z - i|^2 + |z + i|^2 + |z - (1 - i)|^2 + |z - (1 + i)|^2$.
+- a) Déterminer $b$ pour que $(1 + i)$ soit une solution de l'équation $(E)$.
+- b) Pour la valeur de $b$ trouvée, déterminer la deuxième solution de l'équation $(E)$.
 
-- a) Montrer que $f(z) = 4(|z|^2 + |z - 1|^2 + 1)$.
-- b) En déduire le minimum de $f$ et le point pour lequel ce minimum est atteint.
+# Exercice 2 (6 points)
 
-# Exercice 2 (5 points)
+On considère une fonction $f$ définie, continue et dérivable sur $\mathbb{R} \setminus \{2\}$ et dont le tableau de variation est le suivant :
 
-**1)** Soit $z = x + iy$ un nombre complexe. On considère l'équation $(E) : z^2 - 2\bar{z} + 1 = 0$.
+| $x$ | $-\infty$ |  | $-1$ |  | $2$ |  | $+\infty$ |
+|---|---|---|---|---|---|---|---|
+| $f'(x)$ |  | $-$ | $0$ | $+$ | ‖ | $+$ |  |
+| $f$ | $1$ | $\searrow$ | $0$ | $\nearrow +\infty$ | ‖ | $-\infty \nearrow$ | $-3$ |
 
-- a) Montrer que $z$ solution de $(E)$ si et seulement si
+On note $\mathscr{C}$ la courbe représentative de $f$ dans un repère orthonormé.
 
-  $$\begin{cases} x^2 - y^2 - 2x + 1 = 0, \\ 2xy + 2y = 0. \end{cases}$$
+**1)** Répondre par vrai ou faux sans justification.
 
-- b) Résoudre le système et en déduire les solutions de $(E)$.
+- a) $0$ est un minimum local de $f$.
+- b) La droite d'équation $x = 2$ est une asymptote à $\mathscr{C}$.
+- c) La droite d'équation $y = -3$ est une asymptote à $\mathscr{C}$.
+- d) La courbe $\mathscr{C}$ admet une asymptote oblique.
 
-**2)** Soit $f$ une fonction définie sur $\mathbb{R}$ par $f(x) = ax^3 + bx^2 + cx + d$ où $a$, $b$, $c$ et $d$ sont des réels tels que $f(-1) = 0$, $f(0) = 0$ et $f(1) = 0$.
+**2)** Déterminer le signe de $f'(x)$ pour $x \in\, ]-\infty, 2[\ \cup\ ]2, +\infty[$.
 
-- a) Montrer que $(x + 1)$, $x$ et $(x - 1)$ sont des facteurs de $f(x)$.
-- b) En déduire l'expression de $f(x)$ en fonction de $a$.
-- c) Calculer $f'(0)$ et $f'(1)$.
+**3)** Soit la fonction $g$ définie par : $g(x) = \ln(|f(x)|)$.
 
-# Exercice 3 (3 points)
+- a) Montrer que $g$ est définie sur l'ensemble $\mathbb{R} \setminus \{-1, 2\}$.
+- b) Donner le tableau de variation de $g$.
+- c) Donner une allure de la courbe $\mathscr{C}'$ de $g$ dans un repère orthonormé.
 
-On considère la suite $(U_n)$ définie par $\begin{cases} U_0 = 0 \\ U_{n+1} = \dfrac{1}{2}U_n + \dfrac{1}{2}, \text{ pour tout } n \in \mathbb{N}. \end{cases}$
+# Exercice 3 (5 points)
 
-**1)**
+Un graphe orienté $G$ de sommets ①, ②, ③ et ④ est défini par sa matrice
 
-- a) Calculer $U_1$ et $U_2$.
-- b) Montrer par récurrence que, pour tout $n \in \mathbb{N}$, $U_n = 1 - \dfrac{1}{2^n}$.
-
-**2)** On considère la suite $(V_n)$ définie par $\begin{cases} V_0 = 1 \\ V_{n+1} = \dfrac{V_n}{1 + V_n}, \text{ pour tout } n \in \mathbb{N}. \end{cases}$
-
-- a) Calculer $V_1$ et $V_2$.
-- b) Montrer par récurrence que, pour tout $n \in \mathbb{N}$, $V_n = \dfrac{1}{n + 1}$.
-- c) En déduire $\lim\limits_{n \to +\infty} V_n$.
-
-# Exercice 4 (4 points)
-
-Soit la fonction $f$ définie sur $\mathbb{R}$ par $f(x) = (x - 1)e^x$ et on désigne par $(\mathscr{C})$ sa courbe représentative dans un repère orthonormé $(O, \vec{i}, \vec{j})$.
+$$M = \begin{pmatrix} 0 & 0 & 1 & 1 \\ 1 & 0 & 1 & 0 \\ 0 & 0 & 0 & 1 \\ 1 & 0 & 1 & 0 \end{pmatrix}$$
 
 **1)**
 
-- a) Calculer $\lim\limits_{x \to -\infty} f(x)$ et $\lim\limits_{x \to +\infty} f(x)$.
-- b) Montrer que pour tout $x \in \mathbb{R}$, $f'(x) = (x + 1)e^x$.
-- c) Dresser le tableau de variation de $f$.
+- a) Quel est le nombre d'arcs aboutissant au sommet ③ ?
+- b) Quel est le nombre d'arcs issus du sommet ③ ?
 
-**2)**
+**2)** Dessiner le graphe $G$.
 
-- a) Montrer que pour tout $x \leq 0$, on a $f(x) \leq 0$ et que pour tout $x \geq 2$, on a $f(x) \geq 0$.
-- b) Calculer l'aire de la partie du plan limitée par la courbe $(\mathscr{C})$, l'axe des abscisses et les droites d'équations $x = 0$ et $x = 1$.
+**3)** Donner deux chemins de longueur 3 allant du sommet ② au sommet ①.
 
-**3)** Tracer la courbe $(\mathscr{C})$.
+# Exercice 4 (5 points)
 
-# Exercice 5 (4 points)
+**1)** Soit dans $\mathbb{Z} \times \mathbb{Z}$ l'équation $(E) : 11x - 5y = 2$.
 
-Une urne contient 10 jetons indiscernables au toucher, dont 4 portent le numéro 0 et 6 portent le numéro 1. On tire successivement et sans remise 3 jetons.
+- a) Vérifier que $(2, 4)$ est une solution de $(E)$.
+- b) Montrer que $(x, y)$ est solution de $(E)$ si et seulement si : $11(x - 2) = 5(y - 4)$.
+- c) En déduire les solutions de $(E)$.
 
-**1)**
+**2)** Soit $n$ un entier naturel non nul. On pose $a = 5n + 2$ et $b = 7n + 5$.
 
-- a) Calculer la probabilité pour que le premier jeton tiré soit 0.
-- b) Calculer la probabilité pour que le deuxième jeton tiré soit 0 sachant que le premier est 0.
-- c) En déduire la probabilité pour que les trois jetons tirés soient 0.
+- a) Calculer $7a - 5b$ et en déduire que $PGCD(a, b) = 1$ ou $PGCD(a, b) = 11$.
+- b) Déterminer, en utilisant 1), les entiers naturels non nuls $n$ tels que $PGCD(a, b) = 11$.
 
-**2)**
 
-- a) Calculer la probabilité pour que les trois jetons tirés soient 1.
-- b) Calculer la probabilité pour que parmi les trois jetons tirés il y en ait exactement deux 1 et un 0.
-- c) En déduire la probabilité pour qu'il y ait au moins un 0 parmi les trois jetons tirés.
-- d) Calculer la probabilité pour qu'il y ait exactement un 0 parmi les trois jetons tirés.
-- e) Calculer la probabilité pour qu'il y ait exactement deux 0 parmi les trois jetons tirés.
-- f) En déduire la probabilité pour qu'il y ait exactement trois 0 parmi les trois jetons tirés et comparer au résultat de 1) c).
+---
+
+# CORRIGÉ OFFICIEL
+
+> Transcription verbatim du corrigé officiel (document source : PDF « Corrigé (Mathématiques) —
+> Section : Sciences de l'Information — Session de contrôle 2008 »). Rédaction d'origine conservée,
+> y compris les coquilles d'impression. Les figures sont décrites en `> [Figure-N : ...]` ou
+> reproduites en tableau GFM.
+> Note de transcription : le document source structure chaque exercice en « Contenu » et « Aptitudes
+> visées ». À la question 2) de l'exercice 2, le tableau est intitulé « f(x) » dans le document
+> source alors que la question porte sur le signe de f'(x) ; il est reproduit tel quel et signalé.
+
+## Exercice 1 (4 points)
+
+**Contenu :** Nombres complexes
+
+**Aptitudes visées :** Déterminer le module d'un nombre complexe, résoudre une équation du second
+degré à coefficients complexes.
+
+### 1) a)
+
+$OA = OB = \sqrt{2} \Rightarrow OAB$ est isocèle rectangle en $A$.
+
+### 1) b)
+
+Pour que $OABC$ soit un carré il suffit que $\overrightarrow{OB} = \overrightarrow{AC}$
+
+$\overrightarrow{OB} = \overrightarrow{AC} \Leftrightarrow z_{\overrightarrow{OB}} = z_{\overrightarrow{AC}} \Leftrightarrow -1 + i = z_C - (1 + i) \Leftrightarrow z_C = 2i$
+
+### 2) a)
+
+$(1 + i)$ est solution de $(E)$ $\Leftrightarrow (1 + i)^2 + ib(1 + i) - 2 = 0$ $\Leftrightarrow b = \dfrac{2 - 2i}{-(1 - i)} = -2$
+
+### 2) b)
+
+$z^2 - 2iz - 2 = 0$, $\Delta' = 1$
+
+$S_{\mathbb{C}} = \{\, z_1 = 1 + i\ ;\ z_2 = -1 + i\, \}$
+
+## Exercice 2 (6 points)
+
+**Contenu :** Fonctions numériques d'une variable réelle.
+
+**Aptitudes visées :** Exploiter un tableau de variation pour : donner des asymptotes; le signe
+d'une fonction, des solutions d'une équation, tracer la courbe d'une fonction.
+
+### 1)
+
+**a)** Vrai **b)** Vrai **c)** Vrai **d)** Faux
+
+### 2)
+
+| $x$ | $-\infty$ |  | $2$ |  | $+\infty$ |
+|---|---|---|---|---|---|
+| $f(x)$ |  | $+$ | ‖ | $-$ |  |
+
+> (Le corrigé officiel intitule ce tableau « f(x) » et donne le signe de $f(x)$, alors que la
+> question porte sur le signe de $f'(x)$.)
+
+### 3)
+
+**a)** $D_g = \{\, x \in D_f\ /\ |f(x)| \neq 0\, \}$
+
+Or $D_f = \mathbb{R} \setminus \{2\}$ et $f(x) = 0 \Leftrightarrow x = -1$
+
+d'où $D_g = \mathbb{R} \setminus \{-1\ ;\ 2\}$
+
+**b)**
+
+| $x$ | $-\infty$ |  | $-1$ |  | $2$ |  | $+\infty$ |
+|---|---|---|---|---|---|---|---|
+| $g'(x)$ |  | $-$ |  | $+$ |  | $-$ |  |
+| $g(x)$ | $0$ | $\searrow$ | $-\infty$ | $\nearrow$ | $+\infty$ ‖ $+\infty$ | $\searrow$ | $\ln 3$ |
+
+**c)**
+
+> [Figure-1 : allure de la courbe $\mathscr{C}'$ de $g$ dans un repère orthonormé — droites verticales
+> d'équations $x = -1$ et $x = 2$ (asymptotes) et droite horizontale d'équation $y = \ln 3$ ; la
+> courbe part de $0$ en $-\infty$, descend vers $-\infty$ au voisinage de $-1$, remonte de $-\infty$
+> à $+\infty$ entre $-1$ et $2$ en coupant l'axe des abscisses, puis descend de $+\infty$ au
+> voisinage de $2$ vers $\ln 3$ en $+\infty$.]
+
+## Exercice 3 (5 points)
+
+**Contenu :** Graphes orientés.
+
+**Aptitudes visées :** Reconnaitre un graphe à partir de sa matrice associée, reconnaitre une
+chaîne eulérienne.
+
+### 1)
+
+**a)** Trois arcs ; $\sum\limits_{i=1}^{4} a_{i3} = 3$ (arcs rentrants)
+
+**b)** Un seul arc ; $\sum\limits_{j=1}^{4} a_{3j} = 1$ (arcs sortants)
+
+### 2)
+
+> [Figure-2 : dessin du graphe $G$ — sommets ① en haut à gauche, ② en haut à droite, ④ en bas à
+> gauche et ③ en bas à droite, reliés par les sept arcs de la matrice $M$ (①→③, ①→④, ②→①, ②→③,
+> ③→④, ④→①, ④→③).]
+
+### 3)
+
+(2) → (3) → (4) → (1)
+
+(2) → (1) → (4) → (1)
+
+## Exercice 4 (5 points)
+
+**Contenu :** Arithmétique : résolution des équations du type : ax+by=c
+
+**Aptitudes visées :** Connaître et utiliser les propriétés de la divisibilité dans ℤ, Calculer
+le pgcd de deux entiers, reconnaitre que deux entiers sont premiers entre eux, résoudre dans ℤ²,
+des équations du type : ax+by=c.
+
+### 1)
+
+**a)** $11 \times 2 - 5 \times 4 = 2$
+
+**b)** $\begin{cases} 11x - 5y = 2 \\ 11 \times 2 - 5 \times 4 = 2 \end{cases} \Leftrightarrow 11(x - 2) = 5(y - 4)$
+
+**c)** $11 \wedge 5 = 1$ donc $(x - 2) = 5k \Leftrightarrow x = 2 + 5k$ et $y = 4 + 11k$ ($k \in \mathbb{Z}$)
+
+$S_{\mathbb{Z}^2} = \{\, (2 + 5k\ ,\ 4 + 11k)\ ,\ k \in \mathbb{Z}\, \}$
+
+### 2)
+
+**a)** $7a - 5b = 35n + 14 - 35n - 25 = -11$
+
+$PGCD(a, b)$ divise $-11$ d'où $PGCD(a, b) = 1$ ou $PGCD(a, b) = 11$
+
+**b)** $\begin{cases} 11\ \text{divise}\ a \\ 11\ \text{divise}\ b \end{cases}$ $\Leftrightarrow$ $\begin{cases} a = 11a' \\ b = 11b' \end{cases}$ ( $PGCD(a', b') = 1$ ) $\Leftrightarrow 5n + 2 = 11a'$ $\Leftrightarrow 11a' - 5n = 2$
+
+d'après 1) $a' = 2 + 5k$, $n = 4 + 11k$, $k \in \mathbb{Z}$
+
+$a = 11a' = 22 + 55k$, $b = 7n + 5 = 7(4 + 11k) + 5 = 77k + 33$, $k \in \mathbb{Z}$
+
+$S_{\mathbb{Z}^2} = \{\, (22 + 55k\ ,\ 33 + 77k)\ ,\ k \in \mathbb{Z}\, \}$
