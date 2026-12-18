@@ -155,3 +155,196 @@ $$U_{Sm} = \frac{U_{Em}}{\sqrt{1 + (2\pi N R C)^2}}$$
 - b- Enumérer les avantages du nano condensateur par rapport à une batterie lithium-ion.
 
 **3-** Indiquer la cause qui fait que le nano condensateur soit utile dans le domaine spatial.
+
+---
+
+# CORRIGÉ OFFICIEL
+
+> Transcription verbatim du corrigé officiel (document source : PDF « Corrigé de l'épreuve »,
+> Épreuve : Sciences physiques, Section : Sciences de l'informatique, Session de contrôle 2022,
+> durée 3 h, coefficient 2). Barème et rédaction d'origine conservés, y compris les coquilles
+> d'impression. Les figures et schémas sont décrits en `> [Figure-N : ...]`.
+
+## Chimie (5 points)
+
+**1- Schéma du dispositif expérimental**
+
+Voir annexe
+
+> [Figure-1 : dispositif de dosage dessiné sur la page annexe. Une burette graduée sur support, remplie de la solution de $KMnO_4$, surplombe un bécher posé sur un agitateur magnétique (barreau aimanté et boîtier) contenant la solution de $FeSO_4$ ; étiquettes « Burette », « Solution de $KMnO_4$ », « Becher », « Solution de $FeSO_4$ ».]
+
+**2-**
+
+- **Définition de l'équivalence :**
+
+Au cours de la réaction des ions permanganate $MnO_4^-$ avec les ions fer(II) $Fe^{2+}$ l'équivalence est réalisée lorsque les réactifs $MnO_4^-$ et $Fe^{2+}$ sont mélangés dans les proportions stœchiométriques de la réaction d'oxydation
+
+- **Comment détecter l'équivalence :**
+
+On la détecte par la persistance de la coloration rose violette
+
+**3-** La réponse ‘’a‘’ : Difficulté de repérer le point d'équivalence avec précision.
+
+**4- a- Expression de $n_{Fe^{2+}}$ en fonction de $C_1$' et $V_E$' à l'équivalence du 2ème dosage:**
+
+D'après l'équation du dosage, à l'équivalence on a : $n_{Fe^{2+}} = 5C_1'V_E'$
+
+**b- Expression de $n_{Fe2+}$ en fonction de $C_1$ et $V_E$' à l'équivalence :**
+
+$n_{Fe2+} = 5(C_1/100)V_E'$
+
+**c- Détermination de C :**
+
+$n_{Fe^{2+}} = \dfrac{5CV_E'}{100} \Rightarrow CV = \dfrac{5CV_E'}{100} \Rightarrow C = \dfrac{5CV_E'}{100V}$
+
+**A.N :** $C = 8{,}1\ 10^{-2}\text{mol.L}^{-1}$
+
+**5- Calcul de la masse m de sulfate de ferII**
+
+$C = \dfrac{m}{M.V} \Rightarrow m = C.M.V$
+
+**A.N :** $m = 11{,}26\ g$
+
+## Physique (15 points)
+
+**Exercice 1**
+
+**1- Calcul de N :**
+
+$N = \dfrac{1}{T} = \dfrac{1}{6\times 0{,}5.10^{-3}} = 333Hz$
+
+**2-**
+
+**a- Montrons que $S_2$ correspond à $u(t)$ :**
+
+$U_m = 10\ V$ donc $\dfrac{U_m}{5V/div} = 2div \Rightarrow S_2$ correspond à $u(t)$
+
+**b- Montrons que le circuit est inductif :**
+
+$u(t)$ est en avance de phase par rapport à $u_R(t)$ donc le circuit est inductif.
+
+**c-**
+
+- **Amplitude de $u_R(t)$ :** $U_{Rm} = 3\times 1 = 3\ V$
+- **Déphasage entre u et i :** $(\varphi_u - \varphi_i) = \dfrac{2\pi\Delta t}{T} = \dfrac{2\pi\times 1}{6} = \dfrac{\pi}{3}\ rad$
+
+**3-**
+
+**a- Représentation de Fresnel :**
+
+Voir annexe
+
+> [Figure-3 : construction de Fresnel dans le plan (axes « Axe des phases » en abscisses et vecteurs en ordonnées). Le vecteur $\vec{U_m}$ est dirigé vers le haut avec un angle $\dfrac{\pi}{3}$ rad par rapport à l'axe des phases. Sur l'axe : $OA = R I_m$, $AB = r I_m$, $BC = L\omega I_m$ (vertical) et le point $D$ au-dessus avec $CD = \dfrac{I_m}{2\pi NC}$. Échelle : $1V \longrightarrow 1cm$.]
+
+**b- Déduction de $I_m$**
+
+$I_m = \dfrac{U_{rm}}{r}$ \quad A.N \quad $I_m = \dfrac{2}{10} = 0{,}2A$
+
+($U_{rm} = 2\ V$ est obtenue à partir de la construction de Fresnel)
+
+**c-**
+
+- **valeur de R :** $R = \dfrac{U_{Rm}}{I_m}$ \quad A.N \quad $R = \dfrac{3}{0{,}2} = 15\Omega$
+
+($U_{Rm} = 3\ V$ est obtenue à partir de la construction de Fresnel)
+
+- **valeur de L :** $L = \dfrac{15{,}2}{\omega.I_m} = \dfrac{15{,}2}{2\pi N.I_m} = 36\ 10^{-3}H$
+
+($U_{Lm} = 15{,}2\ V$ est obtenue à partir de la construction de Fresnel)
+
+- **valeur de C :** $\dfrac{I_m}{C\omega} = 6{,}5V \Rightarrow C = \dfrac{I_m}{2\pi N\times 6{,}5} = 14{,}7\ 10^{-6}F$
+
+($U_{Cm} = 6{,}5\ V$ est obtenue à partir de la construction de Fresnel)
+
+**4- Comparaison de C et $C_0$ :**
+
+Le circuit est inductif donc $L\omega > \dfrac{1}{C\omega}$
+
+Pour que le circuit soit à la résonance d'intensité il faut que : $\dfrac{1}{C\omega}$ augmente et devient égal à $L\omega$ donc il faut diminuer $C$
+
+alors $C_0 < C$
+
+**Exercice 2**
+
+**1- Définition du filtre électrique :**
+
+On appelle filtre électrique tout quadripôle ne transmettant que les signaux électriques dont les fréquences sont comprises dans un domaine de fréquence déterminé.
+
+**2-**
+
+**a- Pourquoi le filtre est passe-bas :**
+
+Le filtre ne transmet que les tensions de basses fréquences sans amplifier leurs amplitudes.
+
+**b- Identification de $D_1$ et $D_2$ :**
+
+- $D_1$ résistor
+- $D_2$ condensateur
+
+**3-**
+
+**a- La transmittance T et le gain G**
+
+- $T = \dfrac{U_{Sm}}{U_{Em}} = \dfrac{1}{\sqrt{1+(2\pi NRC)^2}}$
+
+- $G = 20\log T = 20\log\dfrac{1}{\sqrt{1+(2\pi NRC)^2}} = -10.\log(1+(2\pi NRC)^2)$
+
+**b- Fréquence de coupure**
+
+A la fréquence de coupure on a $T = \dfrac{T_0}{\sqrt{2}}$ ; ($T_0 = 1$) donc
+
+$\dfrac{1}{\sqrt{1+(2\pi NRC)^2}} = \dfrac{1}{\sqrt{2}}$ alors on a $2\pi N_cRC = 1$
+
+ce qui donne $N_c = \dfrac{1}{2\pi RC}$
+
+**c- Détermination graphique de $N_c$**
+
+D'après la courbe : pour $G = G_0 - 3dB$ on a $N_c = 200\ Hz$
+
+**d- Valeur de C :**
+
+$C = \dfrac{1}{2\pi RN_c} = 15{,}9\ .10^{-6}\ F$
+
+**4-**
+
+**a- Nature du filtre :**
+
+Filtre passe haut
+
+**b- Fréquence de coupure $N_c$**
+
+$N_c' = \dfrac{1}{2\pi RC} = N_c = 200\ Hz$
+
+**c- Allure de la courbe $G' = f(N)$**
+
+Voir annexe
+
+> [Figure-5 : réseau de courbes de gain sur papier semi-logarithmique (échelle logarithmique de $10$ à $10000$ Hz, gain en dB de $0$ à $-7$). Une courbe décroissante (passe-bas) et une courbe croissante (passe haut, symétrique) se croisent sur l'axe des abscisses au point d'abscisse $200\ Hz$ à $-3\ dB$.]
+
+**Exercice 3**
+
+**1-**
+
+**a- Expression de la capacité C d'un condensateur plan:**
+
+$C = \varepsilon\dfrac{S}{e}$
+
+**b- Justification à partir du texte de cette expression :**
+
+Il faut savoir que la « capacité » de stockage d'un condensateur est limitée par sa surface.
+
+**2-**
+
+**a- Idée de Schindall :**
+
+L'idée de Schindall est donc de tapisser les électrodes d'une chevelure de nanotubes, ce qui accroît considérablement la surface.
+
+**b- Avantages du nano-condensateur par rapport à la batterie lithium-ion :**
+
+- il est plus léger d'un tiers,
+- peut se recharger en quelques minutes, voire quelques secondes, suivant l'intensité du courant,
+- Il n'a que très peu de « mémoire de charge » : 600 000 cycles de charge-décharge.
+
+**3- Pourquoi l'utilité dans le domaine spatial du nano-condensateur :**
+
+Dans le spatial, la longévité est primordiale, c'est la cause de l'utilité du nano-condensateur.
