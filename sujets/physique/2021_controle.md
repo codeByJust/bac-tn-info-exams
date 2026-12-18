@@ -134,3 +134,157 @@ L'une des courbes de la figure ci-après (**figure-4** et **figure-5**) représe
 - c- à partir de combien de **dB** l'atténuation devient non audible.
 
 **2-** Donner le nombre de fréquences de coupure d'un filtre passe-bande.
+
+---
+
+# CORRIGÉ OFFICIEL
+
+> Transcription verbatim du corrigé officiel (document source : PDF « Corrigé »,
+> Matière : Sciences physiques, Section : Sciences de l'informatique, Session de contrôle 2021).
+> Coquilles d'impression conservées. Les figures et schémas sont décrits en `> [Figure-N : ...]`.
+
+## Chimie (5 points)
+
+**1.**
+
+**a.** $C = \dfrac{n}{V_S}$ avec $n = \dfrac{m_A}{M_A}$ alors $C = \dfrac{m_A}{V_S M_A}$
+
+C : la concentration molaire
+
+n : nombre de moles
+
+$V_S$ : volume de la solution
+
+**b.** $\alpha = \dfrac{m_A}{m_S}$ et $C = \dfrac{m_A}{V_S M_A}$ ; alors $\dfrac{\alpha}{C} = \dfrac{V_S.M_A}{m_S} \Rightarrow M_A = \dfrac{\alpha.m_S}{C.V_S}$
+
+**c.** $M_A = \dfrac{\alpha.m_S}{C.V_S} = \dfrac{0{,}2\times 95{,}7}{3{,}3\times 0{,}1} \Rightarrow M_A = 58\ \text{g.mol}^{-1}$
+
+**d.** (A) de formule brute $C_nH_{2n}O$ donc $M_A = 14n+16 \Rightarrow n = \dfrac{M_A-16}{14} = \dfrac{58-16}{14} \Rightarrow n = 3 \Rightarrow$ la formule de (A) est $C_3H_6O$.
+
+**2.**
+
+**a.** (A) rosit le réactif de Schiff donc c'est un aldéhyde de formule semi-développée :
+
+$CH_3-CH_2-\underset{\overset{||}{O}}{C}-H$
+
+**b.**
+
+(B) : alcool primaire
+
+(B) : $CH_3-CH_2-CH_2-OH$
+
+**c.** L'oxydation ménagée de (B) par un excès de solution oxydante conduit à un acide carboxylique, alors (D) est : $CH_3-CH_2-\underset{\overset{||}{O}}{C}-OH$
+
+**3.**
+
+**a.** (B') est un isomère de (B) (même formule brute) donc (B') est un alcool secondaire de formule semi-développée :
+
+$CH_3-\underset{\underset{|}{OH}}{CH}-CH_3$
+
+**b.** (D') : $CH_3-\underset{\overset{||}{O}}{C}-CH_3$ \quad Cétone
+
+## Physique (15 points)
+
+**Exercice 1**
+
+**I. 1. a.**
+
+> [Figure : montage avec un GBF, une résistance en série dans la branche de gauche et un circuit $LC$ en parallèle (condensateur $C$ et bobine $L$) ; la voie $Y_1$ est prise aux bornes du dipôle, la voie $Y_2$ aux bornes de la bobine.]
+
+**b.** $\forall N$ on a : $\varphi_u > \varphi_{u_C} \Rightarrow$ la courbe $\mathcal{C}$ correspond à $u(t)$.
+
+Ou bien : $U(0) = a.\sin(0) = 0 \Rightarrow \mathcal{C}$ correspond à $u(t)$.
+
+**2.**
+
+**a.** $T_1 = 10\ ms$ (à partir de la courbe) $\Rightarrow$ $N_1 = \dfrac{1}{T_1} = 100\ Hz$.
+
+**b.** $\varphi_u-\varphi_{u_C} = \omega.\Delta t = \dfrac{2\pi.\Delta t}{T_1} = \dfrac{\pi}{2}\text{rad}$
+
+**3.** $\varphi_u-\varphi_{u_C} = \dfrac{\pi}{2}$ ; $\varphi_{u_C} = \varphi_q$ et $i = \dfrac{dq}{dt} \Rightarrow \varphi_q = \varphi_i-\dfrac{\pi}{2}$ **donc**
+
+$\varphi_u-\left(\varphi_i-\dfrac{\pi}{2}\right) = \dfrac{\pi}{2}$
+
+Ce qui donne $\varphi_u-\varphi_i+\dfrac{\pi}{2} = \dfrac{\pi}{2} \Rightarrow \varphi_u-\varphi_i = 0$ : donc le circuit est le siège d'une résonance d'intensité.
+
+**4.**
+
+**a.** Résonance d'intensité donc $\operatorname{tg}(\varphi_u-\varphi_i) = \dfrac{L\omega-1/C\omega}{R+r} = 0$
+
+$\iff L\omega-\dfrac{1}{C\omega} = 0$ alors $L = \dfrac{1}{C\omega^2} = 0{,}5\ H$.
+
+**b.** $Z = R+r = \dfrac{U_m}{I_m} = \dfrac{U_m}{\omega Q_m} = \dfrac{U_m}{2\pi N.C.U_{cm}} \Rightarrow$
+
+$r = \dfrac{U_m}{2\pi N.C U_{cm}}-R$ \quad **A.N** $r = 9{,}155\ \Omega$
+
+**c.** $I_1 = \dfrac{1}{\sqrt{2}}\dfrac{U_m}{R+r} = 0{,}022A$ ($I_1 = I_m/\sqrt{2}$)
+
+**5.** $E = \dfrac{1}{2}Li^2+\dfrac{1}{2}Cu_C^2$
+
+Pour $i = I_m$ $u_C = 0$ alors $E = \dfrac{1}{2}LI_m^2 = LI_1^2$ \quad AN $E = 2{,}42\ 10^{-4}j$
+
+**II.**
+
+**1.** $Z > R$ donc $U_m > U_{Rm}$ alors pour la même sensibilité de l'oscilloscope la courbe $(C'_2)$ correspond à $u(t)$.
+
+**2.**
+
+**a.** $U_m = 5V$ donc 1 carreau correspond à 1 V alors $U_{Rm} = 3\ V$.
+
+**b.**
+
+- $\varphi_u-\varphi_{uR} = -\dfrac{2\pi.\Delta t}{T_1} = -\dfrac{2\pi\times 1}{12} = -\dfrac{\pi}{6}\text{rad}$. ($u(t)$ en avance de phase par rapport à $u_R(t)$).
+- $\varphi_u-\varphi_{uR} < 0$ donc $\varphi_u-\varphi_i < 0$ le circuit est inductif.
+
+**c.** $I_2 = \dfrac{I_{2m}}{\sqrt{2}} = \dfrac{U_{Rm}}{R\sqrt{2}} = \dfrac{3}{150\sqrt{2}} = 10^{-2}\sqrt{2}A$.
+
+**Exercice 2**
+
+**1.** Le coton évite la réflexion de l'onde.
+
+**2.**
+
+**a.** La courbe I correspond au diagramme de mouvement de M car M commence son mouvement après un retard $\Theta$. La courbe II correspond à l'aspect de la corde à la date $t_1$
+
+**b.**
+
+- $T = 2.10^{-2}\ s$.
+- $\lambda = 0{,}2\ m$.
+- $a = 4\ mm$.
+
+**3.**
+
+**a.** $v = \dfrac{\lambda}{T} = 10\ m.s^{-1}$.
+
+**b.**
+
+- $x_M = v.\Theta = v\times 1{,}25T = 1{,}25\lambda = 0{,}25\ m$.
+- $t_1 = \dfrac{x_{F1}}{v} = \dfrac{2\lambda}{v} = 2T = 4.10^{-2}\ s$.
+
+**4.**
+
+**a.** $y_S(t) = a.\sin(2\pi Nt+\varphi_S)$ ; $a = 4.10^{-2}s$ ; $N = 50Hz$ et $\varphi_S = 0$ car M répète le mouvement de S avec un retard $\Theta$ et on voit que M débute son mouvement vers le haut donc $\varphi_S = 0$.
+
+Alors $y_S(t) = 4.10^{-3}.\sin(100\pi t)$ pour $t \geq 0$
+
+**b.**
+
+$y_M(t) = y_S(t-\Theta) = \begin{cases} 0 & \text{si } t \leq \Theta = 1{,}25T \\[2mm] 4.10^{-3}.\sin(100\pi t - 100\pi\times 1{,}25T) = 4.10^{-3}.\sin(100\pi t - \pi/2) & \text{si } t \geq 1{,}25T \end{cases}$
+
+**c.** $\varphi_S-\varphi_M = \pi/2$ donc le point M vibre en quadrature retard de phase par rapport à S.
+
+**Exercice 3**
+
+**1.**
+
+**a.** Un filtre électrique sert à supprimer des plages de fréquences. Il est souvent utilisé en techno afin de rendre les parties répétitives vivantes.
+
+**b.**
+
+- Filtre passe bas \} destinés aux extrémités de la plage de fréquences.
+- Filtre passe haut
+- Filtre passe bande : agit à l'intérieur de la plage de fréquences.
+
+**c.** À partir de 3 dB l'atténuation devient non audible.
+
+**2.** Un filtre passe bande possède deux fréquences de coupure.
