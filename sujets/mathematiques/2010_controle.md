@@ -5,73 +5,96 @@ year: 2010
 session: Contrôle
 ---
 
-# Exercice 1 (5 points)
+> **Note de transcription :** la première version de ce fichier contenait un sujet erroné
+> (celui d'un autre examen). Il a été retranscrit intégralement depuis le PDF sujet officiel
+> « Examen du Baccalauréat — Session de Juin 2010, session de contrôle, section Sciences de
+> l'informatique, épreuve de Mathématiques (durée 3h, coefficient 3) ».
 
-**1)** Soient les matrices
+# Exercice 1 (4 points)
 
-$$A = \begin{pmatrix} 1 & 1 & 1 \\ 3 & 2 & 1 \\ 5 & 3 & 1 \end{pmatrix} \quad \text{et} \quad B = \begin{pmatrix} -1 & -2 & 1 \\ 2 & 2 & -1 \\ -1 & -1 & 0 \end{pmatrix}$$
+*Pour chacune des questions suivantes une seule des trois réponses proposées est exacte.
+Le candidat indiquera sur sa copie le numéro de la question et la lettre correspondante à la
+réponse choisie. Aucune justification n'est demandée.*
 
-- a) Calculer $A \times B$.
-- b) En déduire que la matrice $A$ est inversible et donner $A^{-1}$.
-- c) Résoudre dans $\mathbb{R}^3$ le système
+**1)** L'équation (E) : $21x + 4y = 25$, admet dans $\mathbb{Z} \times \mathbb{Z}$
 
-  $$(S) : \begin{cases} x + y + z = 1 \\ 3x + 2y + z = 1 \\ 5x + 3y + z = 1 \end{cases}$$
+- a) une infinité de solutions.  b) une seule solution.  c) zéro solution.
 
-**2)** On considère la fonction $f$ définie sur $\mathbb{R}$ par $f(x) = x + 2 + \dfrac{1}{x - 1}$ (où $x \neq 1$).
+**2)** Pour tout entier naturel non nul $n$, $\text{PGCD}(2n, 2n + 1)$ est égal à
 
-- a) Calculer le déterminant de la matrice
+- a) $1$.  b) $2n$.  c) $2n + 1$.
 
-  $$M = \begin{pmatrix} f(x) & 1 \\ 1 & x - 1 \end{pmatrix}$$
+**3)** Soit $n$ un entier naturel et $A = 1 + 3^{2n}$.
+Le reste de la division euclidienne de $A$ par $4$ est
 
-- b) En déduire le signe de $f(x)$ pour tout réel $x$ différent de 1.
+- a) $0$.  b) $1$.  c) $2$.
 
-# Exercice 2 (6 points)
+**4)** L'entier $9^{2010} + 4$ est divisible par
 
-Soit $z$ un nombre complexe non nul.
+- a) $3$.  b) $4$.  c) $5$.
 
-**1)** On considère les points $A$, $B$ et $C$ d'affixes respectives $z$, $iz$ et $z^2$.
+# Exercice 2 (5 points)
 
-- a) Placer les points $A$, $B$ et $C$ pour $z = 2$.
-- b) Montrer que si $A$ et $B$ sont symétriques par rapport à l'axe des réels alors $z$ est réel ou $z$ est imaginaire pur.
-- c) Montrer que si $z$ est imaginaire pur alors les points $A$, $B$ et $C$ sont alignés.
+On considère, dans l'ensemble $\mathbb{C}$ des nombres complexes, l'équation
 
-**2)**
-
-- a) Résoudre dans $\mathbb{C}$ l'équation $z^2 - 4z + 5 = 0$.
-- b) On considère les points $M$ et $N$ d'affixes respectives $z$ et $z^2$.
-
-  Montrer que si $M$ et $N$ sont symétriques par rapport à l'axe des réels alors $z$ est solution de l'équation $z^2 - 4z + 5 = 0$.
-
-# Exercice 3 (4 points)
-
-On considère la suite $U$ définie sur $\mathbb{N}$ par
-
-$$\begin{cases} U_0 = 1 \\ U_{n+1} = \dfrac{1}{2}U_n + \dfrac{1}{2}, \text{ pour tout } n \in \mathbb{N}. \end{cases}$$
+$$(E) : z^2 - (1 - 3i)z - (4 + 3i) = 0.$$
 
 **1)**
 
-- a) Calculer $U_1$ et $U_2$.
-- b) Montrer par récurrence que, pour tout $n \in \mathbb{N}$, $U_n = 2 - \dfrac{1}{2^n}$.
+- a) Calculer $(3 + i)^2$.
+- b) Résoudre l'équation $(E)$.
 
-**2)** On considère la suite $V$ définie sur $\mathbb{N}$ par
+**2)** Le plan complexe est rapporté à un repère orthonormé $(O, \vec{u}, \vec{v})$. On considère
+les points $A$, $B$ et $C$ d'affixes respectives $2 - i$, $-1 - 2i$ et $1 - 3i$.
 
-$$\begin{cases} V_0 = 1 \\ V_{n+1} = \dfrac{V_n}{1 + V_n}, \text{ pour tout } n \in \mathbb{N}. \end{cases}$$
+- a) Placer les points $A$, $B$ et $C$ dans le repère $(O, \vec{u}, \vec{v})$.
+- b) Montrer que OACB est un carré.
 
-- a) Calculer $V_1$ et $V_2$.
-- b) Montrer par récurrence que, pour tout $n \in \mathbb{N}$, $V_n = \dfrac{1}{n + 1}$.
-- c) En déduire $\lim\limits_{n \to +\infty} V_n$.
+# Exercice 3 (5 points)
 
-# Exercice 4 (5 points)
+On considère la suite $(u_n)$ définie sur $\mathbb{N}$ par
 
-Soit $f$ la fonction définie sur $[0, +\infty[$ par $f(x) = xe^{-x}$ et on désigne par $(C)$ sa courbe représentative dans un repère orthonormé $(O, \vec{i}, \vec{j})$.
+$$\begin{cases} u_0 = 2 \\ u_{n+1} = \dfrac{1}{2}u_n + 3, \text{ pour tout } n \in \mathbb{N}. \end{cases}$$
 
 **1)**
 
-- a) Calculer $\lim\limits_{x \to +\infty} f(x)$.
-- b) Montrer que pour tout $x \in [0, +\infty[$, $f'(x) = (1 - x)e^{-x}$.
-- c) Dresser le tableau de variation de $f$.
+- a) Montrer par récurrence que pour tout $n \in \mathbb{N}$, $u_n < 6$.
+- b) Montrer que la suite $(u_n)$ est croissante.
+- c) En déduire que $(u_n)$ est convergente et trouver sa limite.
 
-**2)**
+**2)** Soit la suite $(v_n)$ définie sur $\mathbb{N}$ par $v_n = u_n - 6$.
 
-- a) Soit $F$ la fonction définie sur $[0, +\infty[$ par $F(x) = -e^{-x}(x + 1)$. Montrer que $F$ est une primitive de $f$ sur $[0, +\infty[$.
-- b) En déduire l'aire de la partie du plan limitée par la courbe $(C)$, l'axe des abscisses et les droites d'équations $x = 0$ et $x = 1$.
+- a) Montrer que $(v_n)$ est une suite géométrique dont on précisera la raison et le premier
+  terme $v_0$.
+- b) Exprimer $v_n$ puis $u_n$ en fonction de $n$.
+- c) Retrouver la limite de $(u_n)$.
+
+# Exercice 4 (6 points)
+
+Dans le graphique ci-contre, $(\mathscr{C})$ désigne la courbe représentative dans un repère
+orthonormé d'une fonction $f$ définie et dérivable sur $\mathbb{R}$. On suppose que :
+
+- l'axe des abscisses est une asymptote à $(\mathscr{C})$ au voisinage de $+\infty$ ;
+- $(\mathscr{C})$ admet une branche parabolique de direction l'axe des ordonnées au voisinage
+  de $-\infty$ ;
+- la droite $(T)$ d'équation $y = e$ est la tangente à $(\mathscr{C})$ au point d'abscisse $-1$.
+
+> [Graphique : repère orthonormé, graduations de $-4$ à $4$ sur l'axe des abscisses et de $-4$
+> à $4$ sur l'axe des ordonnées ; la courbe $(\mathscr{C})$ monte de $-\infty$, coupe l'axe des
+> abscisses en $-2$, passe par un maximum au point $(-1, e)$ où la tangente horizontale $(T)$
+> d'équation $y = e$ est tracée (trait horizontal), puis décroît en s'approchant de l'axe des
+> abscisses vers $+\infty$.]
+
+**1)** Donner par lecture graphique :
+
+- a) $f(-2)$, $f(0)$ et $f'(-1)$. ($f'$ désigne la fonction dérivée de $f$).
+- b) $\lim\limits_{x \to +\infty} f(x)$, $\lim\limits_{x \to -\infty} f(x)$ et
+  $\lim\limits_{x \to -\infty} \dfrac{f(x)}{x}$.
+- c) Le signe de $f(x)$ suivant les valeurs de $x$.
+
+**2)** On suppose dans la suite que pour tout réel $x$, $f(x) = (x + 2)e^{-x}$.
+
+- a) Calculer $f'(x)$ et vérifier que $f(x) = e^{-x} - f'(x)$.
+- b) En déduire une primitive $F$ de la fonction $f$ sur $\mathbb{R}$.
+- c) Calculer l'aire du domaine limité par la courbe $(\mathscr{C})$, les deux axes des
+  coordonnées et la droite d'équation $x = -2$.
