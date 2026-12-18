@@ -29,7 +29,7 @@ in English, with an [Arabic guide](#-النسخة-العربية--الشرح-و�
 
 | Subject | Exam papers | Answer keys | Years | Total points | Index |
 |---|---|---|---|---|---|
-| **Mathematics** | 38 | 29 | 2008–2026 | Varies by paper | [mathematiques_index.md](index/mathematiques_index.md) |
+| **Mathematics** | 38 | 29 | 2008–2026 | 20 pts | [mathematiques_index.md](index/mathematiques_index.md) |
 | **Algorithmics** | 36 | — | 2009–2026 | 20 pts | [algorithme_index.md](index/algorithme_index.md) |
 | **Physics** | 36 | 5 | 2009–2026 | 20 pts | [physique_index.md](index/physique_index.md) |
 | **Databases (BD / STI)** | 36 | — | 2009–2026 | 20 pts | [bd_index.md](index/bd_index.md) |
@@ -97,7 +97,7 @@ The folder is called `sujets/` (French for "papers"), and a session is `principa
 
 | المادة | عدد المواضيع | الإصلاحات | الفترة الزمنية | المجموع | الفهرس |
 |---|---|---|---|---|---|
-| **الرياضيات (Mathématiques)** | 38 | 29 | 2008–2026 | متغيّر حسب الدورة | [mathematiques_index.md](index/mathematiques_index.md) |
+| **الرياضيات (Mathématiques)** | 38 | 29 | 2008–2026 | 20 نقطة | [mathematiques_index.md](index/mathematiques_index.md) |
 | **الخوارزميات (Algorithme)** | 36 | — | 2009–2026 | 20 نقطة | [algorithme_index.md](index/algorithme_index.md) |
 | **الفيزياء (Physique)** | 36 | 5 | 2009–2026 | 20 نقطة | [physique_index.md](index/physique_index.md) |
 | **قواعد البيانات (BD / STI)** | 36 | — | 2009–2026 | 20 نقطة | [bd_index.md](index/bd_index.md) |
