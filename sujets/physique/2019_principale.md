@@ -139,3 +139,144 @@ Afin de retrouver les valeurs de $N_P$, $N$, $U_0$ et $U_{Pm}$, on réalise l'an
   **Liste des termes : « passe-bas » ; « passe-bande » et « passe-haut ».**
 
 - b- Donner le schéma électrique de ce filtre et indiquer le branchement d'un oscilloscope bi-courbe permettant de visualiser le signal d'entrée sur la voie $Y_1$ et le signal de sortie sur la voie $Y_2$.
+
+---
+
+# CORRIGÉ OFFICIEL
+
+> Transcription verbatim du corrigé officiel (document source : PDF « Corrigé Épreuve sciences
+> physiques : Sciences de l'informatique 2019 »). Coquilles d'impression conservées.
+> Les figures et schémas sont décrits en `> [Figure-N : ...]`.
+
+## Chimie (5pts.)
+
+**1-** La réaction est imposée par le générateur, Il s'agit d'une réaction forcée.
+
+**2-a-** La réaction produit des ions hydronium ($H_3O^+$) d'où on peut conclure que le mélange dans l'électrolyseur a un caractère acide.
+
+**2-b-**
+
+Au niveau de la bague en cuivre, il y a un gain d'électron, c'est une réduction. La demi équation électronique s'écrit : $Ag^+ + e^- \rightarrow Ag_{(sd)}$.
+
+Au niveau de la lame de graphite, il se produit une perte d'électrons, il s'agit d'une oxydation.
+La demi équation électronique s'écrit : $6H_2O \rightarrow O_{2(g)} + 4H_3O^+ + 4e^-$.
+
+**2-c-** La bague est le siège d'une réduction, elle constitue la cathode.
+
+**3-a-** Le dispositif annoté du dosage acidobasique est le suivant :
+
+> [Figure : dispositif de dosage. Une burette graduée contenant la solution de $(Na^+ + OH^-)$ surplombe un erlenmeyer posé sur un support ; l'erlenmeyer contient 10 mL du mélange à doser ; étiquettes « Burette graduée », « Solution de $(Na^+ + OH^-)$ », « Erlenmeyer », « 10 mL du mélange ».]
+
+**3-b-** Le B.B.T. est un indicateur coloré, il nous permet de repérer le point d'équivalence acidobasique. À l'équivalence il vire au vert.
+
+**3-c-** L'équation bilan de la réaction de dosage s'écrit : $H_3O^+ + OH^- \rightarrow 2H_2O$ ; il s'agit d'une réaction totale.
+
+**3-d-** À l'équivalence acidobasique, les réactifs mis en présence sont dans les proportions stœchiométriques. On écrit alors : $n_{ac} = n_{be} = C_b.V_{be} = 0{,}01\times 12{,}4.10^{-3} = 12{,}4.10^{-5}\text{mol}$.
+
+**4-** La masse d'argent déposée est donnée par la relation suivante :
+
+$m_{Ag} = (n_{Ag})_{VO}.M_{Ag}$ avec $(n_{Ag})_{VO} = (H_3O^+)_{VO} = 10(nH_3O^+)_V$
+
+D'où : $m_{Ag} = 10.12{,}4.10^{-5}.108 = 0{,}134g = 134mg$.
+
+## Physique (15 points)
+
+**Exercice 1 (4,5pts.)**
+
+**1-** Tableau à remplir avec les termes adéquats.
+
+| | Domaine (A) | Domaine (B) |
+|---|---|---|
+| Evolution de $u_R(t)$ : | $u_R(t)$ **décroît** au cours du temps. | $u_R(t)$ **demeure constante** au cours du temps. |
+| Evolution de la tension $u_C(t)$ aux bornes du condensateur : | $u_C(t)$ **croît** au cours du temps. | $u_C(t)$ **demeure constante** au cours du temps. |
+| Régime d'évolution : | **Transitoire** | **Permanent** |
+
+**2- a-** Après avoir représenté le circuit avec les flèches tension et orienté, on applique la loi des mailles. On écrit :
+
+$u_C(t)+u_R(t)-E = 0 \rightarrow \dfrac{du_C(t)}{dt}+\dfrac{du_R(t)}{dt} = 0 \rightarrow \dfrac{u_R(t)}{RC}+\dfrac{du_R(t)}{dt} = 0$
+
+On a $\tau = RC$ d'où on obtient :
+
+$\dfrac{du_R(t)}{dt}+\dfrac{u_R(t)}{\tau} = 0$
+
+**2-b-** On remplace dans l'équation différentielle $u_R(t)$ par $Ae^{-\alpha t}$, on obtient :
+
+$\dfrac{du_R(t)}{dt} = -A\alpha e^{-\alpha t} \rightarrow -A\alpha e^{-\alpha t}+\dfrac{A}{\tau}e^{-\alpha t} = 0 \rightarrow \alpha = \dfrac{1}{\tau} = \dfrac{1}{RC}$
+
+A $t = 0\ s$ ; $u_C = 0$ et $u_R = E \rightarrow A = E$.
+
+**3-a-** Graphiquement on a : $E = u_R(0) = 5V$ et $\tau = 2ms = 2.10^{-3}s$.
+
+**3-b-**
+
+$C = \dfrac{\tau}{R} = \dfrac{2.10^{-3}}{10} = 200\ \mu F$
+
+**4-a-** La tension $u_C(t)$ aux bornes du condensateur décroît au cours du temps car le condensateur se décharge à travers la lampe et le résistor R.
+
+**4-b-** L'éclat de la lampe diminue progressivement au cours du temps.
+
+**Exercice 2 (7,5pts.)**
+
+**1-a-** on a :
+
+$u_S(t) = k[U_0+U_m\cos(2\pi Nt)].U_{Pm}\cos(2\pi N_p t) = k\ U_0.U_{Pm}\left[1+\dfrac{U_m}{U_0}\cos(2\pi Nt)\right].\cos(2\pi N_p t)$
+
+$= k\ U_0.U_{Pm}\left[1+m\cos(2\pi Nt)\right].\cos(2\pi N_p t)$
+
+**1-b-** D'après l'oscillogramme, l'amplitude de $u_S(t)$ varie au cours du temps, il s'agit d'une modulation d'amplitude.
+
+**1-c-** $(U_{Sm})$ est maximale quand $\cos(2\pi Nt)$ est égale à 1, d'où :
+
+$(U_{Sm})_{max} = kU_0U_{Pm}(1+m)$
+
+$(U_{Sm})$ est minimale quand $\cos(2\pi Nt)$ est égale à -1, d'où :
+
+$(U_{Sm})_{min} = kU_0U_{Pm}(1-m)$
+
+**1-d-** on a :
+
+$\left.\begin{array}{l}(U_{Sm})_{max}+(U_{Sm})_{min} = 2kU_0U_{Pm}\quad (1)\\(U_{Sm})_{max}-(U_{Sm})_{min} = 2mkU_0U_{Pm}\quad (2)\end{array}\right\}$ ; $\dfrac{(2)}{(1)} \Rightarrow m = \dfrac{(U_{Sm})_{max}-(U_{Sm})_{min}}{(U_{Sm})_{max}+(U_{Sm})_{min}}$
+
+**2- a-** Graphiquement on a :
+
+$T = 2{,}5.10^{-3}s$ on en déduit $N = 1/T = 400Hz$.
+
+$T_p = T/40$ d'où $N_p = 16kHz$.
+
+$(U_{Sm})_{max} = 6V$ et $(U_{Sm})_{min} = 2V$.
+
+**2-b- Calculons m :**
+
+$m = \dfrac{6-2}{6+2} = 0{,}5$ \quad ; $m < 1 \rightarrow$ Il s'agit d'une bonne modulation.
+
+**2-c- on a :**
+
+$U_0 = \dfrac{U_m}{m} = 4V$ \quad ; \quad $U_{Pm} = \dfrac{(U_{Sm})_{max}}{kU_0(1+m)} = 4V$
+
+**3-a- on a :**
+
+$N_p = N_2 = 16\ kHz$
+
+$N_1 = (N_p-N) = 15{,}6\ kHz \rightarrow N = 0{,}4\ kHz = 400\ Hz$
+
+$A = 4V$
+
+**3-b-**
+
+$\dfrac{1}{2}mA = 1V \rightarrow m = 0{,}5$
+
+$U_0 = \dfrac{U_m}{m} = 4V$
+
+$U_{Pm} = \dfrac{A}{kU_0} = \dfrac{4}{0{,}25\times 4} = 4V$
+
+**Exercice 3 (3pts.)**
+
+**1-** Un filtre électrique peut atténuer les signaux parasites et isoler des bandes de fréquences.
+
+**2-** Les signaux électriques que peut transporter une ligne téléphonique sont dus aux ondes sonores et aux ondes électromagnétiques.
+
+**3-a-** Le filtre utilisé pour éliminer les signaux parasites doit être un filtre passe-bas.
+
+**3-b-** Le branchement à l'oscilloscope :
+
+> [Figure : circuit RC série avec $u_E(t)$ appliquée à l'ensemble, la résistance $R$ puis le condensateur $C$ ; la voie $Y_1$ est branchée aux bornes de l'ensemble, la voie $Y_2$ aux bornes de $C$ ($u_S(t)$) ; masse $M$ commune.]
