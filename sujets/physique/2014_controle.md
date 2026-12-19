@@ -131,3 +131,177 @@ Une lame vibrante L, de fréquence N réglable, excite la surface libre de l'eau
 **3-** Comparer le signal modulant et le signal modulé, au niveau de la fréquence.
 
 **4-** Donner les caractéristiques de l'onde modulée (amplitude et fréquence).
+
+---
+
+# CORRIGÉ OFFICIEL
+
+> Transcription verbatim du corrigé officiel (document source : PDF « 2014_Controle_corrige »,
+> corrigé du sujet de physique chimie de la section sciences de l'informatique, examen du
+> baccalauréat 2014, session de contrôle). Rédaction d'origine conservée, y compris les coquilles
+> d'impression ; le barème de chaque question est indiqué en fin de ligne.
+> Les figures et schémas sont décrits en `> [Figure-N : ...]`.
+
+## Chimie (5 points)
+
+**1-a-**
+
+$Ag \longrightarrow Ag^+ + 1e^-$
+
+$Cu^{2+} + 2e^- \longrightarrow Cu$
+*(barème : 2x0,25)*
+
+**1-b-** $Cu^{2+} + 2Ag \longrightarrow Cu + 2Ag^+$
+*(barème : 0,25)*
+
+**1-c-** Il y a transfert d'électrons, donc il s'agit bien d'une réaction d'oxydo-réduction
+*(barème : 0,5)*
+
+**2-** Il y a une réduction au niveau de la lame de cuivre, par la suite, à l'extérieur de l'électrolyseur, les électrons circulent de la lame de Ag vers la lame de Cu. Ainsi le courant circule de Cu vers Ag.
+La lame de Ag est reliée au pôle positif du générateur.
+*(barème : 2x0,5)*
+
+**3-a-** $n_{Cu} = m(Cu) / M(Cu) = 4.10^{-5}$ mol.
+D'après l'équation bilan, on a : $n(Cu) = n(Ag) / 2$. $n(Ag\ ionisé) = 8.10^{-5}$ mol
+*(barème : 0,25 + 0,5)*
+
+**3-b-** $n_0(Cu^{2+}) = C.V = 50.10^{-5}$ mol,
+$n(Cu^{2+} restant) = n_0 - n_{dép} = 46.10^{-5}$ mol.
+Par la suite $[Cu^{2+}] = n / V = 9{,}2. 10^{-3}$ mol.L⁻¹.
+*(barème : 0,5x2)*
+
+**3-c-** $\Delta m = n(Ag\ ionisé) \times M(Ag) = 8{,}64$ mg.
+*(barème : 0,25x2)*
+
+**4** Au bout d'un temps suffisamment long la solution tend vers une solution de sulfate d'argent.
+*(barème : 0,5)*
+
+## Physique (15 points)
+
+**Exercice 1 (7 points)**
+
+**A-1** À l'entrée du quadripôle on applique une tension sinusoïdale, on reçoit à la sortie une tension sinusoïdale de même fréquence que $u_E(t)$. Ainsi, le quadripôle est linéaire.
+*(barème : 0,25)*
+
+**2-a** $u_E(t) = R_1.i_1$, par la suite $i_1 = u_E(t) / R_1$ ;
+*(barème : 0,25)*
+
+**2-b** $i_1 = i_2 + i_C + i^-$, avec $i^- = 0$, d'autre part on a :
+
+$u_S(t) + u_{R_2} = 0 \Rightarrow i_2 = -\frac{u_S(t)}{R_2}$.
+
+$u_S(t) + u_C = 0 \Rightarrow i_C = -C\frac{du_S(t)}{dt}$.
+
+$i_1 = i_2 + i_C = -\frac{u_S(t)}{R_2} - C\frac{du_S(t)}{dt}$.
+*(barème : 0,25x3)*
+
+**3**
+
+$i_1 = i_2 + i_C$
+
+$\frac{u_E(t)}{R_1} = -\frac{u_S(t)}{R_2} - C\frac{du_S(t)}{dt}$.
+
+Par la suite : $R_1C\frac{du_S(t)}{dt} + \frac{R_1}{R_2}u_S(t) = -u_E(t)$.
+*(barème : 0,25)*
+
+**4-a**
+
+Par exploitation de la construction de Fresnel on aurait :
+
+> [Figure : construction de Fresnel : vecteur horizontal $(R_1/R_2)U_{Sm}$, vecteur vertical $R_1C\omega U_{Sm}$, résultante $U_{Em}$ ; angle $\Delta\varphi$ marqué entre la résultante et l'axe horizontal ; axe de référence $\varphi=0$ partant de l'origine $O$ vers la gauche.]
+
+$(U_{Em})^2 = \left(\frac{R_1}{R_2}\right)^2 U_{Sm}^2 + (2\pi NR_1C)^2 U_{Sm}^2$.
+
+Par la suite on a :
+
+$T = \frac{1}{\sqrt{\left(\frac{R_1}{R_2}\right)^2 + (2\pi NR_1C)^2}} = \left(\frac{R_1}{R_2}\right).\frac{1}{\sqrt{1 + (2\pi NR_2C)^2}}$.
+*(barème : 0,25x3)*
+
+**4-b**
+
+Lorsque N tend vers zéro, T tend vers $\left(\frac{R_2}{R_1}\right)$.
+
+Lorsque N tend vers l'infini, T tend vers zéro.
+*(barème : 0,25x2)*
+
+**4-c** La valeur de la transmittance T du quadripôle dépend de la fréquence du signal d'entrée.
+*(barème : 0,25)*
+
+**4-d** Il s'agit d'un filtre passe-bas
+*(barème : 0,25)*
+
+**4-e** $T = \frac{T_0}{\sqrt2} \Rightarrow 2\pi R_2CN_C = 1$, par la suite $N_C = \frac{1}{2\pi R_2C}$.
+*(barème : 0,25x2)*
+
+**B-1-a** $G_0 = 2$ dB
+*(barème : 0,25)*
+
+**1-b** $N_C = 700$ Hz pour $G = G_0-3dB= -1dB$
+*(barème : 0,25x2)*
+
+**1-c** $\Delta N=700Hz$
+*(barème : 0,25)*
+
+**2** $N_C = \frac{1}{2\pi R_2C} \Rightarrow C = \frac{1}{2\pi R_2N_C} = 1\mu F$
+*(barème : 0,25)*
+
+$G_0 = 20.\log\left(\frac{R_2}{R_1}\right)$, par la suite $\frac{R_2}{R_1} = 10^{(G_0/20)}$.
+
+$R_1 = 174{,}6\,\Omega$.
+*(barème : 0,25x2)*
+
+**3-a** Le filtre est passant pour $S_1$ car $N_1$ appartient à la bande passante.
+*(barème : 0,25x2)*
+
+**3-b** Il faut augmenter la valeur de $N_C$ et cela par diminution de la valeur de la capacité C.
+*(barème : 0,5)*
+
+**4** Les deux courbes ont la même valeur de $G_0$ des fréquences de coupure différentes.
+*(barème : 0,5)*
+
+**Exercice 2 (5 points)**
+
+**1-a** $N_1 = N_e = 20$ Hz.
+*(barème : 0,5)*
+
+**1-b** Les points A et C ont la même élongation (situés sur les lieux des points dont l'élongation est maximale), ainsi ils vibrent en phase.
+Le point B est caractérisé par son élongation minimale, ainsi il vibre en opposition de phase par rapport à A .
+*(barème : 0,25x2)*
+
+**2-a** $d_0 = 3\lambda$, par la suite $\lambda = 1{,}2$ cm.
+*(barème : 0,25x2)*
+
+**2-b** $\lambda = v.T$ , par conséquent $v = 0{,}24$ m.s⁻¹.
+*(barème : 0,25x2)*
+
+**3** B vibre en opposition de phase par rapport au point A car il est situé à une distance de $(2k+1)\lambda/2$ par rapport à A.
+Par contre C est situé à un multiple de $\lambda$ par rapport à A, ainsi il vibre en phase par rapport au point A.
+*(barème : 0,5x2)*
+
+**4-a** $y_M(t) = 2.10^{-3}\sin(40\pi t - 2\pi d / \lambda)$ pour $t \geq d / v$.
+*(barème : 0,5)*
+
+**4-b** $y_M(t) = 2.10^{-3}\sin(40\pi t - \pi / 2)$ , car $d = (9/4)\lambda$.
+Le point M vibre en quadrature retard de phase par rapport au point A.
+*(barème : 0,5)*
+
+**5-a** À l'instant $t_1$ le front d'onde est à la distance de $4{,}25\lambda$ de la source O, car le lieu des points d'élongation maximale observé est à $4\lambda$ de O.
+*(barème : 0,5)*
+
+**5-b** $d = vt_1$, par la suite $t_1 = 0{,}21$ s.
+*(barème : 0,25x2)*
+
+**Exercice 3 (3 points) « Document scientifique »**
+
+**1** Absence de support matériel, possibilité de transmission à longue portée sans trop d'amortissement.
+*(barème : 0,5x2)*
+
+**2** Transformer le son de la voix en une tension électrique de basse fréquence.
+*(barème : 0,5)*
+
+**3** $N_{(porteuse)}$ très grande par rapport à la fréquence N de la tension modulante ;
+*(barème : 0,5)*
+
+**4** La fréquence est celle de la porteuse. L'enveloppe est celle du signal modulant
+Ainsi, l'amplitude varie avec la fréquence du signal modulant
+*(barème : 0,5x2)*
