@@ -4,11 +4,11 @@
 
 <h1 align="center">Tunisian Bac — Sciences de l'informatique 🇹🇳</h1>
 
-<p align="center"><strong>146 exam papers transcribed to Markdown, with 34 official answer keys — ready to use as a source for an AI.</strong></p>
+<p align="center"><strong>146 exam papers transcribed to Markdown, with 53 official answer keys — ready to use as a source for an AI.</strong></p>
 
 <p align="center">
   <a href="#contents"><img src="https://img.shields.io/badge/exam%20papers-146-0891b2" alt="Exam papers" /></a>
-  <a href="#available-answer-keys"><img src="https://img.shields.io/badge/answer%20keys-34-22d3ee" alt="Answer keys" /></a>
+  <a href="#available-answer-keys"><img src="https://img.shields.io/badge/answer%20keys-53-22d3ee" alt="Answer keys" /></a>
   <img src="https://img.shields.io/badge/subjects-4-0891b2" alt="Subjects" />
   <img src="https://img.shields.io/badge/years-2008%E2%80%932026-0e7490" alt="Years" />
   <img src="https://img.shields.io/badge/Markdown-000000?logo=markdown&amp;logoColor=white" alt="Markdown" />
@@ -18,7 +18,7 @@
 
 A corpus of **146 transcribed exam papers** from the Tunisian Baccalaureate (*Sciences de
 l'informatique* section), main session and resit session (*contrôle*), **2008–2026**. Faithful
-Markdown transcriptions of the original papers, with **34 official answer keys**, ready to be used
+Markdown transcriptions of the original papers, with **53 official answer keys**, ready to be used
 as sources for an AI (Gemini, NotebookLM, ChatGPT…) to generate exercises, revise or answer
 questions.
 
@@ -31,7 +31,7 @@ in English, with an [Arabic guide](#-النسخة-العربية--الشرح-و�
 |---|---|---|---|---|---|
 | **Mathematics** | 38 | 29 | 2008–2026 | 20 pts | [mathematiques_index.md](index/mathematiques_index.md) |
 | **Algorithmics** | 36 | — | 2009–2026 | 20 pts | [algorithme_index.md](index/algorithme_index.md) |
-| **Physics** | 36 | 5 | 2009–2026 | 20 pts | [physique_index.md](index/physique_index.md) |
+| **Physics** | 36 | 24 | 2009–2026 | 20 pts | [physique_index.md](index/physique_index.md) |
 | **Databases (BD / STI)** | 36 | — | 2009–2026 | 20 pts | [bd_index.md](index/bd_index.md) |
 
 Each file is **one complete exam paper**: the full statements, annexes described, without the
@@ -42,7 +42,7 @@ heading `# CORRIGÉ OFFICIEL`.
 
 - **Mathematics (29)** — main and resit sessions from 2008 to 2019, from 2021 and from 2022, and the
   2025 resit session.
-- **Physics (5)** — 2019 main session; main and resit sessions of 2021 and 2022.
+- **Physics (24)** — both sessions of 2009 to 2017, 2019, 2021 and 2022.
 
 The collection keeps growing.
 
@@ -87,7 +87,7 @@ The folder is called `sujets/` (French for "papers"), and a session is `principa
 
 ### ما هو هذا المشروع؟
 
-هذا المستودع هو **مكتبة رقمية شاملة** تضم **146 موضوع امتحان رسمي** للبكالوريا التونسية (**شعبة علوم الإعلامية**)، للدورتين **الرئيسية والمراقبة** من سنة **2008 إلى 2026**، ومعها **34 إصلاحًا رسميًا**.
+هذا المستودع هو **مكتبة رقمية شاملة** تضم **146 موضوع امتحان رسمي** للبكالوريا التونسية (**شعبة علوم الإعلامية**)، للدورتين **الرئيسية والمراقبة** من سنة **2008 إلى 2026**، ومعها **53 إصلاحًا رسميًا**.
 
 تم تحويل جميع المواضيع بدقة إلى صيغة **Markdown (`.md`)** لتكون جاهزة للاستخدام المباشر مع أدوات الذكاء الاصطناعي (مثل **NotebookLM** و **Gemini** و **ChatGPT**) للمراجعة، توليد تمارين مشابهة، أو فهم الدروس.
 
@@ -99,7 +99,7 @@ The folder is called `sujets/` (French for "papers"), and a session is `principa
 |---|---|---|---|---|---|
 | **الرياضيات (Mathématiques)** | 38 | 29 | 2008–2026 | 20 نقطة | [mathematiques_index.md](index/mathematiques_index.md) |
 | **الخوارزميات (Algorithme)** | 36 | — | 2009–2026 | 20 نقطة | [algorithme_index.md](index/algorithme_index.md) |
-| **الفيزياء (Physique)** | 36 | 5 | 2009–2026 | 20 نقطة | [physique_index.md](index/physique_index.md) |
+| **الفيزياء (Physique)** | 36 | 24 | 2009–2026 | 20 نقطة | [physique_index.md](index/physique_index.md) |
 | **قواعد البيانات (BD / STI)** | 36 | — | 2009–2026 | 20 نقطة | [bd_index.md](index/bd_index.md) |
 
 ### دليل الاستخدام خطوة بخطوة مع الذكاء الاصطناعي

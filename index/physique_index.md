@@ -41,6 +41,6 @@
 
 **Notes**
 - Source index obtained via `http://bacweb.tn/get_subjects.php` (DataTables JSON API, 2025-06 database dump).
-- 36/36 papers (2009–2026, main + resit sessions) downloaded. Five official answer keys are included: 2019 main session, and both sessions of 2021 and 2022.
+- 36/36 papers (2009–2026, main + resit sessions) downloaded. 24 official answer keys are included: both sessions of 2009 to 2017, 2019, 2021 and 2022.
 - The 2026 main and 2024 resit papers are missing from bacweb; they were retrieved from the `echoexam.edunet.tn` mirror.
 - Every PDF is a scan without a text layer (except a few 2009 fragments), so the papers were transcribed by hand from 200 DPI renders in `bac_info_exams/_tmp_pages/physique/`.
