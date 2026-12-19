@@ -128,3 +128,117 @@ $$T = \frac{T_0}{\sqrt{1 + (2\pi NR_1C)^2}}\,, \text{ avec } T_0 = \frac{R_1}{R_
 **2-** Préciser l'importance du générateur de courant alternatif dans la production d'un courant électrique au niveau de la pièce métallique.
 
 **3-** En se basant sur la phrase soulignée, expliquer l'origine de l'énergie thermique.
+
+---
+
+# CORRIGÉ OFFICIEL
+
+> Transcription verbatim du corrigé officiel (document source : PDF « 2011_Principale_corrige »,
+> « SCIENCES PHYSIQUES », section Sciences de l'Informatique, « session principale 2010-2011 »).
+> Rédaction d'origine conservée, y compris les coquilles d'impression ; les commentaires de
+> l'auteur du corrigé sont repris en notes.
+> Les figures et schémas sont décrits en `> [Figure-N : ...]`.
+
+## Chimie (5 points)
+
+**1-** Il s'agit de la pile Daniell de symbole :
+$Zn|Zn^{2+}(0{,}1mol.L^{-1}) || Cu^{2+}(0{,}1mol.L^{-1}) | Cu$
+
+**2-** $Zn + Cu^{2+} \rightleftharpoons Zn^{2+} + Cu$
+
+**3- a-** $Zn \longrightarrow Zn^{2+} + 2e^-$
+$Cu^{2+} + 2e^- \longrightarrow Cu$
+
+**b-** $Zn + Cu^{2+} \longrightarrow Zn^{2+} + Cu$
+la demi-pile $Zn^{2+}/Zn$ est génératrice d'électrons, ainsi Cu est la borne positive de la pile et Zn la borne négative.
+
+**4- a-** $n_{Cu} = m/M = 4.10^{-3}$ mol
+
+**b-** $n_{0(Cu^{2+})} = CV = 5.10^{-3}$, $n_{(Cu^{2+})\ restant} = 10^{-3}$ mol, ce qui donne $[Cu^{2+}] = n_{(Cu)}/V = 2.10^{-2}$ mol.L⁻¹.
+
+**5- a-**
+
+> [Figure : dispositif d'affinage : lame de Cu à gauche, électrode de graphite à droite, générateur (borne $+$ à gauche, borne $-$ à droite), solution de sulfate de cuivre dans un bécher.]
+
+**b-** L'affinage des métaux (purification).
+
+**Commentaires :**
+
+- La purification est la séparation de substances chimiques dans le but de neutraliser des substances.
+- La double flèche est exigée pour l'écriture de l'équation chimique associée à cette pile
+
+## Physique (15 points)
+
+**Exercice n°1 (7 points)**
+
+**A- 1-** $u_R(t) = Ri(t)$, $u_B(t) = L\frac{di(t)}{dt} + ri(t)$ .
+
+**2-** [Figure : schéma du circuit RL : générateur $E$, interrupteur $K$, bobine $(L, r)$ (tension $u_B$) et conducteur ohmique $R$ (tension $u_R$), intensité $i$.]
+
+La loi des mailles donne :
+
+$u_B(t) + u_R(t) = E$, par la suite $L\frac{di}{dt} + (R+r)i = E$. Ce qui donne $\frac{di}{dt} + \frac{(R+r)}{L}i = \frac{E}{L}$.
+
+Avec $\tau = \frac{L}{(R+r)}$ on a l'expression demandée.
+
+**3-** On a : $i = \frac{E}{R+r}(1 - e^{\frac{-t}{\tau}})$ et $\frac{di}{dt} = \frac{E}{L}e^{\frac{-t}{\tau}}$. Ce qui permet de vérifier qu'on obtient bien : E/L.
+
+**4- a-** En régime permanent on a : $i(t \rightarrow \infty) = I_0 = \frac{E}{R+r}$.
+
+**b-** $u_B(t \rightarrow \infty) = U_{B_0} = rI_0$.
+
+**B- 1-** À t = 0 le terme Ldi/dt est important par rapport à ri.
+
+Cependant, en régime permanent la tension aux bornes de la bobine tend vers rI₀. Ainsi, la courbe (b) qui décroît pour tendre vers une valeur limite correspond à $u_B(t)$.
+
+**2- a-** La courbe (a) donne $U_{R0} = RI_0 = 5$ V , par la suite on a : $I_0 = U_{R0} / R = 250$ mA.
+
+**b-** $U_{B0} = 1$ V, par la suite $r = U_{B0} / I_0 = 4\,\Omega$.
+
+**c-** La constante $\tau = 8$ ms, par la suite L = 0,192H.
+
+**C- 1-** le circuit est le siège du phénomène de résonance d'intensité, car la tension u(t) et l'intensité i(t) sont en phase.
+
+**2-** $U_m = (R + r) I_m$ et $U_{Rm} = R I_m$, ainsi la tension u(t) est caractérisée par l'amplitude la plus grande par rapport à $u_R(t)$, ce qui permet de dire que la courbe (a') correspond à u(t).
+
+**3- a-** $N_0 = 80$ Hz,
+
+**b-** $I = U/(R+r) = 147.5$ mA.
+
+**c-** $T_0^2 = 4\pi^2LC$, ce qui donne : $C = \frac{T_0^2}{4\pi^2L} = 19{,}5\,\mu F$.
+
+**Commentaires :**
+
+Pour l'établissement de l'équation différentielle régissant l'évolution temporelle d'une grandeur électrique dans un circuit série, les éléments de réponse exigibles sont:
+
+- Schéma du circuit série,
+- Représentation du sens positif du courant,
+- Représentation des tensions le long du circuit,
+- Écriture de l'équation traduisant la loi des mailles ($u=u_R + u_B$)
+- Déduction de l'équation différentielle.
+
+La réponse d'un dipôle RL en courant est constituée de deux régimes : un régime transitoire au cours duquel l'intensité augmente en exponentielle à partir de la valeur zéro en tendant vers la valeur
+
+**Exercice n°2 (5 points)**
+
+**1-** Il renferme un composant actif (amplificateur opérationnel).
+
+**2- a-** Pour les faibles fréquences on a T qui tend vers T₀, ainsi le filtre est passant. Pour les hautes fréquences on a T qui tend vers zéro, ainsi le filtre est non passant.
+
+**b-** il s'agit d'un filtre passe-bas car il est passant pour les faibles fréquences et opaque pour les hautes fréquences.
+
+**c-** À la fréquence de coupure on a : $T = \frac{T_0}{\sqrt2}$, par la suite on a : $N_C = \frac{1}{2\pi R_1 C}$.
+
+**3- a-** $u_E(t)$ est caractérisée par une phase initiale nulle ce qui correspond à la courbe (e), par la suite la courbe (d) représente $u_S(t)$.
+
+**b-** $N_1 = 100$ Hz, et pour cette fréquence on a aussi $U_{Sm}$ pratiquement égale à $\frac{U_{Em}}{\sqrt2}$, ce qui caractérise la fréquence de coupure.
+
+**c-** On a $N_C = \frac{1}{2\pi R_1 C}$, par la suite $C = \frac{1}{2\pi N_C R_1} = 5\,\mu F$
+
+**Exercice n°3 (3 points) : Etude d'un document scientifique**
+
+**1-** Générateur, inducteur et la pièce à chauffer.
+
+**2-** Production d'un champ magnétique variable.
+
+**3-** C'est l'énergie qui résulte du passage d'un courant électrique dans un résistor, c'est l'effet joule.
