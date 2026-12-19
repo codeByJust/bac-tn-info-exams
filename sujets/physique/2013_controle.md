@@ -165,3 +165,157 @@ En exploitant les chronogrammes de la **figure 7**, déterminer :
 **3-** Pour assurer une meilleure résolution de conversion de signaux, faut-il utiliser un convertisseur ayant un nombre de bits plus grand ou plus petit. Justifier la réponse.
 
 **4-** Déterminer la valeur de la résolution relative d'un (C.N.A) à 4 bits.
+
+---
+
+# CORRIGÉ OFFICIEL
+
+> Transcription verbatim du corrigé officiel (document source : PDF « 2013_Controle_corrige »,
+> « Correction Bac. Session de contrôle 2013 », épreuve sciences physiques, section Sciences de
+> l'informatique). Rédaction d'origine conservée, y compris les coquilles d'impression ; le barème
+> de chaque question est indiqué en fin de ligne.
+> Les figures et schémas sont décrits en `> [Figure-N : ...]`.
+
+## Chimie (5 points)
+
+**I-1-** Une oxydation est dite ménagée si elle conserve le squelette carboné de la molécule.
+*(barème : 0,25)*
+
+**2-a-** (C) cétone, groupe fonctionnel $C=O$
+(D) aldéhyde, groupe fonctionnel $-C(=O)H$
+(E) acide carboxylique, groupe fonctionnel $-C(=O)OH$
+*(barème : 3 x 0,25)*
+
+**2-b-** L'oxydation ménagée de (A) donne une cétone, (A) est un alcool secondaire de formule $CH_3{-}CH(OH){-}CH_3$ propan-2-ol
+L'oxydation ménagée de (B) donne un aldéhyde puis un acide carboxylique, (B) est un alcool primaire de formule :
+$CH_3{-}CH_2{-}CH_2{-}OH$ propan-1-ol.
+*(barème : 3 x 0,25)*
+
+**2-c-** (C) : $CH_3{-}C(=O){-}CH_3$   (D) : $CH_3{-}CH_2{-}C(=O)H$   (E) : $CH_3{-}CH_2{-}COOH$
+*(barème : 3 x 0,25)*
+
+**II-1-**
+
+> [Figure : dispositif de dosage : burette graduée contenant la solution (S') d'hydroxyde de sodium, support, bécher avec 20 mL de la solution (S) de l'acide (E) et quelques gouttes d'un indicateur coloré approprié, barreau aimanté, agitateur magnétique.]
+
+*(barème : 0,5)*
+
+**2-** Repérer l'équivalence acido-basique
+*(barème : 0,25)*
+
+**3-a-** $C_A = \frac{C_B V_{BE}}{V_A} = 0{,}1$ mol.L⁻¹
+*(barème : 0,25)*
+
+**3-b-** $n = C_AV = 2{,}5.10^{-2}$ mol
+*(barème : 0, 25)*
+
+**3-c-** $n = \frac{m}{M}$ donc $M = 74$ g.mol⁻¹
+*(barème : 2x0, 25)*
+
+## Physique (15 points)
+
+**Exercice 1 (6,5 points)**
+
+**I-1-a-** La courbe $(\mathscr{C}_1)$ traduit l'établissement du régime permanent car elle présente un pallier.
+*(barème : 2 x 0,25)*
+
+**1-b-** $E = u_C$ en régime permanent, $E = 10$ V.
+$Q_0 = CE = 10^{-5}$ C.
+*(barème : 4 x 0,25)*
+
+**1-c-** $\tau_1 = 1$ ms, $\tau_2 = 5$ ms
+*(barème : 2 x 0,25)*
+
+**2-** $\frac{\tau_1}{R_1} = 10^{-6} s.\Omega^{-1}$, $\frac{\tau_2}{R_2} = 10^{-6} s.\Omega^{-1}$ donc $\frac{\tau_1}{R_1} = \frac{\tau_2}{R_2} = C$
+*(barème : 3 x 0,25)*
+
+**3-**
+- plus R augmente, plus $\tau = RC$ augmente et plus la durée $t_c$ augmente.
+- d'après la loi des mailles $E = u_C + u_R$
+En régime permanent $i = 0$ d'où $u_R = 0$ donc $u_C = E$. La valeur de R est sans influence sur la valeur de $u_C$ en régime permanent.
+- à $t = 0$, $q = 0$ donc $u_C = 0$ alors $E = R.I_0$, autrement $I_0 = \frac{E}{R}$ ainsi plus R augmente plus $I_0$ est faible.
+*(barème : 3 x 0,5)*
+
+**II-1-a-** Amorties, libres, pseudopériodiques.
+*(barème : 0,25)*
+
+**1-b-** L'amortissement est dû à la présence de la résistance r de la bobine.
+*(barème : 0,25)*
+
+**2-a-** $T = 2$ ms
+*(barème : 0,25)*
+
+**2-b-** On a $T_0 = 2\pi\sqrt{LC}$ d'où $L = \frac{T_0^2}{4\pi^2C}$ or $T_0 = T = 2$ ms et $C = 1 \mu$F donc L = 0,1H.
+*(barème : 2 x 0,25)*
+
+**III-1** D'après la loi des mailles $u_C + u_B + u_D = 0$ d'où $u_C + LC\frac{d^2u_C}{dt^2} + ri + u_D = 0$ or
+$u_C + LC\frac{d^2u_C}{dt^2} = 0$
+D'où $u_D = -ri$
+*(barème : 2 x 0,25)*
+
+**2-** D'après la loi d'ohm, le dispositif D est équivalent à un conducteur ohmique de résistance $R_D = -r$.
+*(barème : 0,25)*
+
+**3-** $N = N_0 = 1/T_0$ or $T_0 = 2$ ms ainsi $N_0 = 500$ Hz.
+*(barème : 0,25)*
+
+**Exercice 2 (5,5 points)**
+
+**1-a-** Un multivibrateur astable est un générateur autonome délivrant un signal périodique non sinusoïdal.
+*(barème : 0,25)*
+
+**1-b-** Partie I : circuit RC ou réservoir d'énergie.
+Partie II : comparateur à hystérésis ou comparateur à deux seuils ou circuit de commande.
+*(barème : 2 x 0,25)*
+
+**2-a-** On a $u_{AM} = R_1i_1$ et $u_{SM} = R_2i_2 + R_1i_1$. On a $i_2 = i_1 + i^+$ or l'AOP est idéal $i^+ = 0$
+d'où $i_1 = i_2$ ainsi $u_{SM} = (R_1 + R_2)i_1$ d'où $\frac{u_{AM}}{u_{SM}} = \frac{R_1}{R_1 + R_2}$ donc
+$u_{AM} = \frac{R_1}{R_1 + R_2}u_{SM}$
+*(barème : 3 x 0,25)*
+
+**2-b-** $u_{EM} + \varepsilon - u_{AM} = 0$ or l'AOP est idéal $\varepsilon = 0$ ainsi $u_{EM} = u_{AM}$
+d'où $u_{EM}(t) = \frac{R_1}{R_1 + R_2}u_{SM}(t)$
+*(barème : 2 x 0,25)*
+
+**2-c-** Pour $u_{EM} = U_{HB}$ on a $u_{SM} = U_{sat}$ alors $U_{HB} = \frac{R_1}{R_1 + R_2}U_{sat}$
+Pour $u_{EM} = U_{BH}$ on a $u_{SM} = - U_{sat}$ alors $U_{BH} = -\frac{R_1}{R_1 + R_2}U_{sat}$
+*(barème : 4 x 0,25)*
+
+**2-d-** On a $U_{HB} = \frac{R_1}{R_1 + R_2}U_{sat}$ d'où $\frac{R_1}{R_2} = \frac{U_{HB}}{U_{sat} - U_{HB}}$
+*(barème : 0,25)*
+
+**2-e-** On a : $T = 2RCLog\left(1 + \frac{2U_{HB}}{U_{sat} - U_{HB}}\right)$
+*(barème : 0,25)*
+
+**3-a-** $U_{sat} = 15$ V ; $U_{HB} = 10$ V et $U_{BH} = -10$ V
+*(barème : 3 x 0,25)*
+
+**3-b-** T = 0,32 ms
+*(barème : 0,25)*
+
+**4-**
+
+$R = \frac{T}{2C\log\left(1 + \frac{2U_{HB}}{U_{sat} - U_{HB}}\right)}$ AN : R = 10 kΩ
+
+et $R_1 = \frac{U_{HB}}{U_{sat} - U_{HB}}R_2$ AN : R₁ = 2R₂ = 10 kΩ
+*(barème : 4 x 0,25)*
+
+**Exercice 3 (3 points)**
+
+**1-a-** Le signal analogique contient une quantité infinie de valeurs alors que le signal numérique contient une quantité finie.
+*(barème : 2 x 0,25)*
+
+**1-b-** Stockage aisé de l'information, une excellente reproductibilité des traitements, possibilité de développer aisément des fonctionnalités complexes, réduction des coups de production.
+*(barème : 4 x 0,25)*
+
+**1-c-** Pour mieux représenter le signal analogique de départ il faut un nombre assez élevé d'échantillons.
+*(barème : 0,25)*
+
+**2-** (C.A.N) convertisseur analogique-numérique. (C. N.A) convertisseur numérique-analogique.
+*(barème : 2 x 0,25)*
+
+**3-** Pour assurer une meilleure résolution de conversion de signaux, il faut que r soit petit c.a.d n élevé.
+*(barème : 2 x 0,25)*
+
+**4-** $r = \frac{1}{2^n} = \frac{1}{2^4} = \frac{1}{16}$.
+*(barème : 0,25)*
