@@ -124,3 +124,154 @@ $$T_1 = T_2 = RC\log\left(1 + \frac{R_2}{R_1}\right) \quad \text{, avec } R_2 = 
 **2-** Préciser les fréquences qui caractérisent un son aigu et celles qui caractérisent un son grave.
 
 **3-** Justifier que l'ultrason est une vibration non audible.
+
+---
+
+# CORRIGÉ OFFICIEL
+
+> Transcription verbatim du corrigé officiel (document source : PDF « 2015_Principale_corrige »,
+> épreuve sciences physiques 2015, session principale, section Sciences de l'informatique).
+> Barème et rédaction d'origine conservés, y compris les coquilles d'impression.
+> Les figures et schémas sont décrits en `> [Figure-N : ...]`.
+
+## Chimie (5 points)
+
+**1-** $Cu | Cu^{2+} (0{,}1 mol.L^{-1}) || Zn^{2+} (0{,}1 mol.L^{-1}) | Zn$
+
+**2-a-** $Cu^{2+}/Cu$      et      $Zn^{2+}/Zn$
+
+**2-b-** $Cu + Zn^{2+} \rightleftharpoons Cu^{2+} + Zn$
+
+**3-a-** $E_i = V_{BD} - V_{BG} < 0 \Rightarrow V_{BD} < V_{BG}$, donc la lame de Cu (+) et la lame de Zn (−).
+
+**3-b-** Dans le circuit extérieur de la pile, le courant circule de la lame de cuivre vers la lame de zinc.
+
+**4-a-** Au niveau de la lame de cuivre : $Cu^{2+} + 2e^- \longrightarrow Cu$
+
+Au niveau de la lame de zinc : $Zn \longrightarrow Zn^{2+} + 2e^-$
+
+**4-b-** L'équation bilan de la transformation spontanée : $Zn + Cu^{2+} \longrightarrow Zn^{2+} + Cu$
+
+**5-a-** Les deux solutions ont le même volume V=50mL. D'autre part, d'après l'équation bilan, il y a autant d'ions $Zn^{2+}$ qui apparaissent que d'ions $Cu^{2+}$ qui disparaissent.
+
+Ainsi, $[Zn^{2+}] = [Zn^{2+}]_0 + \frac{n(Zn^{2+})_{formé}}{V} = 0{,}13\,mol.L^{-1}$.
+
+**5-b-** $m(Cu) = n(Cu).M(Cu) = ([Cu^{2+}]_0 - [Cu^{2+}]).V.M(Cu)$.      $m(Cu) = 95{,}25. 10^{-3}\,g$.
+
+**Commentaires :**
+
+Un dispositif qui permet d'obtenir du courant électrique grâce à une réaction chimique spontanée est une "pile électrochimique"
+
+Une pile électrochimique débite un courant parce qu'elle est le siège d'une réaction d'oxydoréduction spontanée.
+
+La force électromotrice E d'une pile est la différence de potentiel électrique, en circuit ouvert, entre la borne de droite de la pile et sa borne de gauche. Soit: $E = V_{BD} - V_{BG}$
+
+## Physique (15 points)
+
+**Exercice 1 (6 points)**
+
+**1-** D'après la loi des mailles on a : $E - u_B - u_{R_0} = 0 \Rightarrow u_B + u_{R_0} = E$ (1)
+
+> [Figure : circuit RL série : générateur $E$, bobine $(L, r)$ (tension $u_B$), résistor $R_0$ (tension $u_{R_0}$), intensité $i$ ; sens positif indiqué.]
+
+$u_B = L\frac{di}{dt} + ri$ et $u_{R_0} = R_0i$
+
+(1) devient $L\frac{di}{dt} + (R_0 + r)i = E$ (2)   $\Rightarrow \frac{di}{dt} + \left(\frac{R_0 + r}{L}\right)i = \frac{E}{L}$ (2)
+
+$\frac{di}{dt} + \frac{1}{\tau}i = \frac{E}{L}$ avec $\tau = \frac{L}{R_0 + r}$
+
+**2-** $i(t) = A(1 - e^{\frac{-t}{\tau}})$, $\frac{di}{dt} = \frac{A}{\tau}e^{\frac{-t}{\tau}}$.   $\frac{A}{\tau}e^{\frac{-t}{\tau}} + \frac{1}{\tau}.A(1 - e^{\frac{-t}{\tau}}) = \frac{E}{L} \Rightarrow A = \frac{\tau E}{L} = \frac{E}{R_0 + r}$
+
+$i(t) = A(1 - e^{\frac{-t}{\tau}})$ est solution de l'équation différentielle (2) pour $A = \frac{E}{R_0 + r}$.
+
+**3-** $1^{ère}$ méthode :
+
+$i(t) = \frac{E}{R_0 + r}(1 - e^{\frac{-t}{\tau}})$    $I_0 = i(t \rightarrow \infty) = \frac{E}{R_0 + r}$
+
+- $2^{ème}$ méthode : En régime permanent, $u_B(t) = rI_0 \Longleftrightarrow E = (R_0 + r)I_0 \Longleftrightarrow I_0 = E/(R_0 + r)$
+
+**4-a-** Par la méthode de la tangente, $\tau = 12\,ms$.
+
+**4-b-** Graphiquement, $\Delta t = 60\,ms$ ; $\Delta t \approx 5\tau$
+
+**4-c-** $t_1 = 16\,ms$, $u_B(t_1) = 2V$, $E = 5\,V$ donc $u_{R_0} = 3\,V$. $t_2 = 70\,ms$, $u_B(t_2) = 1V$, $E = 5\,V$ donc $u_{R_0} = 4\,V$.
+
+**4-d-**
+
+$u_{R_0} = E - u_B(t_2) \Rightarrow R_0I_0$
+
+En régime permanent on a : $u_B(t_2) = 1\,V \Rightarrow$    $I_0 = \frac{u_{R_0}}{R_0} = 40\,mA$.
+
+**4-e-** En régime permanent $u_B(t_2) = rI_0 = 1V \Rightarrow r = 25\,\Omega$.
+
+$\tau = \frac{L}{R_0 + r} \Rightarrow L = \tau(R_0 + r)$.     $L = 1{,}5\,H$
+
+**Commentaire :**
+
+Pour l'établissement de l'équation différentielle régissant l'évolution temporelle d'une grandeur électrique dans un circuit série, les éléments de réponse exigibles sont:
+
+- Schéma du circuit série,
+- Représentation du sens positif du courant,
+- Représentation des tensions le long du circuit,
+Écriture de l'équation traduisant la loi des mailles ($u = u_R + u_L$)
+- Déduction de l'équation différentielle.
+
+La réponse d'un dipôle RL en courant est constituée de deux régimes : un régime transitoire au cours duquel l'intensité augmente en exponentielle à partir de la valeur zéro en tendant vers la valeur
+
+$I_0 = \frac{E}{R_{total}}$ et un régime permanent caractérisé par un courant continu d'intensité $I_0$.
+
+La constante de temps $\tau$ est une grandeur caractéristique du dipôle RL, elle renseigne sur le retard avec lequel s'établit le régime permanent ou la rupture du courant dans le dipôle. $\tau$ ayant la dimension d'un temps, elle s'exprime en seconde.
+
+Le régime permanent intervient dès que le régime transitoire est considéré comme terminé. En régime permanent:
+
+les grandeurs physiques telles que la tension u sont indépendantes du temps $\frac{du}{dt} = 0$.
+
+**Exercice 2 (6 points)**
+
+**Partie I**
+
+**1-a-1-** Dans la maille d'entrée $u_E(t) + \varepsilon - u_{R_2}(t) = 0 \Rightarrow \varepsilon = -u_E(t) + u_{R_2}(t)$
+
+d'autre part $u_S(t) = (R_1 + R_2)i_2$
+
+$i_2 = \frac{u_S}{(R_1 + R_2)}$   $u_{R_2}(t) = R_2i_2 = \frac{R_2}{(R_2 + R_1)}. u_S(t)$
+
+$\Rightarrow$ (1) $\varepsilon = \frac{R_2}{(R_1 + R_2)}u_S(t) - u_E(t)$.
+
+**1-a-2** $\varepsilon > 0$ alors $u_S(t) = + U_{sat}$, $\varepsilon = \frac{R_2}{(R_1 + R_2)}U_{sat}(t) - u_E(t) > 0 \Rightarrow u_E(t) < \frac{R_2}{(R_1 + R_2)}U_{sat}(t)$.
+
+**1-a-3** $\varepsilon < 0$ alors $u_S(t) = - U_{sat}$, $\varepsilon = \frac{R_2}{(R_1 + R_2)}U_{sat}(t) - u_E(t) < 0 \Rightarrow u_E(t) > \frac{R_2}{(R_1 + R_2)}U_{sat}(t)$
+
+**2-** $u_E(t) < \beta U_{sat}(t) \Rightarrow u_S(t) = U_{sat}$ avec $\beta = \frac{R_2}{(R_1 + R_2)}$ ; $u_E(t) > - \beta U_{sat}(t) \Rightarrow u_S(t) = - U_{sat}$
+
+> [Figure : montage à A.O.P. : $u_E$ sur l'entrée $+$, $R_1$ entre la sortie $S$ et l'entrée $+$, $R_2$ entre l'entrée $+$ et la masse, sortie $u_S$.]
+
+**Partie II**
+
+**II-1-a-** C'est une tension caractérisée par deux états $\Rightarrow (C_1)$ correspond à $u_S(t)$.
+
+**1-b** Basculement de la tension de sortie : - pour $t_1$ : du niveau haut vers le niveau bas ;
+                                                    - pour $t_2$ : du niveau bas vers le niveau haut.
+
+**2-a-** $U_{BH} = - 12\,V$, $U_{HB} = 12\,V$.
+
+**2-b-** $E_H = 15\,V$ et $E_B = -15\,V$.
+
+**2-c-** $T_1 = 2\,ms$ et $T_2 = 2\,ms$.
+
+**2-d-** $\delta = \frac{T_1}{T} = 0{,}5$
+
+$T_1 = RC.\log\left(1 + \frac{R_2}{R_1}\right) = 2\,ms$.
+
+**2-e-**
+
+$R = \frac{T_1}{C.\log(5)} = 12{,}4\,k\Omega$.
+
+**Exercice 3 (3 points)**
+
+**1-** Le domaine de fréquences audibles pour l'être humain : 16 Hz à 20 kHz
+
+**2-** Le son aigu correspond à une fréquence élevée. Par contre, le son grave correspond à une fréquence faible.
+
+**3-** Les fréquences correspondantes à l'ultra-son sont telles que :
+N > 20 kHz. Donc elles n'appartiennent pas au domaine audible.
