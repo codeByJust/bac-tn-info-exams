@@ -136,3 +136,217 @@ On note $I_j$ l'intensité du courant relatif au bit $a_j$. Le mot binaire de l'
 **2-** Préciser la nécessité du recours à la modulation des signaux basse fréquence.
 
 **3-** Proposer un schéma annoté d'un montage électrique qui assure la modulation d'amplitude.
+
+---
+
+# CORRIGÉ OFFICIEL
+
+> Transcription verbatim du corrigé officiel (document source : PDF « 2016_Controle_corrige »,
+> section sciences de l'informatique). Barème et rédaction d'origine conservés, y compris les
+> coquilles d'impression. La page de garde du document imprime « Session principale » alors qu'il
+> s'agit de la session de contrôle.
+> Les figures et schémas sont décrits en `> [Figure-N : ...]`.
+
+## Chimie (5 points)
+
+**1-a-** Le symbole de la pile :
+
+$Zn_{(sd)}|Zn^{2+}(C_1)||Cu^{2+}(C_2)|Cu_{(sd)}$
+
+**b-** L'équation chimique associée :
+
+$Zn_{(sd)} + Cu^{2+} \rightleftharpoons Zn^{2+} + Cu_{(sd)}$
+
+**c-** Le pont salin assure la fermeture du circuit et la neutralité électrique des solutions dans les deux compartiments.
+
+**2-a-** Transformations chimiques dans les deux demi-pile :
+
+$demi\ pile\ (A):\ Zn_{(sd)} \rightarrow Zn^{2+} + 2e^-$ ; $c'est\ une\ oxydation$
+
+$demi\ pile\ (B):\ Cu^{2+} + 2e^- \rightarrow Cu_{(sd)}$ ; $c'estune\ réduction$
+
+**b-** L'équation bilan est
+
+$Zn_{(sd)} + Cu^{2+} \rightarrow Zn^{2+} + Cu_{(sd)}$
+
+**c-** Lors du fonctionnement de la pile, les électrons circulent de (A) vers (B). Alors la lame de Cuivre représente le pôle positif de la pile et la lame de zinc représente le pôle négatif.
+
+**3-a-**
+
+$n(Cu) = \frac{m(Cu)}{M(Cu)} = 6.10^{-3}\,mol$
+
+**b-**
+
+$n(Cu^{2+})_{restant} = n(Cu)_{initial} - n(Cu)_{réagi} = 34.10^{-3}\,mol$
+
+$[Cu^{2+}] = \frac{n(Cu^{2+})}{V} = 0{,}17\,mol$
+
+## Physique (15 points)
+
+**Exercice 1 (7 points)**
+
+**A-**
+
+**1)** D'après la loi des mailles, on a :
+
+> [Figure : circuit RC série : générateur $E$, interrupteur $K$, intensité $i$, résistor $R$ (tension $u_R$), condensateur $C$ (tension $u_C$), sens positif indiqué.]
+
+$E - u_R(t) - u_C(t) = 0$ ; $avec\ u_R(t) = R i(t) = RC\frac{du_C(t)}{dt}$
+
+$E - RC\frac{du_C(t)}{dt} - u_C(t) = 0 \Rightarrow RC\frac{du_C(t)}{dt} + u_C(t) = E$
+
+$\Rightarrow \frac{du_C(t)}{dt} + \frac{1}{RC}u_C(t) = \frac{E}{RC}$
+
+En posant $\tau = RC$ on obtient ;
+
+$\Rightarrow \frac{du_C(t)}{dt} + \frac{1}{\tau}u_C(t) = \frac{E}{\tau}$
+
+**2-a)** Exprimons la dérivée de $u_C(t)$
+
+$\frac{du_C(t)}{dt} = A\left(\frac{-1}{\tau}\right)\left(-e^{\frac{-t}{\tau}}\right) = \frac{A}{\tau}e^{\frac{-t}{\tau}}$
+
+Remplaçons cette expression dans l'équation différentielle on obtient
+
+$\Rightarrow \frac{A}{\tau}e^{\frac{-t}{\tau}} + \frac{1}{\tau}A\left(1 - e^{\frac{-t}{\tau}}\right) = \frac{E}{\tau} \Rightarrow \frac{A}{\tau} = \frac{E}{\tau}$
+
+L'équation différentielle est vérifié lorsque A= E , donc $u_C(t) = E\left(1 - e^{\frac{-t}{\tau}}\right)$, est une solution de l'équation différentielle.
+
+**b)** La constante de temps caractérise la rapidité du phénomène de charge du condensateur.
+
+**3-a)** Le point d'intersection de la tangente à l'origine avec la droite $u_C = E$ donne : $\tau = 3{,}2. 10^{-4}\,s$.
+
+**b)** $\tau = \frac{\tau}{R} = 1{,}23. 10^{-6}\,F$
+
+**c)** $W = \frac{1}{2}CE^2 = 15{,}37. 10^{-6}\,j$
+
+**B-**
+
+**1-a)** L'amplitude de la courbe $\mathscr{C}_1$ reste constante pour les deux fréquences il s'agit donc elle correspond à la tension $u_E(t)$.
+
+**b-**
+
+$N_1 = \frac{1}{2.10^{-3}} = 500\,Hz$ $et\ N_2 = \frac{1}{1{,}25.10^{-3}} = 800\,Hz$
+
+**c)** On observe que :
+
+- la tension de sortie garde la même fréquence que la tension d'entrée.
+- l'amplitude de la tension de sortie dépend de la fréquence de la tension d'entrée. Donc il s'agit d'un filtre électrique.
+
+L'amplitude diminue lorsque la fréquence augmente. Donc, parmi les deux filtres (RC) proposés, il s'agit du filtre passe bas.
+
+**d)** Parmi les deux filtres proposés c'est celui de la **figure 4b** qui est passe bas.
+
+**2-a)**
+
+$T_1 = \frac{U_{S1max}}{U_{Emax}} = \frac{3{,}6}{5} = 0{,}72$
+
+**b)** $Pour\ N = N_1$, on a $T_1 = 0{,}72 \approx \frac{T_0}{\sqrt2}$ avec $T_0 = 1$ d'où $N_1 \approx N_C$
+
+**c)** Le signal de fréquence $N_2$ n'est pas transmis car $N_2$ est supérieure à la fréquence de coupure du filtre passe bas.
+
+**d)** Pour que le signal de fréquence $N_2$ soit transmis, il faut agir sur la fréquence de coupure pour qu'elle soit supérieure à $N_2$ soit $\frac{1}{2\pi RC} > N_2$
+
+Ce qui donne :
+
+$C < \frac{1}{2\pi RN_2}$
+
+AN : $C_L = 765. 10^{-9}\,F = 765\,nF$.
+
+**Exercice 2 (5 points)**
+
+**1-a)** le symbole d'un convertisseur numérique analogique est :
+
+> [Figure : bloc convertisseur numérique-analogique : entrée $N$ sur $n$ fils, symbole avec une rampe, sortie $u_S$.]
+
+**b)** C'est convertisseur numérique analogique à 4 bits Le nombre de valeurs possibles à la sortie est $2^n = 2^4 = 16$.
+
+**2-a)**
+
+> [Figure : circuit du convertisseur à résistances pondérées : $E_{ref}$, interrupteur $K_0$, résistor $8R$ (tension $U_{8R}$, intensité $I_0$), entrée inverseuse de l'A.O.P. ($\varepsilon$), résistance de contre-réaction $R'$, sortie $U_S$.]
+
+- Si $a_0 = 1$ , $K_0$ est fermé, un courant électrique d'intensité constante $I_0$ circule dans le résistor (8R). Par application de la loi des mailles à la maille d'entrée on obtient :
+
+$E_{ref} + U_{8R} - \varepsilon = 0$ $avec\ \varepsilon = $ $et\ U_{8R} = 8RI_0$
+
+$\Rightarrow E_{ref} + 8RI_0 = 0 \Rightarrow I_0 = -\frac{E_{ref}}{8R}$   (1)
+
+- Si $a_0 = 0$ , $K_0$ est ouvert le courant électrique est nul :
+
+$I_0 = 0$   (2)
+
+Finalement, en tenant compte de (1) et (2), il vient :
+
+$I_0 = -a_0\frac{E_{ref}}{8R}$
+
+**b)** Par un raisonnement analogue en remplaçant la branche ($K_0$ , $8R$) par la branche ($K_1$, $4R$), on obtient :
+
+$I_1 = -a_1\frac{E_{ref}}{4R}$
+
+**c)** Par analogie, on écrit les expressions des intensités $I_2$ et $I_3$ :
+
+$I_2 = -a_2\frac{E_{ref}}{2R}$ $et\ I_3 = -a_3\frac{E_{ref}}{R}$
+
+Par l'application de la loi des nœuds on écrit :
+
+$I = I_0 + I_1 + I_2 + I_3$
+
+$I = -\left(a_0\frac{E_{ref}}{8R} + a_1\frac{E_{ref}}{4R} + a_2\frac{E_{ref}}{2R} + a_3\frac{E_{ref}}{R}\right)$
+
+Et par suite,
+
+$I = -\frac{E_{ref}}{8R}(a_0 + 2a_1 + 4a_2 + 8a_3)$
+
+sachant que $2^0a_0 + 2^1a_1 + 2^2a_2 + 2^3a_3 = N$ ; Entier naturel en base décimale correspondant au mot binaire $[N]=[a_0a_1a_2a_3]$ présenté à l'entrée du CNA.
+
+Donc :
+
+$I = -\frac{E_{ref}}{8R}N$
+
+**d)** l'application de la loi des mailles à la maille de sortie donne :
+
+> [Figure : A.O.P. avec $R'$ en contre-réaction (tension $U_{R'}$), entrée $\varepsilon$, sortie $U_S$.]
+
+$U_S + U_{R'} + \varepsilon = 0$, $avec\ \varepsilon = 0$ $et\ U_{R'} = R'I$
+
+$U_S = -R'I$
+
+$U_S = -R'\left(-\frac{E_{ref}}{8R}N\right) = \frac{R'}{8R}E_{ref}N$
+
+$U_S = \frac{R'}{8R}E_{ref}N = \alpha N$
+
+$\alpha = \frac{R'}{8R}E_{ref}$
+
+**e)** le quantum du convertisseur $q$ est égal à l'accroissement de la tension de sortie lorsque le nombre $N$ à l'entrée augmente d'une unité :
+
+$q = \alpha(N + 1) - \alpha N = \alpha = \frac{R'}{8R}E_{ref}$
+
+AN :
+
+$q = \frac{1}{8}\times6{,}4 = 0{,}8\,V$
+
+**3)** $N_0=0$ ; $N_1=1$ ; $N_2=4$ ; $N_3=3$ ; $N_4=6$ ; $N_5=7$ ; $N_6=1$ ; $N_7=4$
+
+$U_{si} = 0{,}8. N_i$ avec varie de 0 à 7
+
+$u_{s0} = 0\,V$ ; $u_{s1} = 0{,}8\,V$ ; $u_{s2} = 0{,}8\times4 = 3{,}2\,V$ ; $u_{s3} = 3\times0{,}8 = 2{,}4\,V$ ; $u_{s4} = 6\times0{,}8 = 4{,}8\,V$ ;
+
+$u_{s5} = 7\times0{,}8 = 5{,}6\,V$ ; $u_{s6} = 0{,}8\,V$ ; $u_{s7} = 4\times0{,}8 = 3{,}2\,V$.
+
+> [Figure : tableau des mots binaires $a_3a_2a_1a_0$ pour $N_0$ à $N_7$, suivi du chronogramme de $u_S(V)$ en fonction de $t(ms)$ de 0 à 7 ms (paliers à 0 ; 0,8 ; 3,2 ; 2,4 ; 4,8 ; 5,6 ; 0,8 ; 3,2 V).]
+
+**Exercice 3 (3 points)**
+
+**1-a)**
+
+- Absence du support matériel
+- Transmission à longue distance
+
+**2)** Utilisation d'antennes démesurées et atténuation rapide du signal.
+
+**3)**
+
+- $u(t)$ : une tension modulante.
+- $U_0$ : une tension de décalage.
+- $U_p(t)$ : une tension haute fréquence appelée porteuse.
+
+> [Figure : multiplieur : entrées $U_0+u(t)$ et $u_p(t)$, sortie $u_s(t)$.]
