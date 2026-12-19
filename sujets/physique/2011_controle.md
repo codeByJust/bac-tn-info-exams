@@ -145,3 +145,113 @@ Les interrupteurs $k_j$ du convertisseur sont commandés par les variables logiq
 **Figure 3** : Tension en V en fonction de t en ms de 0 à 6 — courbe (a) : exponentielle croissante de 0 vers l'asymptote 6 V ; courbe (b) : exponentielle décroissante de 6 V vers l'asymptote 0 V ; tangente en pointillés à (a) à $t = 0$.
 
 **Figure 5** : $G(dB)$ en fonction de $N(kHz)$ (échelle logarithmique de ~0,5 à 10) — courbe plate à ~0 dB jusqu'à ~1 kHz puis décroissante : −2 dB vers ~4 kHz, −4 dB vers ~10 kHz (passe-bas) ; la portion rouge correspond à la courbe de réponse du filtre.
+
+---
+
+# CORRIGÉ OFFICIEL
+
+> Transcription verbatim du corrigé officiel (document source : PDF « 2011_Principale_corrige »,
+> pages 3 à 5 : « SCIENCES PHYSIQUES », section Sciences de l'Informatique, « session de contrôle
+> 2010-2011 »). Rédaction d'origine conservée, y compris les coquilles d'impression ; les
+> commentaires de l'auteur du corrigé sont repris en notes.
+> Les figures et schémas sont décrits en `> [Figure-N : ...]`.
+
+## Chimie (5 points)
+
+**1-** On a : $C_1 = \frac{n_1}{V_1}$, par la suite : $n_1 = C_1V_1 = 7.10^{-3}$ mol.
+
+**2-** $n_1 = \frac{m}{M} \Rightarrow m = M.n_1 = 1.106$ g
+
+**3- a-**
+
+> [Figure : schéma du dosage : burette graduée contenant la solution de $KMnO_4$, erlenmeyer contenant la solution ferreuse.]
+
+**b-** $Fe^{2+} \longrightarrow Fe^{3+} + 1e^-$ c'est une oxydation
+
+**c-** $5Fe^{2+} + MnO_4^- + 8H_3O^+ \longrightarrow 5Fe^{3+} + Mn^{2+} + 12H_2O$
+
+**4- a-** La persistance de la coloration violette (rose).
+
+**b-** À l'équivalence on a : $\frac{n_{Fe^{2+}}}{5} = \frac{n_{MnO_4^-}}{1}$, par la suite $\frac{C_2V_2}{5} = C_1V'$.
+
+**c-** $C_2 = \frac{5CV'}{V_2} = 5.10^{-2}$ mol.L⁻¹.
+
+**5-** On a : $C_2 = \frac{n_2}{V_2} = \frac{m}{MV_2} \Rightarrow m = C_2.M.V_2 = 0{,}152$ g.
+
+**Commentaires :**
+
+- Le schéma du dispositif annoté est indispensable.
+- Eviter de mettre la double flèche lors de l'écriture de l'équation qui doit être équilibrée.
+- N'oublier pas de noter l'unité pour chaque valeur calculée.
+
+## Physique (15 points)
+
+**Exercice n°1 (7 points)**
+
+**A- 1-** $u_R + u_C = E$, avec $u_R = Ri$ et $i = \frac{dq}{dt} = C\frac{du_C}{dt}$.
+
+Ce qui donne $RC\frac{du_C}{dt} + u_C = E \Rightarrow \frac{du_C}{dt} + \frac{1}{RC}u_C = \frac{E}{RC}$.
+
+**2-** À la fin de la charge d'un condensateur on n'a plus de circulation de courant dans le circuit, d'où la courbe (b) correspond à $u_R(t)$.
+
+**3- a-** $\tau = 0{,}8$ ms. Détermination de $\tau$ graphiquement:
+- $1^{ère}$ méthode (utilisation de la tangente à l'origine) : on montre que $\tau$ est l'abscisse du point d'intersection de la tangente à la courbe de $u_C(t)$ à la date t=0 avec l'asymptote (lorsque $t \rightarrow +\infty$).
+- $2^{ème}$ méthode: à partir du graphe de $u_C(t)$. Pour $t = \tau$, $u_C$ prend la valeur 0,63E
+
+**b-** $\tau = RC$, ce qui donne $C_1 = 2{,}5\,\mu F$.
+
+**B- 1-** il s'agit d'un filtre passif car il ne renferme que des composants Passifs.
+
+**2-**
+
+> [Figure : construction de Fresnel : vecteur horizontal $U_{Sm}$, vecteur vertical $2\pi NRC_2 U_{Sm}$, résultante $U_{Em}$ ; angle $\Delta\varphi$ entre la résultante et l'horizontale ; axe $\varphi = 0$ en pointillés.]
+
+**3-** D'après la construction de Fresnel on a :
+
+$U_{Em}^2 = U_{Sm}^2 + (2\pi NRC)^2U_{Sm}^2$, par la suite:
+
+$T = \frac{U_{Sm}}{U_{Em}} = \frac{1}{\sqrt{1 + (2\pi NRC)^2}}$.
+
+**4-** À la fréquence de coupure on a :
+
+$T = \frac{T_0}{\sqrt2}$, par identification on a : $N_C = \frac{1}{2\pi RC}$.
+
+**C- 1-** Il s'agit d'un filtre passe-bas, car pour les faibles fréquences le gain G en décibel est nul. Pour les hautes fréquences ce gain tend vers $-\infty$.
+
+**2-** $N_C = 5$ kHz.(on trace l'asymptote à la courbe G(N) puis on lit la valeur de la fréquence correspondante à -3dB du gain G
+
+**3-** la bande passante est [0 ; 5 kHz].
+
+**4-** Le filtre est non passant pour le signal de fréquence $N_2$, car $N_2$ n'appartient pas à la bande passante.
+
+**Commentaires :**
+
+La fréquence de coupure d'un filtre est la fréquence pour laquelle le signal de sortie est décliné de -3dB environ.
+
+Un filtre passe-bas est un filtre qui ne laisse passer que les fréquences dont leurs valeurs inférieures à la fréquence de coupure.
+
+**Exercice n°2 (5 points)**
+
+**1-** $U_{réf} + U_{R0} = 0 \Rightarrow R_0I_0 = -U_{réf}$. Ainsi, $I_0 = -\frac{U_{réf}}{R_0}$.
+
+**2-** Pour $a_1 = 1$, on a $I_1 = -\frac{U_{réf}}{R_1}$, et pour $a_1 = 0$, on a $I_1 = 0$. Ainsi, on peut écrire $I_1 = -a_1\frac{U_{réf}}{R_1}$.
+
+**3- a-** $i = I_0 + I_1 + I_2$, par la suite on a : $i = -\left[a_0\frac{U_{réf}}{R_0} + a_1\frac{U_{réf}}{R_1} + a_2\frac{U_{réf}}{R_2}\right]$, $i = -\frac{U_{réf}}{4R}[a_0 + 2a_1 + 4a_2]$.
+
+**b-** $u_S + u_{R'} + \varepsilon = 0$ ; avec $\varepsilon = 0$, on aurait $u_S = -u_{R'} = -R'.i$.
+
+Ainsi, $u_S = +\frac{R'U_{réf}}{4R}[4a_2 + 2a_1 + a_0] = kN$.
+
+**4-** La tension pleine échelle P.E = $kN_{max} = \frac{R'U_{réf}}{4R}.7 = 10{,}5$ V . $q = \frac{R'U_{réf}}{4R}.1 = 1{,}5$ V.
+
+**5-** N = 5 , ainsi on a : $u_S = +\frac{R'U_{réf}}{4R}.5 = 7{,}5$ V .
+
+**Exercice n°3 (3 points) : Etude d'un document scientifique**
+
+**4-** Noyau ferromagnétique et deux bobines.
+
+**2-a-** le phénomène de l'induction magnétique,
+
+**b-** le courant induit apparaît suite à une variation de l'induction magnétique.
+
+**3-** limitation de la perte d'énergie.
