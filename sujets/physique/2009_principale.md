@@ -147,3 +147,204 @@ Déterminer graphiquement les valeurs :
 | $(R+r)\,i(t)$ | …………… | $(R+r)\,I_m$ |
 | $\dfrac{1}{C}\int i(t)\,dt$ | $\overline{BA}$ | …………… |
 | $L\dfrac{di(t)}{dt}$ | …………… | …………… |
+
+---
+
+# CORRIGÉ OFFICIEL
+
+> Transcription verbatim du corrigé officiel (document source : PDF « 2009_Principale_corrige »,
+> « Examen du Baccalauréat (Juin 2009) », Epreuve : Sciences Physiques, Section : SCIENCES DE
+> L'INFORMATIQUE, Session Principale, « CORRECTION ET COMMENTAIRES »). Rédaction d'origine
+> conservée, y compris les coquilles d'impression ; les commentaires de l'auteur du corrigé sont
+> repris tels quels.
+> Les figures et schémas sont décrits en `> [Figure-N : ...]`.
+
+> **Conseils aux candidats pour répondre aux questions proposées dans les sujets de bac.**
+> - Lire attentivement l'énoncé de tout l'exercice à résoudre.
+> - Comprendre le phénomène étudié puis se lancer dans l'élaboration de la réponse.
+> - Une meilleure réflexive est demandée au début de la lecture de l'énoncé en vue de bien appliquer les lois, les théorèmes, les définitions étudiées
+> - Toute application numérique doit être précédée d'une expression littérale.
+
+## Commentaires concernant la partie chimie
+
+Afin d'aborder la partie chimie, on conseille le candidat au bac de bien acquérir certains savoirs et savoir-faire tels que :
+
+**1 –** L'alcool est un composé organique oxygéné dont la molécule comporte le groupement –OH lié à un atome de carbone ne formant que des liaisons simples avec les atomes de carbone ou d'hydrogène.
+
+- Le nom de l'alcool s'obtient en remplaçant le « e » final de l'alcane dont il dérive par le suffixe « ol ». Le suffixe est précédé de l'indice de position, du groupe hydroxyle sur la chaîne principale. On choisit la chaîne carbonée la plus longue contenant le carbone fonctionnel, la numéroter de telle sorte que l'indice de position attribué au groupement (- OH), ajouter les noms des radicaux greffés sur la chaîne principale.
+
+- Il existe trois classe d'alcool :
+
+Alcool primaire : R – $CH_2OH$ ; Alcool secondaire R – CH OH – R'
+
+Alcool tertiaire : R – C OH – R'
+
+R''
+
+- L'oxydation ménagée des alcools primaires peut se faire en deux étapes, l'alcool est d'abord transformé en aldéhyde ce dernier est oxydé en acide carboxylique.
+
+- L'oxydation ménagée des alcools secondaires conduit à une cétone.
+
+- Les alcools tertiaires ne subissent pas d'oxydation ménagée.
+
+**2 –** La quantité de matière n d'une espèce chimique dissoute dans une solution de concentration C et de volume V se déduit de la relation n = CV.
+
+n s'exprime en mol, V en L et C en mol.L⁻¹
+
+- Une réaction d'oxydoréduction est une réaction de transfert d'électrons.
+
+- La réaction entre une solution contenant des ions permanganate et une solution de fer (II) en milieu acide est rapide, totale et spécifique des ions $MnO_4^-$ et des ions $Fe^{2+}$.
+
+- Au cours de la réaction des ions $MnO_4^-$ avec les ions $Fe^{2+}$ mélangés avec des proportions stœchiométriques de la réaction d'oxydoréduction. La relation entre les concentrations molaires à l'équivalence est :
+
+$5(n_{MnO_4^-})\ ajoute = (n_{Fe^{2+}})\ initial$ ; $5\ Cox\ V_{ox,E} = R_{Red}.V_{Red}$
+
+## Chimie (5 points)
+
+**1-**
+
+| Formule | Nom |
+|---|---|
+| $CH_3{-}CH(OH){-}CH_3$ | Propan-2-ol |
+| $CH_3{-}CH_2{-}CH_2{-}OH$ | Propan-1-ol |
+
+**2-a-** Le composé B appartient à la famille des aldéhydes, tandis que le composé D appartient à la famille des acides carboxyliques.
+
+**b-** A est un alcool primaire car son oxydation ménagée donne un aldéhyde.
+Sa formule semi développée est: : $C_2H_5{-}CH_2{-}OH$.
+
+**c-** B: $C_2H_5{-}CHO$.
+D: $C_2H_5{-}COOH$.
+
+**3-** la concentration $C = \frac{n}{V}$, par la suite n = C.V
+
+n = $2.10^{-3}$ mol.
+
+**4-** Le fer perd des électrons et passe à l'état $Fe^{2+}$.
+Ou :
+$Fe \longrightarrow Fe^{2+} + 2.e^-$.
+donc il s'agit d'une oxydation.
+
+**5-a**
+
+> [Figure : dosage : burette graduée contenant la solution aqueuse acidifiée de $KMnO_4$, erlenmeyer contenant le filtrat, agitateur magnétique.]
+
+**5-b-** L' équivalence est repérée par la persistance de la coloration rose violacée dans l'erlenmeyer .
+
+**5-c-** A l'équivalence on a : n ($Fe^{2+}$) = 5. n ($MnO_4^-$) et par la suite
+$C_1V_1 = 5.C_2V_2$
+$C_1$= $4{,}8.10^{-2}$ mol.L⁻¹.
+
+## Physique (15 points)
+
+**Exercice I (6 points)**
+
+**Commentaire :**
+
+- Un oscillateur électrique RLC (série) en régime forcé réagit quand un générateur lui impose entre ses bornes une tension sinusoïdale de fréquence N.
+- La réponse du circuit RLC en série est un courant alternatif sinusoïdal de fréquence N différente de la fréquence propre du circuit $N_0 = 1/2\pi\sqrt{LC}$.
+- L'amplitude maximale de l'intensité est $I_m = U_m/Z$ ; Z est une grandeur physique ayant la dimension d'une résistance appelée impédance.
+- Le déphasage entre la tension u et l'intensité i varie avec la fréquence imposée par le générateur excitateur.
+- Si u et i sont en phase, c'est le phénomène de résonance.
+- A la résonance d'intensité, le circuit RLC se comporte comme un résistor de résistance R
+
+**Correction**
+
+**I-1-**
+
+> [Figure : montage : générateur $G$ (GBF), ampèremètre, résistor $R$, bobine $(L, r)$, condensateur $C$, masse $M$ ; voies $Y_A$ et $Y_B$ de l'oscilloscope.]
+
+**2-** D'après l'énoncé on a : $\varphi_u$ est nulle, donc la courbe 1 représente u(t).
+
+**3-a** $T_1 = 10^{-2}$ s et $N_1$= 100 Hz.
+
+**3-b** $|\Delta\varphi| = \omega.\Delta t = \frac{\pi}{2}$ rad. D'autre part u(t) est en avance de phase par rapport à $u_C(t)$, ainsi : Δφ > 0.
+On a : $\varphi_u - \varphi_{u_C} = \frac{\pi}{2}$ rad et $\varphi_i - \varphi_{u_C} = \frac{\pi}{2}$ rad. Donc $\varphi_u - \varphi_i = 0$
+Ainsi, le circuit est le siège d'une résonance d'intensité.
+
+**4-a-** $U_m = Z_t.\sqrt2 I$, ce qui donne : $Z_t = 200\,\Omega$. A la résonance d'intensité $Z_t = R_t$.
+Par la suite $R_t = 200\,\Omega$.
+
+**4-b-** $E = ½ L I_m^2$
+$E = 2{,}34.10^{-4}$ J.
+
+**II-1-** voir page 5/5.
+
+**2- a** À partir du vecteur $\overrightarrow{OM}$ on a ; $R_t.I_m = 5{,}2$ V d'où $I_m$= 26,0 mA.
+
+**2- b** À partir du vecteur $\overrightarrow{MB}$ on a : $2.\pi.N_2.L.I_m = 7{,}2$ V d'où $N_2 = 84{,}8$ Hz.
+
+**2- c** À partir du vecteur $\overrightarrow{BA}$ on a : $\frac{I_m}{2.\pi.N_2.C}$ = 10,2V, ce qui donne C = 4,79 µF.
+
+> [Figure : construction de Fresnel de la figure 2 : $O$ à l'origine sur l'axe des phases ; $\overrightarrow{OA}$ sur l'axe ; $\overrightarrow{OM}$ au-dessus ; $\overrightarrow{MB}$ perpendiculaire ; $\overrightarrow{BA}$ ; échelle 1 cm pour 1 Volt (V) ; sens positif $(+)$ indiqué par une flèche courbe.]
+
+| Tension | Vecteur de Fresnel associé | Tension maximale |
+|---|---|---|
+| $u(t)$ | $\overrightarrow{OA}$ | $U_m$ |
+| $(R + r)i(t)$ | $\overrightarrow{OM}$ | $(R + r)I_m$ |
+| $\frac{1}{C}\int i(t).dt$ | $\overrightarrow{BA}$ | $I_m/C\omega$ |
+| $L\frac{di(t)}{dt}$ | $\overrightarrow{MB}$ | $L\omega I_m$ |
+
+**Exercice II (6 points)**
+
+**Commentaire :**
+
+- L'application de la loi des mailles exige un bon choix de la maille étudiée, cette loi exprime que la somme algébrique des tensions rencontrées est nulle. Une maille est un parcours fermé défini en énumérant, successivement différents « nœuds » d'un circuit électrique, l'énumération commençant et finissant par le même nœud.
+- Un multi vibreur sans générateur de commande, à amplificateur opérationnel et à dipôle RC, est un astable dont la tension de sortie en créneaux de période réglable par modification de R et de C.
+- Le fonctionnement d'un multivibrateur astable est basé sur la commande de son entrée par sa sortie en l'absence de tout générateur d'alimentation c'est un auto oscillateur qui évolue grâce à un réservoir d'énergie comme le dipôle RC dont l'évolution fixe la valeur de la période.
+
+**Correction:**
+
+**1-a-** $u_C = u_{R_1} - \varepsilon$.
+
+**1-b-** $u_s = (R_1 + R_2).i$ et $u_{R_1} = R_1.i$, ce qui donne : $u_{R_1} = \frac{R_1}{R_1 + R_2}u_s$.
+
+**1-c-** $\varepsilon = u_{R_1} - u_C = \frac{R_1}{R_1 + R_2}u_s - u_C$.
+
+**2-** Pour $\varepsilon > 0 \Rightarrow \frac{R_1}{R_1 + R_2}U_{sat} - u_C > 0$, par la suite $u_C < \frac{R_1}{R_1 + R_2}U_{sat}$.
+
+Donc $u_C < U_{HB}$ avec $U_{HB} = \frac{R_1}{R_1 + R_2}U_{sat}$.
+
+Pour $\varepsilon < 0 \Rightarrow -\frac{R_1}{R_1 + R_2}U_{sat} - u_C < 0$, par la suite $u_C > -\frac{R_1}{R_1 + R_2}U_{sat}$.
+
+Donc $u_C > U_{BH}$ avec $U_{BH} = -\frac{R_1}{R_1 + R_2}U_{sat}$.
+
+**3-a** $T_1$ correspond à l'état haut.
+
+$T_1 = R.C.Log\left(\frac{U_{sat} - U_{BH}}{U_{sat} - U_{HB}}\right)$, en exprimant $U_{BH}$ et $U_{HB}$ en fonction de $R_1$ et $R_2$ on aurait: $T_1 = R.C.Log\left(1 + \frac{2R_1}{R_2}\right)$.
+
+$T_2$ correspond à l'état bas.
+
+$T_2 = R.C.Log\left(\frac{-U_{sat} - U_{HB}}{-U_{sat} - U_{BH}}\right)$, en exprimant $U_{BH}$ et $U_{HB}$ en fonction de $R_1$ et $R_2$ on aurait: $T_2 = R.C.Log\left(1 + \frac{2R_1}{R_2}\right)$.
+
+**3-b-** Le rapport cyclique $\delta = \frac{T_1}{T} = \frac{T_1}{2T_1} = 0{,}5$.
+
+**4-** On peut remplacer l'A.O.P. par une porte logique ( Nand par exemple).
+
+**5-a** $E_H = U_{sat} = 12$ V, et $E_B = -U_{sat} = -12$ V.
+
+**5-b** $U_{HB}$= 6 V et $U_{BH}$ = - 6 V. $R_2 = R_1\left(\frac{U_{sat}}{U_{HB}} - 1\right)$ ; $R_2$ = 10kΩ
+
+**5-c** $T_1 = 0{,}516$ ms et $T_2 = 0{,}516$ ms.
+
+**5-d** $T_1 = R.C.Log\left(1 + \frac{2R_1}{R_2}\right) = R.C.Log(3)$, car $R_2 = R_1$. Ce qui donne :
+
+$C = \frac{T_1}{R.Log(3)} = 100$ nF
+
+**Exercice III (3 points)**
+
+**Commentaire**
+
+On répond à chaque question du document scientifique après l'avoir trop rapidement lue.
+
+On rappelle que les éléments essentiels constituant un radar sont : émetteur, antenne et récepteur. Le radar localise des objets dans l'espace et peut déterminer certaines caractéristiques.
+
+**Correction:**
+
+**1-** Emetteur, antenne et récepteur.
+
+**2-** La localisation d'objets dans l'espace et la détermination de certaines caractéristiques.
+
+**3-** Emission d'une onde et la réception de l'onde réfléchie.
+
+**4-** La même célérité, la même longueur d'onde et la même direction de propagation.
