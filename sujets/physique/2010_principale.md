@@ -125,3 +125,148 @@ $$RC\frac{du_c}{dt} + u_c = u_s$$
 **3-** Quels sont les facteurs qui ont une influence sur la valeur de la force électromotrice d'auto-induction ?
 
 **4-** Citer un inconvénient de l'étincelle de rupture et le danger qui en résulte.
+
+---
+
+# CORRIGÉ OFFICIEL
+
+> Transcription verbatim du corrigé officiel (document source : PDF « 2010_Principale_corrige »,
+> « Sciences Physiques », Section : Sc. Info., « Session principale 2010 », « Corrigé et
+> consignes »). Rédaction d'origine conservée, y compris les coquilles d'impression ; les
+> commentaires de l'auteur du corrigé sont repris en notes.
+> Les figures et schémas sont décrits en `> [Figure-N : ...]`.
+
+> **Conseils aux candidats** (texte du document) : lire attentivement l'énoncé de tout l'exercice à résoudre ; comprendre le phénomène étudié puis se lancer dans l'élaboration de la réponse ; une meilleure réflexive est demandée au début de la lecture de l'énoncé pour une bonne application des lois, des théorèmes, des définitions… Toute application numérique doit être précédée d'une expression littérale.
+
+## Chimie (5 points)
+
+**1-** L'équation de la réaction chimique associée à cette pile.
+$Zn^{2+} + Cu \rightleftharpoons Cu^{2+} + Zn$
+
+Pour écrire l'équation de la réaction chimique associée à une pile à partir de son symbole, il est indispensable de noter à l'extrême gauche le symbole de la forme réduite du métal utilisé (le Cu dans notre cas) avec la forme oxydante du métal utilisé de droite ($Zn^{2+}$) ; après une double flèche ; on note le symbole de l'ion de la solution de gauche avec du symbole du métal de droite.
+
+**2- a-** $E = V_{bZn} - V_{bCu}$
+
+la fem est la différence de potentiel E mesurée entre les potentiels d'électrode des couples de droite et de gauche. Si E est positive (négative); l'électrode placé à droite (à gauche) représente la borne positive (négative)
+
+**b-** $E = V_{bZn} - V_{bCu} = - 1{,}1$ V < 0 ; donc l'électrode en Cu est la borne positive.
+
+**3- a-** $Cu^{2+} + Zn \rightarrow Zn^{2+} + Cu$
+
+**b-** Le rôle du pont salin : assurer l'électronneutralité des deux compartiments et fermer le circuit. On accepte aussi la réponse suivante : le pont salin assure le contact électrique entre les solutions aqueuses contenues dans les deux compartiments de la pile.
+
+**4- a-** Solution 1- D'après le 3-a-, le métal déposé est le cuivre et il se dépose sur l'électrode en cuivre d'après 2-b-.
+
+Solution 2- le dépôt est de couleur rouille, c'est le cuivre et il se dépose sur l'électrode en cuivre d'après 2-b-.
+
+**b-** D'après le 3-a-, la concentration ions zinc va augmenter:
+
+$[Zn^{2+}]_{final} = [Zn^{2+}]_{initial} + x$
+
+$x = \frac{nombre\ de\ moles\ de\ zinc\ oxydé}{volume\ de\ la\ solution} = \frac{nombre\ de\ moles\ d'ion\ cuivre\ réduit}{volume\ de\ la\ solution} = \frac{n}{V}$
+
+avec V = 100 mL et n = $\frac{0{,}375}{63{,}5}$ = 0,005 mol ➡ x = 0,05 mol.L⁻¹
+
+et $[Zn^{2+}]_{final} = [Zn^{2+}]_{initial} + x = 0{,}1 + 0{,}05 = 0{,}15$ mol.L⁻¹
+
+## Physique (15 points)
+
+**Exercice 1 (6 points)**
+
+**1-** $G = 20 Log T = 20 Log\left(\frac{U_{Sm}}{U_{Em}}\right)$ ; G est une grandeur sans dimension qui s'exprime en dB
+
+**2- a-** $G = - 0{,}50$ dB $= 20 Log\left(\frac{U_{Sm}}{U_{Em}}\right)$ avec $U_{Em} = 2$ V ➡ $U_{Sm}$ = 1,9 V ; on projette sur l'axe des ordonnées (l'axe des gains), le point d'abscisse $2\,10^3$ Hz de la courbe $C_1$ pour en déduire la valeur $U_{Sm}$ = 1,9 V
+
+**b-** filtre passe bas de fréquence de coupure haute, Nc = 5 kHz ;
+
+le filtre électrique est un quadripôle qui ne transmet que des signaux de fréquence(s) comprise(s) dans un certain domaine ; le filtre passe bas est caractérisé par la fréquence de coupure haute
+
+**c-** filtre passant pour des fréquences N : N < Nc = 5 kHz
+
+C'est un filtre passe bas passif car les composants réalisant ce filtre sont passifs: résistance R et condensateur de capacité C. Ce filtre est caractérisé par T inférieure ou égale à1 et un gain négative.
+
+**3- a-** D'après la loi des mailles : $u_S = -Ri - u_E = \frac{q}{C}$ avec $q = C.u_S$ et $i = \frac{dq}{dt} = C\frac{du_S}{dt}$
+
+donc : $u_S = -RC\frac{du_S}{dt} - u_E$ d'où : $u_S + RC\frac{du_S}{dt} + u_E = 0$
+
+et $RC = \tau$ d'où : $u_S + \tau\frac{du_S}{dt} + u_E = 0$
+
+L'application de la loi des mailles exige un bon choix de la maille étudiée, cette loi exprime que la somme algébrique des tensions rencontrées est nulle.
+
+Une maille est un parcours fermé défini en énumérant, successivement différents « nœuds » d'un circuit électrique, l'énumération commençant et finissant par le même nœud.
+
+**3- b-** Construction de Fresnel (voir figure ci-contre)
+
+> [Figure : construction de Fresnel : vecteur horizontal $U_{Sm}$, vecteur vertical $\tau\omega U_{Sm}$, résultante $U_{Em}$.]
+
+$U_{Em}^2 = U_{Sm}^2 + (\tau\omega U_{Sm})^2$ d'où : $U_{Em}^2 = U_{Sm}^2[1 + (\tau\omega)^2]$
+
+Et on aura : $T = \frac{U_{Sm}}{U_{Em}} = \frac{1}{\sqrt{1 + \omega^2\tau^2}}$
+
+**3- c-** $G = 20 Log T = 20 Log\left(\frac{U_{Sm}}{U_{Em}}\right) = 20 Log\frac{1}{\sqrt{1 + \omega^2\tau^2}}$
+
+En ayant : $RC = \tau$ et $\omega = 2\Pi N$, on aura : $G = -10 Log(1 + 4\Pi^2N^2\tau^2)$
+
+**4- a-** En ayant : $RC = \tau$ et $\omega = 2\Pi N$, on aura : $G = -10 Log(1 + 4\Pi^2N^2R^2C^2)$
+
+La bande passante à -3 dB est telle que $G \geq G_0 -3$ dB = -3 dB car $G_0 = 0$
+
+Donc : $G = -10 Log(1 + 4\Pi^2N^2R^2C^2) \geq -3$
+
+Alors : $N \leq N_c = \frac{1}{2\Pi RC}$ et à la limite $N_1 = \frac{1}{2\Pi R_1C}$
+
+d'où : $R_{c1} = \frac{1}{2\Pi C N_{C1}}$
+
+La bande passante (-3 dB) d'un filtre est l'intervalle des fréquences [$N_b$, $N_h$] pour les quelles $G \geq G_0 - 3$
+
+**4- b-** $N_C' = 7.10^2$ Hz
+
+**4- c-** $N_C = 7.10^3$ Hz ⇒ $R_{C1} = \frac{1}{2\Pi C N_C} = 22{,}7\,\Omega$, $N_C' = 7.10^2$ Hz ⇒ $R_{C2} = \frac{1}{2\Pi C N_C'} = 227\,\Omega$
+
+**Exercice 2 (6 points)**
+
+**Partie A**
+
+**1-** $u_S = u_2 + u_1 = R_2.i_2 + R_1.i_1$ avec $i_1 = i_2 + i^- \cong i_2$ car $i^- = 0$
+
+Alors: $u_S = (R_2 + R_1)i_1$  et  ayant : $u_1 = R_1.i_1$
+
+Donc : $\frac{u_1}{u_S} = \frac{R_1}{R_1+R_2}$ et par suite $u_1 = \frac{R_1}{R_1+R_2}u_S$
+
+Remarque : on définit le gain d'un quadripôle comme étant le rapport d'une grandeur obtenue à la sortie sur la même grandeur obtenue à l'entrée.
+
+**2-** $u_E = -\varepsilon + R_1.i_1 = -\varepsilon + \frac{R_1}{R_1+R_2}u_S \Rightarrow \varepsilon = \frac{R_1}{R_1+R_2}u_S - u_E$
+
+**3- a-** $u_S = U_{sat}$ si $\varepsilon > 0 \Rightarrow U_{HB} = \frac{R_1}{R_1+R_2}U_{sat}$
+
+$u_S = -U_{sat}$ si $\varepsilon < 0 \Rightarrow U_{BH} = -\frac{R_1}{R_1+R_2}U_{sat}$
+
+**3- b-** Le système bascule autour de $\varepsilon = 0$.
+
+C'est un montage comparateur à deux seuils; il permet de comparer de comparer $u_E$ aux deux tensions de référence $U_{HB}$ et $U_{BH}$ à chaque fois que $u_E$ franchit l'un de ces seuils alors $u_S$ bascule de la valeur $U_{sat}$ à la valeur $-U_{sat}$ et inversement
+
+**Partie B**
+
+**1-** $u_C = -R.i + u_S$ avec $u_C = \frac{q}{C}$ donc $q = C u_C$ et $i = \frac{dq}{dt} = C\frac{du_C}{dt}$
+
+$u_C = -R.C\frac{du_C}{dt} + u_S \Rightarrow u_S = u_C + R.C\frac{du_C}{dt}$
+
+**2-** $U_{HB} = 5$ V ; $U_{BH} = -5$ V ; $U_{sat} = 15$ V; T = 225 µs
+
+**3-** $U_{HB} = \frac{R_1}{R_1+R_2}U_{sat}$ avec $U_{HB} = 5$ V, $U_{sat} = 15$ V et $R_1 = 10\,k\Omega \Rightarrow R_2 = 20\,k\Omega$
+
+$C = \frac{T}{2RLn\left(1 + 2\frac{R_1}{R_2}\right)} = 16\,\eta F$
+
+**Exercice 3 (3 points) : Etude d'un document scientifique**
+
+**1-** L'étincelle de rupture se produit dans un interrupteur placé dans un circuit inductif (comportant une bobine), parcouru par un courant intense.
+Il en est de même avec des circuits parcourus par des courants peu intenses mais qui font l'objet de communications rapides (électronique).
+
+**2-** Le phénomène physique responsable de cette étincelle est d'auto-induction
+
+**3-** La fem d'auto-induction est d'autant plus grande :
+
+- que le courant interrompu est plus intense,
+- que l'interruption est plus rapide.
+
+**4-** Il peut en résulter une surtension importante entre les pôles des appareils de coupure et un danger pour le manipulateur (risque d'électrocution).
