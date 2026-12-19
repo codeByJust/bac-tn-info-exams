@@ -156,3 +156,102 @@ Une fente fine de largeur a est éclairée par un faisceau de lumière monochrom
 **Figure 3** (correspond à la fréquence $N_1$ du GBF) : tension(v) en fonction de $t(ms)$ de 0 à 1,0 — $u_G(t)$ : créneaux entre 0 et 4 V ; $u_c(t)$ : exponentielles croissantes de ~0,3 V vers ~3,3 V puis décroissantes vers ~0,2 V (charge incomplète).
 
 **Figure 4** (correspond à la fréquence $N_2$ du GBF) : tension(v) en fonction de $t(ms)$ de 0 à 4 — $u_G(t)$ : créneaux entre 0 et 4 V ; $u_c(t)$ : exponentielles croissantes de 0 vers 4 V puis décroissantes vers 0 (charge quasi complète) ; tangente en pointillés tracée à $t = 0$.
+
+---
+
+# CORRIGÉ OFFICIEL
+
+> Transcription verbatim du corrigé officiel (document source : PDF « 2012_Controle_corrige »,
+> « Epreuve : Sciences physiques », section sciences de l'informatique, « Correction Session de
+> contrôle 2012 »). Rédaction d'origine conservée, y compris les coquilles d'impression.
+> Les figures et schémas sont décrits en `> [Figure-N : ...]`.
+
+## Chimie (5 points)
+
+**A- 1-a-** $Sn^{2+} + 2e^- \longrightarrow Sn$
+
+**b-** il s'agit de la réduction de $Sn^{2+}$ car il y a un gain d'électrons.
+
+**1-c-** $Sn^{2+} + 2Cl^- \longrightarrow Sn + Cl_2$
+
+**2-** C'est une réaction imposée car il y a un générateur dans le circuit.
+
+**3-** $n_{Sn} = \frac{m}{M}$, d'où on a: $n_{Sn} = 5.10^{-5}$ mol.
+
+**B- 1-a-** burette, et erlenmeyer ou bécher.
+
+**b-** À l'équivalence on a : $\frac{n_{Sn^{2+}}}{5} = \frac{n_{MnO_4^-}}{2}$ D'autre part : $[Sn^{2+}] = C_1V_1$ et $[MnO_4^-] = C_2V_2$.
+
+Ainsi on aurait : $[Sn^{2+}] = \frac{5\,C_2V_2}{2V_1}$.
+
+**2-** $[Sn^{2+}] = 3.10^{-3}$ mol.L⁻¹.
+
+**3-** $n(Sn^{2+}) = C_1.V + n(Sn^{2+}$ déposé$)$, par suite
+
+$C = \frac{n_{Sn^{2+}}}{V} = 4.10^{-3}$ mol.L⁻¹.
+
+## Physique (15 points)
+
+**Exercice 1 (7,5 points)**
+
+**A-**
+
+**1-a-** $T_1 = 0{,}67$ ms d'où $N_1 = 1{,}5$ kHz.       $T_2 = 2$ ms d'où $N_2 = 0{,}5$ kHz.
+
+**b-** Pour la fréquence $N_1$, la tension $U_{Cmax1} = 3{,}3$ V. Pour $N_2$, la tension maximale $U_{Cmax2} = 4{,}0$ V.
+
+**2-** Le condensateur est complètement chargé pour $U_{Cmax} = E$. Un tel résultat est confirmé pour la fréquence $N_2$ du (GBF).
+
+**3- a-** La constante de temps $\tau = 0{,}2$ ms.
+
+**b-** $\tau = R.C \Rightarrow R = \frac{\tau}{C}$      d'où R = 100Ω.
+
+- On a $5\tau' = \frac{1}{2N_1} \Rightarrow \tau' = \frac{1}{10N_1}$      d'où $\tau' = 67\,\mu s$.
+
+**B-**
+
+**1-a-** La charge du condensateur durant la durée $T_1$.
+
+La décharge du condensateur durant la durée $T_2$.
+
+**b-** Pour $u_C(t) = U_{HB}$ : on a un basculement de l'état haut vers l'état bas.
+
+Pour $u_C(t) = U_{BH}$ le comparateur bascule de l'état bas vers l'état haut.
+
+**2-** Le multivibrateur est caractérisé par deux états stables, un état haut et un état bas, dont le basculement de l'un vers l'autre s'effectue sans qu'aucun signal extérieur (sauf l'alimentation de l'AOP) ne soit nécessaire à son fonctionnement.
+
+**3- a-** $T_1 = RC\log\left(\frac{U_i - U_V}{U_f - U_V}\right) \Rightarrow T_1 = RC\log\left(\frac{U_{BH} - E_H}{U_{HB} - E_H}\right)$
+
+**b-** $U_i = U_{HB}$, $U_f = U_{BH}$ et $U_V = E_B$ ainsi $T_2 = RC\log\left(\frac{U_{HB} - E_B}{U_{BH} - E_B}\right)$
+
+**4- a-** $T = T_1 + T_2$ d'où T = 0,8 ms
+
+- Le rapport cyclique $\delta = \frac{T_1}{T}$ a pour valeur $\delta = \frac{0{,}4}{0{,}8} = 0{,}5$
+
+**b-** En augmentant la valeur de $\delta$ la durée de l'état haut du multivibrateur croit et $T_1 > T_2$.
+
+**Exercice 2 (4,5 points)**
+
+**1-** Une alternance de tâches brillantes et de tâches sombres dont la tâche centrale est d'une part la plus large et d'autre part la plus brillante.
+
+**2-** l'interaction de l'onde avec les bords de la fente de largeur convenable donne lieu au phénomène de diffraction. Ceci est analogue à la diffraction d'une onde mécanique à travers une fente de largeur comparable à sa longueur d'onde.
+
+D'où le caractère ondulatoire de la lumière.
+
+**3-** $tg\theta \approx \theta = \frac{L}{2D}$
+
+**4 - a-** On a $\theta = \frac{\lambda}{a}$ et d'autre part $\theta = \frac{L}{2D}$ d'où $L = \frac{2\lambda D}{a}$
+
+**b-** $L = \frac{2\lambda D}{a} \Rightarrow \lambda = \frac{L\,a}{2D}$ d'où $\lambda = 625$ nm.
+
+**5- a-** La diffraction a lieu pour une ouverture ou bien un obstacle de largeur (diamètre) convenable.
+
+**b-** $\frac{L\,a}{2} = \frac{L'\,d}{2} \Rightarrow d = \frac{L\,a}{L'}$ d'où d = 185µm.
+
+**Exercice 3 (3 points)**
+
+**1-** Les différentes fréquences constituant l'onde ne se propagent pas à la même vitesse.
+
+**2-** La vitesse de la lumière est indépendante de sa fréquence.
+
+**3-** l'air est supposé non dispersif pour les ondes sonores dont la fréquence est comprise entre 20Hz et 20kHz. et l'amplitude n'est pas assez grande.
