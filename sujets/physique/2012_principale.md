@@ -134,3 +134,117 @@ L'élongation d'un point B, situé sur le même rayon de propagation que A et à
 **3-** Donner les conséquences du non respect de la polarité du condensateur lors de son utilisation.
 
 **4-** Proposer une méthode expérimentale permettant de déterminer la valeur de la capacité d'un condensateur.
+
+---
+
+# CORRIGÉ OFFICIEL
+
+> Transcription verbatim du corrigé officiel (document source : PDF « 2012_Principale_corrige »,
+> « Epreuve : Sciences physiques », section sciences de l'informatique, « Correction session
+> principale 2012 »). Rédaction d'origine conservée, y compris les coquilles d'impression.
+> Les figures et schémas sont décrits en `> [Figure-N : ...]`.
+
+## Chimie (5 points)
+
+**1-**
+
+> [Figure : pile Daniell : lame de cuivre dans une solution de sulfate de cuivre, lame de zinc dans une solution de sulfate de zinc, les deux compartiments reliés par un pont salin.]
+
+**2-a-** Equation chimique associée
+
+$Cu + Zn^{2+} \rightleftharpoons Cu^{2+} + Zn$
+
+**b-** $E_i = V_{bD} - V_{bG} < 0$ ,  ainsi on a : $V_{bD} < V_{bG}$ ,
+
+d'où la lame de cuivre est le pôle (+) et la lame de zinc le pôle (-).
+
+**3-a-** Au niveau de la lame de cuivre on a : $Cu^{2+} + 2e^- \longrightarrow Cu$
+
+au niveau de la lame de Zinc on a : $Zn \longrightarrow Zn^{2+} + 2e^-$
+
+**b-** La réaction spontanée qui se produit est symbolisée par :
+
+$Zn + Cu^{2+} \longrightarrow Zn^{2+} + Cu$
+
+**4-a-** $n_{Cu} = \frac{m}{M}$, d'où on a : $n_{Cu} = 0{,}002$ mol .
+
+**b-** Le zinc subit une oxydation lorsque la pile débite du courant, une telle transformation est symbolisée par : $Zn \longrightarrow Zn^{2+} + 2e^-$.
+
+Ainsi la concentration de la solution de (B) en $Zn^{2+}$ augmente.
+
+**c-** On a $n_{(Zn^{2+})} = n_{0(Zn^{2+})} + n'_{(Zn^{2+})}$ , avec $n'_{(Zn^{2+})} = n_{(Cu)_{déposé}}$
+
+Ainsi, $n_{(Zn^{2+})} = CV + \frac{m}{M}$.
+
+Par suite : $[Zn^{2+}] = C + \frac{m}{MV}$, ce qui donne $[Zn^{2+}] = 14.10^{-2}$ mol.L⁻¹.
+
+## Physique (15 points)
+
+**Exercice 1 (7 points)**
+
+**1-**
+
+> [Figure : quadripôle en série : entrée $u_E$ aux bornes de $C$, $(L, r)$ et $R$ ; sortie $u_S$ aux bornes de $R$.]
+
+**2-** $T_1 = 6{,}66$ ms et $T_2 = 4$ ms, ce qui donne : $N_1 = 150$ Hz et $N_2 = 250$ Hz.
+
+**3-a-** Pour les deux chronogrammes, la courbe (a) garde une amplitude pratiquement constante pour deux fréquences différentes.
+
+**b-** L'amplitude du signal de sortie du quadripôle dépend de sa fréquence. En effet,, pour $N_2$, l'amplitude du signal est très atténuée.
+
+**c-** Il s'agit d'un filtre passif car les composants du circuit sont passifs.
+
+**4-a-** On a : $U_{Em} = 5$ V, $U_{Sm} = 3{,}2$ V, ce qui donne T = 0,64.
+
+**b-** $T_1 = \frac{T_0}{\sqrt2}$.
+
+**c-** Pour la fréquence $N_1$ on a $\frac{T_1}{T_0} = 0{,}7 \approx \frac{1}{\sqrt2}$, d'où $N_1$ est une fréquence de coupure.
+
+**5-a-** Les tensions d'entrée et de sortie du filtre sont en phase c'est la résonance d'intensité, ce qui donne $LC\omega_0^2 = 1$. Ainsi $N_0 = \frac{1}{2\pi\sqrt{LC}} \approx 128Hz$.
+
+**b-** À la résonance d'intensité on peut écrire : $U_{Em} = (R+r)I_0$ et $U_{Sm} = RI_0$.
+Ainsi : $T_0 = \frac{R}{R+r}$.
+
+**c-** À partir de l'expression de $T_0$ on a : $r = \frac{R}{T_0} - R \approx 20\,\Omega$.
+
+**6-a-** Comme $T_3 = T_1$, on a alors: $T_3 = \frac{T_0}{\sqrt2}$, d'où $N_3$ est une fréquence de coupure.
+
+**b-** Ce filtre possède deux fréquences de coupure non nulles et un $T_0$ pour $N_0$ comprise entre ces deux fréquences $N_3$ et $N_1$. Ainsi, il s'agit d'un filtre passe-bande.
+
+**c-** $\Delta N = N_1 - N_3 = 45$ Hz.
+
+**d-** $Q = \frac{N_0}{\Delta N} = 2{,}8$.
+
+**Exercice 2 (5 points)**
+
+**1-a-** $d_1 = 4\lambda_1$, ce qui donne $\lambda_1 = 8$ mm.
+
+**b-** la célérité $v_1 = \lambda_1 N_1 = 0{,}16$ m.s⁻¹.
+
+**2-a-** On a $v_2 = \lambda_2 N_2 = 0{,}18$ m.s⁻¹.
+
+**b-** Dans l'eau, la célérité de l'onde dépend de sa fréquence d'où l'eau est un exemple de milieu dispersif.
+
+**3-a-** $\Delta\varphi = \frac{2\pi AB}{\lambda}$, par suite : $\varphi = \pi$ rad, pour $\lambda = \lambda_2$
+
+**b-** Le point B vibre en opposition de phase par rapport au point A.
+
+**c-** Il y a quatre points qui vibrent en opposition de phase par rapport à A et ils sont situés à : $\lambda_2/2$, $3\lambda_2/2$, $5\lambda_2/2$ et $7\lambda_2/2$ de A.
+
+**4-a-** Le phénomène de diffraction.
+
+**4-b-**
+
+> [Figure : diffraction d'une onde par une ouverture dans un obstacle : franges circulaires incidentes à gauche, franges circulaires au-delà de l'ouverture à droite.]
+
+La valeur de la longueur d'onde se conserve au-delà de l'ouverture.
+
+**Exercice 3 (3 points)**
+
+**1-** L'une des armatures est une électrode en aluminium, tandis que l'autre armature est un électrolyte.
+
+**2-** Respecter les bornes indiquées sur le condensateur.
+
+**3-** Le non respect de la polarité peut entraîner la destruction du diélectrique.
+
+**4-** Réaliser un dipôle RC soumis à un échelon de tension et déterminer la valeur de la constante du temps et par suite la valeur de la capacité.
