@@ -176,3 +176,188 @@ $$I' = -\frac{U_{ref}\,[N]}{8R}$$
 **3-** Préciser le rôle du démodulateur dans l'opération de réception des signaux.
 
 **4-** Le véhicule puissant, figurant dans le texte, désigne-t-il l'onde porteuse ou le signal à transmettre ? Préciser sa nature (mécanique ou électromagnétique).
+
+---
+
+# CORRIGÉ OFFICIEL
+
+> Transcription verbatim du corrigé officiel (document source : PDF « 2013_Principale_corrige »,
+> « Correction Bac. Session principale 2013 », épreuve sciences physiques, section Sciences de
+> l'informatique). Rédaction d'origine conservée, y compris les coquilles d'impression ; le barème
+> de chaque question est indiqué en fin de ligne.
+> Les figures et schémas sont décrits en `> [Figure-N : ...]`.
+
+## Chimie (5 points)
+
+**1-1-** Electrolyse à anode soluble.
+*(barème : 0,25)*
+
+**2-a** Métal déposé : le cuivre
+*(barème : 0,25)*
+
+**2-b** $Cu \rightarrow Cu^{2+} + 2e^-$
+*(barème : 0,25)*
+
+**2-c**
+
+> [Figure : électrolyse : générateur $G$ (borne $+$ à gauche, borne $-$ à droite) et interrupteur $K$ ; électrode (A) de cuivre à gauche, électrode (C) de graphite à droite, plongeant dans un bécher $(b_1)$ de solution $(S_1)$ de sulfate de cuivre $CuSO_4$ ; flèche « Sens de déplacement des électrons » dirigée vers l'électrode (C).]
+
+*(barème : 2 x 0,25)*
+
+**4-**
+
+$Cu_{(A)} \rightarrow Cu^{2+}_{(S)} + 2e^-$
+
+$Cu^{2+}_{(S_1)} + 2e^- \rightarrow Cu_{(C)}$
+
+$Cu_{(A)} + Cu^{2+}_{(S_1)} \rightarrow Cu^{2+}_{(S_1)} + Cu_{(C)}$
+
+Les ions $Cu^{2+}$ consommés à la cathode (C) sont régénérés à l'anode (A) d'où la concentration de $(S_1)$ en $Cu^{2+}$ ne varie pas.
+*(barème : 0,5)*
+
+**5-** L'utilisation d'une électrode de cuivre de mauvaise qualité (impure) n'influe pas sur la qualité du cuivre déposé sur l'électrode (C) de graphite. Les impuretés restent en solution.
+*(barème : 0,25)*
+
+**II-1** Matériel nécessaire à la réalisation de (P): $(b_1)$, $(b_2)$, $(A)$, $(B)$ et pont salin.
+*(barème : 0,5)*
+
+**2-a-** Le symbole de (P): $Zn | Zn^{2+} (1mol.L^{-1}) || Cu^{2+} (1mol.L^{-1}) | Cu$
+L'équation chimique associée au symbole de (P): $Zn + Cu^{2+} \rightleftharpoons Zn^{2+} + Cu$
+*(barème : 2x0, 25)*
+
+**2-b-** $E_i= V_{bD} - V_{bG} = V_{bCu} - V_{bZn}$ or $E_i > 0$ d'où $V_{bCu} > V_{bZn}$
+On conclue que l'électrode de cuivre constitue le pôle (+) de la pile.
+L'électrode de zinc constitue le pôle (-) de (P).
+*(barème : 2x0, 25)*
+
+**2-c-** $E_i > 0$ d'où la réaction se produisant spontanément au sein de la pile s'écrit :
+$Zn + Cu^{2+} \rightarrow Zn^{2+} + Cu$
+*(barème : 2x0, 25)*
+
+**3-a-** D'après l'équation de la réaction, le cuivre se dépose sur l'électrode de cuivre. Ce dépôt entraîne l'augmentation de la masse de l'électrode de cuivre.
+*(barème : 2x0, 25)*
+
+**3-b-** Concentration molaire en ions $Cu^{2+}$ dans le bécher $(b_1)$.
+$[Cu^{2+}]_f = [Cu^{2+}]_i - \frac{m}{M V}$ , A.N : $[Cu^{2+}]_f = 0{,}9$ mol.L⁻¹
+*(barème : 2x0, 25)*
+
+## Physique (15 points)
+
+**Exercice 1 (6,5 points)**
+
+**1-** On appelle filtre électrique tout quadripôle ne transmettant que les signaux électriques de fréquences comprises dans un certain domaine.
+*(barème : 0,25)*
+
+**2-** $(F_1)$ est un filtre actif car il comporte un AOP.
+$(F_2)$ est un filtre passif car il comporte uniquement des composants passifs.
+*(barème : 2 x 0,25)*
+
+**3-a-** Le gain du filtre $(F_2)$ noté $G_2$ tend vers 0 lorsque la fréquence N tend vers l'infini, d'où la courbe $(\mathscr{C}')$ correspond à l'évolution du gain $G_2$ du filtre $(F_2)$.
+*(barème : 0,25)*
+
+**3-b-** $G_{01} = 2dB$ et $G_{02} = 0$ dB
+*(barème : 2 x 0,25)*
+
+**3-c-** $G_{01} > 0$ d'où le filtre $(F_1)$ peut amplifier la tension électrique.
+*(barème : 2 x 0,25)*
+
+**3-d-** $(F_1)$ est passant pour $G_1 \geq -1$ dB, d'où la fréquence de coupure $N_{C1} = 10^3Hz$.
+$(F_2)$ est passant pour $G_2 \geq -3$ dB, d'où la fréquence de coupure $N_{C2} = 10^2Hz$.
+*(barème : 4 x 0,25)*
+
+**3-e-** $(F_1)$ est passant pour $0 \leq N \leq 10^3Hz$ : il s'agit d'un filtre passe bas.
+$(F_2)$ est passant pour $N \geq 10^2Hz$ : il s'agit d'un filtre passe haut.
+*(barème : 2 x 0,25)*
+
+**3-f-** On hachure la zone de fréquences où : $10^2Hz \leq N \leq 10^3Hz$
+*(barème : 0,5)*
+
+**4-a-** filtres $(F_1)$: $G_1 \geq G_{01} - 3$ dB
+
+$\Leftrightarrow 20\log\frac{R'}{R} - 10\log\left[1 + (2\pi NR'C)^2\right] \geq 20\log\frac{R'}{R} - 3$
+
+$\Leftrightarrow \log\left[1 + (2\pi NR'C)^2\right] \leq 0{,}3$ d'où $N \leq \frac{\sqrt{10^{0{,}3} - 1}}{2\pi R' C}$ donc $N_{C1} = \frac{\sqrt{10^{0{,}3} - 1}}{2\pi R' C}$
+
+Finalement $N_{C1} = \frac{1}{2\pi R'C}$.
+
+filtres $(F_2)$: $G_2 \geq G_{02} - 3$ dB $\Leftrightarrow -10\log\left[1 + \frac{1}{(2\pi NR''C)^2}\right] \geq -3 \Leftrightarrow$
+
+$\log\left[1 + \frac{1}{(2\pi NR''C)^2}\right] \leq 0{,}3$ d'où $N \geq \frac{1}{2\pi R'' C\sqrt{10^{0{,}3} - 1}}$
+
+donc $N_{C1} = \frac{1}{2\pi R'' C\sqrt{10^{0{,}3} - 1}}$ Finalement $N_{C2} = \frac{1}{2\pi R''C}$.
+*(barème : 2x0,5)*
+
+**4-b-**
+
+$R' = \frac{1}{2\pi N_{C1}C}$ A.N : $R' = 338{,}62\Omega$
+*(barème : 0,25)*
+
+$R'' = \frac{1}{2\pi N_{C2}C}$ A.N : $R'' = 3386{,}27\Omega$
+*(barème : 0,25)*
+
+$20\log\frac{R'}{R} = 2$ d'où $R = 269\Omega$
+*(barème : 0,5)*
+
+**5-** $N_{C1} = N_{C2} \Leftrightarrow R' = R''$.
+
+$G_{01} = G_{02} = 0$ alors $\log\frac{R'}{R} = 0$ ainsi $R = R'$ en conclusion $R = R' = R''$
+*(barème : 2 x 0,25)*
+
+**Exercice 2 (5,5 points)**
+
+**1-a-** *Un signal analogique est quantifiable et passe d'une valeur à une autre sans rupture (sans discontinuité).
+*un signal numérique ne peut prendre que des valeurs bien définies, en nombre limité.
+*(barème : 2 x 0,25)*
+
+**1-b-** On appelle convertisseur numérique-analogique (C.N.A) un dispositif qui transforme des mots binaires en valeurs analogiques de tension ou de courant électrique.
+
+Symbole du (C.N.A) : > [Figure : bloc (C.N.A) : entrée $N$ sur plusieurs fils, symbole avec une rampe, sortie $u_S$.]
+*(barème : 2 x 0,25)*
+
+**2-a-** Expression des intensités $I_0$, $I_1$, $I_2$ et $I_3$ des courants circulant respectivement, dans les conducteurs ohmiques de résistance 8R, 4R, 2R et R :
+
+$I_0 = -\frac{a_0U_{ref}}{8R}$, $I_1 = -\frac{a_1U_{ref}}{4R}$, $I_2 = -\frac{a_2U_{ref}}{2R}$ et $I_3 = -\frac{a_3U_{ref}}{R}$
+*(barème : 4 x 0,25)*
+
+**2-b-** D'après la loi des nœuds l'intensité I' du courant circulant dans le conducteur ohmique de résistance R', a pour expression: $I' = I_0 + I_1 + I_2 + I_3$ ainsi
+
+$I' = -\frac{U_{ref}}{8R}(8a_3 + 4a_2 + 2a_1 + a_0)$ d'où $I' = -\frac{U_{ref}[N]}{8R}$
+*(barème : 2 x 0,25)*
+
+**3-** Montrer que la tension de sortie $U_S$ a pour expression : $U_S = \frac{R'}{8R}U_{ref}[N]$.
+
+On a $U_S = -R'.I'$ or $I' = -\frac{U_{ref}[N]}{8R} \Rightarrow U_S = \frac{R'}{8R}U_{ref}[N]$
+*(barème : 2 x 0,25)*
+
+**4-a-** q est appelé le quantum.
+*(barème : 0,25)*
+
+**4-b-** Expression de quantum : $q = \frac{U_S}{[N]} = \frac{R'U_{ref}}{8R}$
+*(barème : 2 x 0,25)*
+
+**5-a-** La tension pleine échelle $U_{PE}$ est la plus grande valeur de tension de sortie du
+*(barème : 0,25)*
+
+**5-b-** Valeur de la tension de référence $U_{ref}$.
+
+$U_{ref} = \frac{8qR}{R'}$ or $q = \frac{U_{Smax}}{[N]_{max}}$ A.N : $q = \frac{9{,}38}{15} = 0{,}625$ V
+
+On a $R' = R$ d'où $U_{ref} = 8q = 5V$
+*(barème : 4 x 0,25)*
+
+**5-c-** $U_S = q[N]$ A.N: $U_S = 0{,}625. 10 = 6{,}25V$
+*(barème : 2 x 0,25)*
+
+**Exercice 3 (3 points)**
+
+**1-** On fait recours à l'onde porteuse dans la transmission de signaux, pour pallier la difficulté de parcourir de grandes distances.
+*(barème : 0,75)*
+
+**2-** Modulation d'amplitude (AM) et modulation de fréquence (FM).
+*(barème : 2 x 0,5)*
+
+**3-** Le démodulateur intervient pour séparer l'onde porteuse du signal qui contient l'information.
+*(barème : 0,75)*
+
+**4-** Le véhicule puissant désigne l'onde porteuse. Il s'agit d'une onde électromagnétique.
+*(barème : 2 x 0,25)*
