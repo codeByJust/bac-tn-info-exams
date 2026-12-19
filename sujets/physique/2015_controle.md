@@ -137,3 +137,112 @@ Les résultats de mesures permettent de tracer la courbe $T = f(N)$ donnée par 
 **2-** Relever du texte les avantages de la technologie Bluetooth.
 
 **3-** Comparer les technologies Bluetooth et IrDa, au niveau du mode de transmission des données.
+
+---
+
+# CORRIGÉ OFFICIEL
+
+> Transcription verbatim du corrigé officiel (document source : PDF « 2015_Controle_corrige »,
+> épreuve sciences physiques 2015, session de contrôle, section Sciences de l'informatique).
+> Barème et rédaction d'origine conservés, y compris les coquilles d'impression.
+> Les figures et schémas sont décrits en `> [Figure-N : ...]`.
+
+## Chimie (5 points)
+
+**1-a** L'électrode B est reliée au pôle (−) du générateur. B est la cathode. Les ions $Cu^{2+}$ se dirigent vers l'électrode B.
+
+**1-b**
+
+$Cu^{2+} + 2e^- \longrightarrow Cu$
+
+**1-c**
+
+$2Br^- \longrightarrow Br_2 + 2e^-$
+
+$Cu^{2+} + 2e^- \longrightarrow Cu$
+
+$Cu^{2+} + 2Br^- \longrightarrow Cu + Br_2$
+
+**2-a** $n(Cu)_{dép} = \frac{m}{M(Cu)} = 8.10^{-3}\,mol$.
+
+**2-b** $n(Br_2) = n(Cu)_{dép} = 8.10^{-3}\,mol$.
+
+**2-c** $n(Cu^{2+}) = CV - n(Cu)_{dép} = 3{,}2. 10^{-2}\,mol$.    $[Cu^{2+}] = \frac{n(Cu^{2+})}{V} = 16.10^{-2}\,mol.L^{-1}$.
+
+**3-a** La lame de cuivre subit une oxydation. Elle s'amincit.
+
+**3-b** Electrolyse à anode soluble.
+
+## Physique (15 points)
+
+**Exercice 1 (6 points)**
+
+**I-1-a** D'après la loi des mailles on a :
+
+$u_C(t) + u_L(t) = 0$, avec $u_C(t) = \frac{q}{C}$, $u_L(t) = L\frac{di}{dt}$. $u_C(t) + LC\frac{d^2u_C}{dt^2} = 0$ d'où $\frac{d^2u_C}{dt^2} + \frac{1}{LC}u_C(t) = 0$.
+
+**1-b** $u_C(t) = U_{Cm}\sin(\omega_0t + \Phi)$.
+
+$\frac{d^2u_C}{dt^2} = -\omega_0^2U_{Cm}\sin(\omega_0t + \varphi) = -\omega_0^2.u_C(t)$.
+
+$\frac{d^2u_C}{dt^2} + \frac{1}{LC}u_C(t) = \left(\omega_0^2 + \frac{1}{LC}\right)u_C(t) = 0$. Avec $u_C(t) \neq 0 \Rightarrow \omega_0^2 = \frac{1}{LC}$.
+
+**1-c** $T_0 = \frac{2\pi}{\omega_0}$, avec $\omega_0^2 = \frac{1}{LC}$ ; $T_0 = 2\pi\sqrt{LC}$.
+
+**2-a** Le circuit ne renferme pas de générateur et l'amplitude de $u_C(t)$ n'est pas constante. Ainsi, les oscillations de $u_C(t)$ sont libres et amorties. La cause de la décroissance de l'amplitude de $u_C(t)$ est la résistance de la bobine ($r \neq 0$).
+
+**2-b** $T = 0{,}8\,ms$.
+
+**2-c** $T_0^2 = 4\pi^2LC \Rightarrow C = \frac{T_0^2}{4\pi^2L} = 20{,}2\,nF$.
+
+**II-1-a** Loi des nœuds appliquée en E, $i = i_1 + i^-$, avec $i^- = 0$, car l'AOP est idéal, on a : $i = i_1$.
+
+**1-b** Dans la maille (SENS) on peut écrire : $u_1 + \varepsilon + u'_1 = 0$ avec $\varepsilon = 0$, car AOP est idéal
+
+$\Rightarrow u_1 = -u'_1$. $R_1i_1 = -R_1i'_1 \Rightarrow i_1 = -i'_1$.
+
+**2-a** $u_2 = R_2i_2$, au point N on a : $i'_1 = i_2 + i_1 = i_2$, car $i_1 = 0$. Par la suite $u_2 = R_2i_2 = R_2i'_1 = -R_2i$.
+
+**2-b** $U_{EM} = (-R_2).i \Rightarrow$ Ainsi, le dipôle (D) est un dipôle à résistance négative.
+
+**3-a** Les oscillations sont non amorties.
+
+**3-b** Le dipôle (D) sert à entretenir les oscillations de $u_C(t)$ : les oscillations sont dites entretenues.
+
+**3-c** L'origine de l'énergie du dipôle (D) est la tension de polarisation de l'amplificateur opérationnel.
+
+**Exercice 2 (6 points)**
+
+**1-a** La transmittance T du quadripôle dépend de la fréquence N, le quadripôle étudié est un filtre électrique.
+
+**1-b** $T_0 = 0{,}84$
+
+**2-a** $T \geq \frac{T_0}{\sqrt2}$ ,
+
+**2-b** $N_b = 200\,Hz$ ; $N_h = 250\,Hz$ et $N_0 = 225\,Hz$.
+
+**2-c** Pour $T = \frac{T_0}{\sqrt2}$, le filtre étudié est caractérisé par deux fréquences de coupures $\Rightarrow$ il s'agit d'un filtre passe- bande.
+
+**2-d** $BP = [200\,,\,250\,Hz]$.
+
+**3-a** $\Delta N = \frac{N_0}{Q} \Rightarrow Q = \frac{N_0}{\Delta N} = 4{,}5$.
+
+**3-b** Pour rendre le filtre plus sélectif, il faut diminuer la valeur de la résistance R.
+
+**3-c** $Q = \frac{L\omega_0}{(R+r)} = \frac{2\pi N_0L}{(R+r)}$ d'où $L = \frac{Q(R+r)}{2\pi N_0} = 0{,}318\,H$.
+
+**3-d** $LC\omega_0^2 = 1$. Par la suite, $4\pi^2N_0^2LC = 1$. D'où, $C = 1{,}57\,\mu F$.
+
+**4-a** Pas d'effet sur $N_0$ ; car $N_0 = f(L, C)$
+
+**b-** Il y a effet sur Q ; Q est inversement proportionnel à la résistance totale
+
+**c-** La largeur de la bande passante augmente car $\Delta N = N_0/Q$.
+
+**Exercice 3 (3 points)**
+
+**1-** C'est la transmission de données sans fil et de faible portée
+
+**2-** Les avantages de la technologie Bluetooth. Elle ne nécessite pas une ligne de vue directe pour communiquer. Transmission des données avec une faible consommation.
+
+**3-** La technologie IrDa nécessite une vue directe pour communiquer cependant la technologie Bluetooth ne nécessite pas une ligne de vue directe pour assurer la transmission de données.
