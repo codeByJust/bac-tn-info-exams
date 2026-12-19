@@ -157,3 +157,166 @@ L'évolution du gain G, du filtre précédent, en fonction de N est donnée par 
 **3-** Indiquer les facteurs dont dépend la célérité d'une onde sonore dans un milieu non dispersif.
 
 **4-** Définir le milieu dispersif.
+
+---
+
+# CORRIGÉ OFFICIEL
+
+> Transcription verbatim du corrigé officiel (document source : PDF « 2017_Principale_corrige »,
+> examen du baccalauréat 2017, session principale, épreuve sciences physiques, section Sciences de
+> l'informatique). Barème et rédaction d'origine conservés, y compris les coquilles d'impression.
+> Les figures et schémas sont décrits en `> [Figure-N : ...]`.
+
+## Chimie (5 points)
+
+**1-a-** $Ag^+ + 1e^- \rightarrow Ag$ ; il s'agit d'une réduction
+
+**b-** L'électrode en graphite est le siège d'une oxydation. Par la suite, il constitue l'anode de l'électrolyseur.
+
+**c-** $4Ag^+ + 6H_2O \longrightarrow 4Ag + O_2 + 4H_3O^+$
+
+**d-** La présence d'un générateur assure l'électrolyse. Donc, il s'agit d'une transformation imposée
+
+**2-**
+
+> [Figure : dispositif d'électrolyse. Générateur de tension continue en haut (borne $+$ à gauche, borne $-$ à droite) ; lame en graphite à gauche (reliée à la borne $+$) et lame de cuivre à droite (reliée à la borne $-$), les deux plongeant dans la solution $(Ag^+ + CN^-)$ contenue dans un bécher.]
+
+**3-a-** $n_{Ag} = \frac{m_{Ag}}{M}$ ; A.N : $n_{Ag} = 4.10^{-3}\,mol$
+
+**b-**
+
+$n_0(Ag^+) = CV = 60.10^{-3}\,mol$
+
+$n(Ag^+)_{disparu} = 4.10^{-3}\,mol$ ; $n_f(Ag^+) = 56.10^{-3}\,mol$
+
+$[Ag^+] = \frac{n_f(Ag^+)}{V} = 0{,}28\,mol.L^{-1}$
+
+**c-** $\frac{n(Ag)}{4} = \frac{n(O_2)}{1}$ ; $n(O_2) = 10^{-3}\,mol$ ; $V(O_2) = n(O_2)\times V_m = 24.10^{-3}\,L$
+
+## Physique (15 points)
+
+**Exercice 1 (6 points)**
+
+**I-**
+
+**1-** A $t = 0$, $i = 0$ et en régime permanent $I \neq 0$
+
+**2-a-** $U_R = 8V$
+
+**b-** $U_R = RI_0$ ; $I_0 = \frac{U_R}{R} = 0{,}1A = 100mA$
+
+**c-**
+
+$U_B = E - U_R = 2V$
+
+$U_B = rI_0$ ; $r = \frac{U_B}{I_0} = 20\Omega$
+
+**3-a-** $\tau_a = 1ms$ ; $\tau_b = 8ms$
+
+**b-**
+
+$\tau_a = RC$ ; $C = \frac{\tau_a}{R}$ ; $C = 12{,}5\mu F$
+
+$\tau_b = \frac{L}{R+r}$ ; $L = (R+r).\tau_b = 8.10^{-3}\,H$
+
+**II-**
+
+**1-** La courbe $\mathscr{C}_1$ est caractérisée par une amplitude moins importante que la courbe $\mathscr{C}_2$
+Ou la phase initiale de $\mathscr{C}_2$ est nulle
+
+**2-a-** $T = 31{,}2ms$ ; $N = \frac{1}{T} = 32Hz$
+
+**b-** $U_{Rm} = 4V$
+
+**c-**
+
+$|\Delta\varphi| = \omega\Delta t$ ; $\Delta t = \frac{T}{6}$ ; $|\Delta\varphi| = \frac{2\pi}{T}.\frac{T}{6} = \frac{\pi}{3}rad$
+
+$\mathscr{C}_1$ est en avance de phase par rapport à $\mathscr{C}_2$
+
+$\varphi_i - \varphi_u > 0$ ; $\Delta\varphi = +\frac{\pi}{3}rad$
+
+**3-a-** $i(t) = I_m\sin(2\pi Nt+\varphi_i)$
+
+$I_m = \frac{U_{Rm}}{R} = 0{,}05A$ ; $i(t) = 0{,}05\sin(64\pi t + \frac{\pi}{3})$
+
+**b-** $i(t)$ est en avance de phase par rapport à $u(t)$ ; le circuit est capacitif
+
+**4-a-** résonance d'intensité
+
+**b-** $C = \frac{1}{4\pi^2N'^2L} = 12{,}66\mu F$
+
+**Exercice 2 (6 points)**
+
+**I-**
+
+**1-a-** AOP idéal ; $i = i_1 + i_2$
+
+**b-**
+
+$u_E = R_1i$ ; $i = \frac{u_E}{R_1}$
+
+$u_2 = -u_S$ ; $i_2 = -\frac{u_S}{R_2}$
+
+**c-** $u_C = -u_S$ avec $u_C = \frac{q}{C}$ ; $i_1 = \frac{dq}{dt} = \frac{Cdu_C}{dt} = -C\frac{du_S}{dt}$
+
+**d-** $i = i_1 + i_2$ , $\frac{u_E}{R_1} = -C\frac{du_S}{dt} - \frac{u_S}{R_2}$ ; $R_1C\frac{du_S}{dt} + \frac{R_1}{R_2}u_S = -u_E$
+
+**2-a-**
+
+> [Figure : construction de Fresnel en tensions maximales. Vecteur horizontal $\left(\frac{R_1}{R_2}\right)U_{Sm}$ ; vecteur vertical $R_1C\omega U_{Sm}$ à son extrémité ; résultante $U_{Em}$ ; trait en pointillés prolongeant l'axe horizontal de référence avec l'indication $\varphi=0$ ; arc de mesure d'angle et sens positif $(+)$.]
+
+**2-b-**
+
+$\left(\frac{R_1}{R_2}\right)^2U_{Sm}^2 + R_1^2C^2\omega^2U_{Sm}^2 = U_{Em}^2$
+
+$T = \frac{U_{Sm}}{U_{Em}} = \frac{1}{\sqrt{\left(\frac{R_1}{R_2}\right)^2 + (2\pi NR_1C)^2}} = \frac{\frac{R_2}{R_1}}{\sqrt{1+(2\pi NR_2C)^2}} = \frac{T_0}{\sqrt{1+(2\pi NR_2C)^2}}$
+
+**2-c-**
+
+pour $N \longrightarrow 0$ ; $T \longrightarrow T_0$
+
+$N \longrightarrow \infty$ ; $T \longrightarrow 0$
+
+**d-** Il est passant pour les basses fréquences
+
+**e-** $T \geq \frac{T_0}{\sqrt2}$
+
+**f-**
+
+$\frac{T_0}{\sqrt{1+(2\pi NR_2C)^2}^2} \geq \frac{T_0}{\sqrt2}$ ; $2\pi NR_2C \leq 1$
+
+$N_C = \frac{1}{2\pi R_2C}$
+
+**II-**
+
+**1-** $G_0 > 0$
+
+**2-** $N_C = 2\,kHz$
+
+**3-** $N_C = \frac{1}{2\pi R_2C}$ ; $R_2 = \frac{1}{2\pi N_CC}$ ; $R_2 = 318\Omega$
+
+**4-**
+
+$G_0 = 20\log\frac{R_2}{R_1}$
+
+$R_1 = \frac{R_2}{10^{\frac{G_0}{20}}} = 252\Omega$
+
+**5-a-** $N_1$ n'appartient pas à la bande passante : le filtre est non passant
+
+**b-**
+
+$N'_C = \frac{1}{2\pi R'_2C}$ ; $R'_2 = \frac{1}{2\pi N'_CC} = 265\Omega$
+
+avec $N_1 = N'_C$
+
+**Exercice 3 (3 points)**
+
+**1-** Mécanique, longitudinale
+
+**2-** Élastique et compressible
+deux parmi : Liquide, solide, air
+
+**3-** Inertie et rigidité
+
+**4-** Un milieu est dit dispersif si la célérité dépend de la fréquence de l'onde
