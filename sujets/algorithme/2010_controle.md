@@ -135,3 +135,282 @@ En effet :
 
 **1.** Analyser le problème en le décomposant en modules et déduire l'algorithme du programme principal qui permet de réaliser le traitement décrit précédemment.
 **2.** Analyser chacun des modules envisagés précédemment et en déduire les algorithmes correspondants.
+
+---
+
+# CORRIGÉ OFFICIEL
+
+> Transcription verbatim du corrigé officiel (document source : PDF). Barème et rédaction d'origine
+> conservés, y compris les coquilles d'impression. Les figures (schémas, arbres, tableaux de
+> traces) sont décrites en `> [Figure-N : description]` ou reproduites en tableau GFM.
+
+**Correction Session de contrôle**
+
+## Partie I
+
+**Exercice1 :**
+
+**1)** Booléen
+**2)** On accepte toute valeur v telle que 3.5 <v<19.9
+**3)** Cette fonction permet de vérifier si un tableau est trié ou non
+
+**Exercice 2 :**
+
+```
+Fonction VERIF (n : entier) : booléen
+Résultat = Verif ← R
+R= [vrai] Si du ∉ ["00","25","50","75"] Alors R ← faux
+        FinSi
+du ← ch[long(ch)-1] + ch[long(ch)]
+ch= Convch (n,ch)
+```
+
+**TDO**
+
+| Objet | Type / Nature | Rôle |
+|---|---|---|
+| R | Booléen | Permet de déterminer le résultat retourné par la fonction |
+| Ch,du | chaîne | Permet de convertir l'entier n en une chaîne |
+
+**Exercice3 :**
+
+```
+0)  Début fonction CalculPi : réel
+1)  i← 0 ; pi2 ←2
+    répéter
+        pi1 ← pi2
+        i ← i+1
+        pi2 ← pi2+(puis(i+1) * carré(fact(i)) ) / fact(2*i+1)
+    jusqu'à abs(pi2 – pi1) ≤ 0.0001
+2)  calculpi ← pi2
+3)  Fin CalculPi
+```
+
+```
+0)  Début Fonction puis (n:entier) : réel ;
+1)  p:=1 ;
+2)  Pour j de 1 à n faire
+        p ← p*2
+3)  Puis ←p
+Fin Puis
+```
+
+## Partie II
+
+**1°) Analyse du PP**
+
+```
+Résultat = Affichage
+Affichage = Proc Affiche (diagonale)
+diagonale = [Associer (diagonale, "c:\diagonal.txt")]Proc Remplir (n,m, diagonale)
+(n,m)= Proc Remplissage(n,m)
+Fin PP
+```
+
+**Tableau de déclaration des nouveaux types**
+
+| Type |
+|---|
+| TypeMat = tableau [1..10,1..10] d'entiers |
+
+**Tableau de déclaration des objets globaux**
+
+| Objet | Type / Nature | Rôle |
+|---|---|---|
+| diagonale | Texte | Fichier texte contenant par ligne les éléments d'une diagonale droite |
+| N | Entier | Taille de la matrice |
+| M | TypeMat | Matrice de taille (nxn) |
+| Affiche | Procédure | Procédure qui permet d'afficher les lignes contenant 4 chiffres distincts au moins |
+| Remplir | Procédure | Procédure qui permet de remplir le fichier texte diagonal |
+| Remplissage | Procédure | Procédure qui permet de saisir un entier n e de remplir la matrice m |
+
+**Algorithme du PP**
+
+```
+0)  Début PP
+1)  Proc Remplissage(n,m)
+2)  Associer (diagonale, "c:\diagonal.txt")
+    Proc Remplir (n,m, diagonale)
+3)  Proc Affiche (diagonale)
+4)  Fin PP
+```
+
+**2°) Analyse de la procédure REMPLISSAGE**
+
+```
+Procédure REMPLISSAGE (var n : entier ; var M : typemat)
+Résultat = M
+M= [] Pour c de 1 à n faire
+        M[1,c] ← random(9)+1
+    FinPour
+    Pour l de 2 à n faire
+        Pour c de 1 à n-l+1 faire
+            S←0
+            Pour cpt de c à n-l+2 faire
+                s ← s+ M[l-1,cpt]
+            FinPour
+            M[l,c] ← s
+        FinPour
+    FinPour
+N = [] Répéter
+        N= donnée ("introduire la taille de la matrice")
+    Jusqu'à n dans [5..10]
+Fin Remplissage
+```
+
+**TDO de la procédure REMPLISSAGE**
+
+| Objet | Type / Nature | Rôle |
+|---|---|---|
+| C,l,cpt | Variable/entier | Compteurs |
+| S | Variable/entier | Variable intermédiaire, calcul de la somme |
+
+**Algorithme de la procédure REMPLISSAGE**
+
+```
+0)  Procédure REMPLISSAGE (var n : entier ; var M : typemat)
+1)  Répéter
+        Ecrire ("introduire la taille de la matrice")
+        Lire (n)
+    Jusqu'à n dans [5..10]
+2)  Pour c de 1 à n faire
+        M[1,c] ← random(9)+1
+    FinPour
+    Pour l de 2 à n faire
+        Pour c de 1 à n-l+1 faire
+            S←0
+            Pour cpt de c à n-l+2 faire
+                s ← s+ M[l-1,cpt]
+            FinPour
+            M[l,c] ← s
+        FinPour
+    FinPour
+3)  Fin Remplissage
+```
+
+**Analyse de la procédure REMPLIR**
+
+```
+Procédure REMPLIR (n :entier ; M :typeMat ; var diag : texte)
+Résultat = diag
+diag=[Recréer(diag)] Pour i de 1 à n faire
+                    ch←''
+                    k←i
+                    Pour j de 1 à i faire
+                        Convch(M[j,k],ch1)
+                        ch ←ch+ ch1
+                        k←k-1
+                    FinPour
+                    Ecrire_nl(diag,ch)
+                FinPour
+                Fermer(diag)
+Fin remplir
+```
+
+**TDO de la procédure REMPLIR**
+
+| Objet | Type / Nature | Rôle |
+|---|---|---|
+| i, j, k | Entiers | Compteurs |
+| Ch | Chaîne | Permet de former le contenu d'une ligne du fichier diagonal.txt |
+| nbch | Chaîne | Permet de transformer le contenu d'une case en une chaîne |
+
+**Algorithme de la procédure REMPLIR**
+
+```
+0) Procédure REMPLIR (n :entier ; M :typeMat ; var diag : texte)
+1) Recréer(diag)
+    Pour i de 1 à n faire
+        ch←''
+        k←i
+        Pour j de 1 à i faire
+            Convch(M[j,k],nbch)
+            ch ←ch+ nbch
+        FinPour
+        Ecrire_nl(diag,ch)
+    FinPour
+    Fermer(diag)
+2) Fin remplir
+```
+
+**Analyse de la procédure AFFICHE**
+
+```
+Procédure AFFICHE (diag :texte)
+Résultat = affichage
+Affichage = [Ouvrir(diag)]   Tant que non (fin_fichier(diag)) faire
+                                Lire_nl (diag, ch)
+                                Si FN DISTINCTS(ch) alors écrire (ch)
+                            Finsi
+                        Fin Tant que
+                        Fermer(diag)
+Fin affichage
+```
+
+**TDO de la procédure AFFICHE**
+
+| Objet | Type / Nature | Rôle |
+|---|---|---|
+| Ch | Chaîne | Permet de lire le contenu d'une ligne du fichier diagonal.txt |
+| Distincts | Fonction | Permet de vérifier si une chaîne comporte au moins 4 chiffres distincts |
+
+**Algorithme de la procédure AFFICHE**
+
+```
+0) Procédure affiche (diag :texte)
+1) Ouvrir(diag)
+    Tant que non (fin_fichier(diag)) faire
+        Lire_nl (diag, ch)
+        Si FN DISTINCTS(ch) alors écrire (ch)
+        Finsi
+    Fin Tant que
+    Fermer(diag)
+2) Fin affichage
+```
+
+**Analyse de la fonction DISTINCTS**
+
+```
+Fonction DISTINCTS (ch :chaîne) : booléen
+Résultat = distincts ←verif
+Verif = [verif ← vrai] Si long(chdist) < 4 alors verif ← faux
+        FinSi
+Chdist = [i ←0 ; chdist ←ch[1]] répéter
+                    i ← i+1
+                    [ j←0] répéter
+                            j ← j+1
+                        jusqu'à (ch[i] = chdist[j]) ou (j = long(chdist))
+                        Si ch[i] ≠ chdist[j] alors chdist ← chdist + ch[i]
+                    FinSi
+                Jusqu'à (i=long(ch)) ou (long(chdist)=4)
+FinDistincts
+```
+
+**TDO de la fonction Distincts**
+
+| Objet | Type / Nature | Rôle |
+|---|---|---|
+| i,j | Entiers | Compteurs |
+| Chdist | Chaîne | C'est une chaîne qui contiendra les chiffres distincts de ch |
+| verif | logique | Variable intermédiaire |
+
+**Algorithme de la fonction distincts**
+
+```
+0) Fonction DISTINCTS (ch :chaîne) : booléen
+1) i ←0 ; chdist ←ch[1]
+    Répéter
+            i ← i+1
+            J←0
+            Répéter
+                    j ← j+1
+            Jusqu'à (ch[i] = chdist[j]) ou (j = long(chdist))
+                Si ch[i] ≠ chdist[j] alors chdist ← chdist + ch[i]
+            FinSi
+    Jusqu'à (i=long(ch)) ou (long(chdist)=4)
+2) verif ← vrai
+    Si long(chdist) < 4 alors verif ← faux
+    FinSi
+3) distincts ← verif
+3) FinDistincts
+```
