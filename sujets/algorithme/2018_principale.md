@@ -220,3 +220,313 @@ Ci après, on propose l'algorithme **Diag** d'un module permettant de remplir le
    **NB :** Prévoir la saisie des entiers **A** et **B** (avec **A et B dans [10, 10000]**) et l'affichage du résultat.
 
 4. Ecrire les algorithmes des modules envisagés.
+
+---
+
+# CORRIGÉ OFFICIEL
+
+> Transcription verbatim du corrigé officiel (document source : PDF). Barème et rédaction d'origine
+> conservés, y compris les coquilles d'impression. Les figures (schémas, arbres, tableaux de
+> traces) sont décrites en `> [Figure-N : description]` ou reproduites en tableau GFM.
+
+**Algorithmique et programmation**
+
+**Session principale (2018)**
+
+**Correction**
+
+**N.B. :**
+
+- On n'acceptera pas toute solution sous forme d'analyse ou de traduction Pascal si on demande un algorithme.
+- – **0.25** par erreur
+- – **0.25** de la note attribuée à tous les TDO si la colonne Rôle est omise ou erronée.
+
+## Exercice 1 (3 points = 0.25 * 12)
+
+**1.** L'opération de décalage est utilisée dans :
+
+- **F** le tri rapide
+- **V** le tri insertion
+- **V** le tri Shell
+
+**2.** Le tri insertion est un cas particulier :
+
+- **F** du tri sélection
+- **F** du tri à bulle
+- **V** du tri Shell
+
+**3.** Le pas du tri Shell noté **P** est déterminé en utilisant la suite :
+
+- **F** P₀=0, Pₙ=3+Pₙ₋₁
+- **F** P₀=1, Pₙ=2\*Pₙ₋₁
+- **V** P₀=1, Pₙ=3\*Pₙ₋₁+1
+
+**4.** La fonction **Verif** permet de vérifier si les **N** entiers d'un tableau **T** sont triés en ordre croissant :
+
+- **Cas 1 : V**
+- **Cas 2 : V**
+- **Cas 3 : F**
+
+## Ex n°2 (3 points)
+
+**a- L'algorithme de la fonction Fibo :**
+
+```
+0)  Def Fn Fibo(K:Entier) : Entier
+1)  Si K<2 Alors Fibo ← 1
+    Sinon Si k mod 2 = 0 Alors
+              Fibo ← Carré(Fibo(K div 2 - 1)) + Carré(Fibo(K div 2))
+          Sinon Fibo ← (2*Fibo(K div 2 + 1) - Fibo(K div 2)) * Fibo(K div 2)
+    Fin Si
+2)  Fin Fibo
+```
+
+**b- L'algorithme du module Fibo_Som :**
+
+```
+0)  Def Fn Fibo_Som(n:Entier) : Entier
+1)  Fibo_Som ← Fn Fibo(n+2) - 1
+2)  Fin Fibo_Som
+```
+
+**Le tableau de déclarations des objets locaux**
+
+| Objet | Type/Nature | Rôle |
+|---|---|---|
+| Fibo | Fonction | Calculer un terme de la suite de Fibonacci |
+
+## Exercice 3 (4 points)
+
+**1.**
+Inconnue(5,2) = **Vrai**
+Inconnue(6,2) = **Faux**
+Inconnue(7,2) = **Vrai**
+Inconnue(9,2) = **Faux**
+
+**2.** La fonction Inconnue retourne la valeur **Vrai** si l'entier **E** (avec **E > 2**) est **premier**, ou la valeur **Faux** dans le cas contraire.
+
+**3. L'algorithme de la fonction Calcul :**
+
+```
+0)  Def Fn Calcul(Epsilon:Réel) : Réel
+1)  R←4/3, i←1
+    Répéter
+        i←i+2
+        Si Fn Inconnue(i,2) Alors Ar←R
+            R←R*Carré(i)/(Carré(i)-1)
+        Fin Si
+    Jusqu'à (Abs(RacineCarré(6*R) - RacineCarré(6*Ar))<Epsilon)
+2)  Calcul←RacineCarré(6*R)
+3)  Fin Calcul
+```
+
+**Le tableau de déclarations des objets locaux**
+
+| Objet | Type/Nature | Rôle |
+|---|---|---|
+| i | Entier | Compteur |
+| R | Réel | Calculer π²/6 |
+| Ar | Réel | Sauvegarder l'ancienne valeur de π²/6 |
+| Inconnue | Fonction | Vérifier si i est premier |
+
+## Problème (10 points)
+
+**1) Le tableau de déclarations des nouveaux types :**
+
+| Type |
+|---|
+| Matrice = Tableau de 5 x 5 Octets |
+| Tab = Tableau de 10 Octets |
+
+**2) L'algorithme de la procédure MiseAjour :**
+
+```
+0.  Def Proc MiseAjour(Var R:Tab; N: Octet)
+1.  Pour i de 2*N à 2 (pas = -1) Faire
+        Si R[i] > 9 Alors R[i-1]←R[i-1] + R[i] Div 10
+                         R[i] ← R[i] mod 10
+        Fin Si
+    Fin Pour
+2.  Fin MiseAjour
+```
+
+**Le tableau de déclarations des objets locaux**
+
+| Objet | Type/Nature | Rôle |
+|---|---|---|
+| I | Entier | Compteur |
+
+**3) Analyse du programme principal :**
+
+```
+❼ Résultat = Ecrire( A, " * ", B, " = ", P)
+❶ A = Proc Saisie(A)
+❷ B = Proc Saisie(B)
+❻ P←Fn Result(R, 2*Long(CA))
+❺ R= Proc Diag(M, Long(CA), R)
+❹ M = Remplir(M,CA,CB)
+❸ (CA,CB) = [Convch(A, CA), Convch(B, CB) ]
+        Tantque (Long(CA) ≠ long(CB)) Faire
+            Si Long(CA)< long(CB) Alors CA ← "0" + CA
+                Sinon CB ← "0" + CB
+        Fin Si
+    Fin Tantque
+```
+
+**Le tableau de déclarations des objets globaux**
+
+| Objet | Type/Nature | Rôle |
+|---|---|---|
+| A | Entier | Contenir l'entier A |
+| B | Entier | Contenir l'entier B |
+| CA | Chaîne[5] | Une chaîne contenant les chiffres de l'entier A |
+| CB | Chaîne[5] | Une chaîne contenant les chiffres de l'entier B |
+| P | Chaîne[10] | Contenir l'équivalent du produit de A par B |
+| M | Matrice | Contenir les résultats des produits des chiffres de A et de B |
+| R | Tab | Contenir les sommes des chiffres des diagonales |
+| Saisie | Procédure | Saisir un entier |
+| Result | Fonction | Concaténer les chiffres du tableau R |
+| Diag | Procédure | Remplir et mettre à jour le tableau R à partir des diagonales |
+| Remplir | Procédure | Remplir M par les résultats des produits des chiffres de A et de B |
+
+**4) Les algorithmes des modules envisagés :**
+
+**a) L'algorithme de la procédure Saisie :**
+
+```
+0)  Def Proc Saisie( Var K:Entier)
+1)  Répéter
+        Ecrire("Saisir un entier ")
+        Lire(K)
+    Jusqu'à (K≥10) et (K≤10000)
+2)  Fin Saisie
+```
+
+**b) L'algorithme de la procédure Remplir :**
+
+```
+0)  Def Proc Remplir(Var M:Matrice ; Cha,Chb:Chaîne)
+1)  Pour i de 1 à Long(Cha) Faire
+        Pour j de 1 à Long(Chb) Faire
+            M[i,j] ← (Ord(Cha[i]) - 48)*(Ord(Chb[j]) - 48)
+        Fin Pour
+    Fin Pour
+2)  Fin Remplir
+```
+
+**Le tableau de déclarations des objets locaux**
+
+| Objet | Type/Nature | Rôle |
+|---|---|---|
+| i | Octet | Compteur |
+| j | Octet | Compteur |
+
+**c) L'algorithme de la fonction Result**
+
+```
+0)  Def Fn Result (R:Tab ; K:Octet) : Chaîne
+1)  Res← ""
+    Pour i de K à 1 Faire
+        Res← Chr(R[i] + 48) + Res
+    Fin Pour
+2)  Result←Res
+3)  Fin Résultat
+```
+
+**Le tableau de déclarations des objets locaux**
+
+| Objet | Type/Nature | Rôle |
+|---|---|---|
+| i | Octet | Compteur |
+| Res | Chaîne | Former le résultat du produit de A et B |
+
+## Barème
+
+**Exercice 1 : (3 points = 12 \* 0.25)**
+
+On accepte les réponses V, F, Vrai, Faux
+
+**1.** F-V-V **2.** F-F-V **3.** F-F-V **4.** V-V-F
+
+**Exercice n°2 : (3 points)**
+
+**a) Fonction récursive Fibo (2.25 points)**
+
+| Tâches | Points |
+|---|---|
+| Entête (Paramètres + type de la fonction) | 0.5 (=0.25+0.25) |
+| Condition + traitement d'arrêt | 0.25+0.25 |
+| Test si n est pair | 0.25 |
+| Appel récursif cas où n est pair | 0.5 |
+| Appel récursif cas où n est impair | 0.5 |
+
+**b) Fonction Fibo_som (0.75 points)**
+
+| Tâches | Points |
+|---|---|
+| Entête (Paramètres + type de la fonction) | 0.25 |
+| Appel de la fonction fibo et affectation | 0.25 |
+| TDO | 0.25 |
+
+**Exercice n°3 : (4 points)**
+
+**1.** Inconnue(5,2)=Vrai Inconnue(6,2)=Faux Inconnue(7,2)=Vrai Inconnue(9,2)=Faux
+
+**(1 point = 4 \*0.25)**
+
+**2.** Vérifier si un entier E est premier : **(0.5 point= 0.25+0.25)**
+
+**3.** Calcul approché de π : Fonction calcul (epsilon) : **(2.5 points)**
+
+| Tâches | Points |
+|---|---|
+| Entête | 0.25 |
+| Initialisations | 0.25 |
+| Boucle + condition d'arrêt | 0.5=0.25+0.25 |
+| Test premier avec la fonction Inconnue | 0.25 |
+| Calcul du nouveau terme + affectation | 0.5=0.25+0.25 |
+| Incrémentation du compteur | 0.25 |
+| Affectation du résultat au nom de la fonction | 0.25 |
+| TDO | 0.25 |
+
+**Problème : (10 points)**
+
+**1.** TDNT Matrice et Tab: **(0.5 point = 0.25+0.25)**
+
+**2.** Algorithme PROC MiseAjour (R,N) : **(1.50 point)**
+
+| Tâches | Points |
+|---|---|
+| Entête | 0.25 |
+| Boucle | 0.25 |
+| Test | 0.25 |
+| Affectations de mise à jour | 0.5 |
+| TDO | 0.25 |
+
+**3. Analyse du Problème : (2 points)**
+
+| Tâches | Points |
+|---|---|
+| ➢ Modularité | 0.5 |
+| ➢ Cohérence (appels + conformité des paramètres) | 1 = 0.5+0.5 |
+| ➢ TDOG | 0.5 |
+
+**4. Algorithmes des modules envisagés : (6 points)**
+
+| Tâches | Points |
+|---|---|
+| ➢ TDOL | 1 |
+| ➢ Saisie de A et de B : | **1 =** |
+| - Lecture | 0.5 = 0.25 \* 2 |
+| - Contrainte | 0.5 = 0.25 \* 2 |
+| ➢ **Conversion** de A et B en chaînes et **ajustement** des longueurs | **1.25 =** |
+| - Conversion de A et B en chaînes | 0.5 = 0.25 \* 2 |
+| - Ajustement des longueurs (boucle + test + affectations) | 1 = 0.25 +0.25+0.25 |
+| ➢ Remplissage de la matrice (Boucles + affectation) | 1 = 0.5 \* 2 |
+| ➢ **Appel** du module Diag et **détermination** du produit à partir de R | **1.25 =** |
+| - Appel du module Diag | 0.25 |
+| - Détermination du produit | |
+| ▪ Initialisation | 0.25 |
+| ▪ Boucle | 0.5 |
+| ▪ Affectation | 0.25 |
+| ➢ Affichage du produit | 0.5 |
